@@ -6,6 +6,10 @@ Protocol (identical for every method):
     presented in fixed chronological order, batch size --bs
   * Euclidean alignment of the stream is ONLINE (running mean of past+current trials)
   * online methods predict-then-update; nothing ever sees target labels
+    NOTE (revision 2, 2026-12): in the code path used for the original benchmark (--order batch, the
+    default, kept for reproducibility) EA, T3A, LAME and RCTTA use the CURRENT batch before returning its
+    predictions (batch-causal, up to bs-1 later trials of the same batch).  --order strict implements the
+    pre-registered prediction-before-update order exactly; see docs/DEVIATIONS.md.
   * only the evaluation session is scored
 
 Methods
@@ -126,14 +130,24 @@ def train_source(kind, Xs, ys, C, n_cls, Tn, a, ckpt, gs=None):
 
 
 # ------------------------------------------------------------------ methods
-def stream_batches(Xstream, bs):
-    ea = R.OnlineEA()
+ORDER = "batch"   # set from --order in main(); "batch" = original code path, "strict" = revision 2
+
+
+def stream_batches(Xstream, bs, order=None):
+    """order "batch" (original): EA reference = past + current trials.
+    order "strict" (revision 2): EA reference = past trials only; the current batch is aligned with the
+    reference available BEFORE it arrived and is added afterwards (the very first batch of the stream,
+    which has no past, is aligned with itself; it lies in the unscored warm-up whenever warm-up > 0)."""
+    order = order or ORDER
+    ea = R.OnlineEA() if order == "batch" else R.CausalEA()
     for i in range(0, len(Xstream), bs):
         yield i, ea(Xstream[i:i + bs])
 
 
 def run_backpropfree(dec, Xstream, bs, n_cls, which):
     """All backprop-free methods in one pass over the stream (shared EA + forward)."""
+    if ORDER == "strict":
+        return run_backpropfree_strict(dec, Xstream, bs, n_cls, which)
     W, b = dec.linear()
     out = {m: [] for m in which}
     t3a_gen, t3a_q = None, []
@@ -176,6 +190,57 @@ def run_backpropfree(dec, Xstream, bs, n_cls, which):
     return res
 
 
+def run_backpropfree_strict(dec, Xstream, bs, n_cls, which):
+    """Revision 2: strict prediction-before-update for every backprop-free method.
+    Each trial's returned posterior depends only on (i) trials that arrived in EARLIER batches and
+    (ii) the trial itself.  No method sees another trial of the current batch before predicting it.
+      source/t3a/rctta*: state (EA reference, T3A supports, RCTTA covariances + prototypes) is frozen
+                         while the batch is predicted and updated afterwards;
+      lame:              causal LAME, affinity graph over the previous `bs-1` trials plus the trial itself,
+                         the trial's own row is returned (a sliding window of the past, never the future).
+    rctta_offline is transductive by definition and is computed as in the original code."""
+    W, b = dec.linear()
+    out = {m: [] for m in which if m != "rctta_offline"}
+    t3a = R.T3AStrict(W, b) if ("t3a" in which or "rctta+t3a" in which) else None
+    rc = {
+        "rctta": R.RCTTAStrict(n_cls), "rctta+t3a": R.RCTTAStrict(n_cls),
+        "rctta_lam0.5": R.RCTTAStrict(n_cls, lam=0.5), "rctta_lam2": R.RCTTAStrict(n_cls, lam=2.0),
+        "rctta_nobp": R.RCTTAStrict(n_cls, band=None), "rctta_norecenter": R.RCTTAStrict(n_cls, recenter=False),
+        "rctta_nogate": R.RCTTAStrict(n_cls, n0=0),
+    }
+    rc = {k: v for k, v in rc.items() if k in which}
+    past_f, past_p = np.zeros((0, 0)), None
+    for i, Xa in stream_batches(Xstream, bs, "strict"):
+        z, f = dec.forward(Xa)
+        p = R.softmax(z)
+        pt = t3a.predict(f) if t3a is not None else None
+        if "source" in out: out["source"].append(p)
+        if "t3a" in out: out["t3a"].append(pt)
+        if "lame" in out:
+            out["lame"].append(R.lame_causal(p, f, past_p, past_f, window=bs))
+        for k, obj in rc.items():
+            out[k].append(obj.predict(Xa, pt if k == "rctta+t3a" else p))
+        # ---- update AFTER the whole batch has been predicted
+        if t3a is not None: t3a.update(f)
+        for k, obj in rc.items():
+            obj.update(Xa, pt if k == "rctta+t3a" else p)
+        past_f = f if past_p is None else np.vstack([past_f, f])[-bs:]
+        past_p = p if past_p is None else np.vstack([past_p, p])[-bs:]
+    res = {k: np.concatenate(v) for k, v in out.items() if v}
+    if "rctta_offline" in which:
+        res["rctta_offline"] = run_backpropfree_batch_offline(dec, Xstream, bs, n_cls)
+    return res
+
+
+def run_backpropfree_batch_offline(dec, Xstream, bs, n_cls):
+    global ORDER
+    o, ORDER = ORDER, "batch"
+    try:
+        return run_backpropfree(dec, Xstream, bs, n_cls, ["rctta_offline"])["rctta_offline"]
+    finally:
+        ORDER = o
+
+
 def run_tent(dec, Xstream, bs, lr=1e-3):
     dec2 = Decoder(dec.kind, copy.deepcopy(dec.model))
     model = dec2.model.to(T.DEV)
@@ -192,9 +257,19 @@ def run_tent(dec, Xstream, bs, lr=1e-3):
             if isinstance(m, nn.Dropout):
                 m.eval()
         xb = torch.from_numpy(np.ascontiguousarray(Xa)).to(T.DEV)
+        if ORDER == "strict":   # revision 2: prediction must not use current-batch BN statistics
+            model.eval()
+            with torch.no_grad():
+                zp = model.fc(model.embed(xb)) if dec.kind == "cbramod" else model(xb)
+            outs.append(torch.softmax(zp, 1).cpu().numpy())
+            model.train()
+            for m in model.modules():
+                if isinstance(m, nn.Dropout):
+                    m.eval()
         z = model.fc(model.embed(xb)) if dec.kind == "cbramod" else model(xb)
         p = torch.softmax(z, 1)
-        outs.append(p.detach().cpu().numpy())
+        if ORDER != "strict":
+            outs.append(p.detach().cpu().numpy())
         loss = -(p * torch.log(p + 1e-8)).sum(1).mean()
         opt.zero_grad(); loss.backward(); opt.step()
     return np.concatenate(outs)
@@ -286,6 +361,10 @@ def run_geo_src(clf, Xstream, bs):
     outs, seen = [], None
     for i in range(0, len(Xstream), bs):
         Cb = R.covs(R.bandpass(Xstream[i:i + bs]))
+        if ORDER == "strict" and seen is not None:
+            outs.append(clf.predict_proba(rc(Cb, mean_riemann(seen))))
+            seen = np.concatenate([seen, Cb])
+            continue
         seen = Cb if seen is None else np.concatenate([seen, Cb])
         outs.append(clf.predict_proba(rc(Cb, mean_riemann(seen))))
     return np.concatenate(outs)
@@ -360,6 +439,9 @@ def main():
                     help="1 = early stopping on whole held-out SOURCE subjects instead of a random trial split")
     ap.add_argument("--warmup", type=int, default=-1,
                     help="-1 = whole first session as warm-up (original); N >= 0 = only the last N trials of it")
+    ap.add_argument("--order", default="batch", choices=["batch", "strict"],
+                    help="batch = original code path (current batch used before prediction by EA/T3A/LAME/RCTTA); "
+                         "strict = revision 2, every prediction uses only earlier batches plus the trial itself")
     ap.add_argument("--tag", default="", help="suffix for output files (condition label)")
     ap.add_argument("--timing", type=int, default=0,
                     help="1 = time every method separately (CUDA-synchronised), peak GPU memory, repeats")
@@ -370,6 +452,8 @@ def main():
     ap.add_argument("--ckpt-dir", default=os.environ.get("GEOROUTE_CKPT", "/workspace/ckpt"))
     ap.add_argument("--out", default=os.environ.get("RESULTS_DIR", "results/local"))
     a = ap.parse_args()
+    global ORDER
+    ORDER = a.order
     if a.methods == "bench":
         a.methods = BENCH
     a.epochs = a.epochs or (30 if a.backbone == "cbramod" else 100)
@@ -423,7 +507,7 @@ def main():
             res = {"dataset": a.dataset, "seed": a.seed, "fold": fi, "target": int(t),
                    "backbone": a.backbone, "bs": a.bs, "n_warmup": int(len(r_idx)),
                    "n_scored": int(len(e_idx)), "train_time_s": t_train, "methods": {},
-                   "config": {"tag": f"_{a.backbone}{a.tag}", "variant": a.variant if a.backbone == "cbramod" else "-",
+                   "config": {"tag": f"_{a.backbone}{a.tag}", "order": a.order, "variant": a.variant if a.backbone == "cbramod" else "-",
                               "val_by_subject": a.val_by_subject, "warmup": a.warmup, "bs": a.bs,
                               "n_params_total": model._nparams[0], "n_params_trainable": model._nparams[1],
                               "fit": getattr(model, "_fitinfo", None),

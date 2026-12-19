@@ -60,6 +60,20 @@ class OnlineEA:
         return np.einsum("ij,njt->nit", W, Xb).astype(np.float32)
 
 
+class CausalEA(OnlineEA):
+    """Revision 2: strict causal EA. The batch is aligned with the reference of PAST trials only,
+    then added to the reference.  The first batch of a stream (no past) is aligned with itself."""
+
+    def __call__(self, Xb):
+        C = covs(Xb)
+        R_ = (C.mean(0) if self.S is None else self.S / self.n)
+        w, V = np.linalg.eigh(R_)
+        W = (V / np.sqrt(np.maximum(w, 1e-10))) @ V.T
+        self.S = C.sum(0) if self.S is None else self.S + C.sum(0)
+        self.n += len(C)
+        return np.einsum("ij,njt->nit", W, Xb).astype(np.float32)
+
+
 # ---------------------------------------------------------------- baselines
 def t3a_stream(feats_batches, W, b, filter_k=20, temp=0.1):
     """Online T3A (Iwasawa & Matsuo, 2021). Yields class probabilities per batch."""
@@ -103,6 +117,50 @@ def lame(p, feats, k=5, n_iter=10):
     return z
 
 
+class T3AStrict:
+    """Revision 2: T3A with prediction strictly before the support update (same hyper-parameters)."""
+
+    def __init__(self, W, b, filter_k=20, temp=0.1):
+        self.W, self.b, self.k, self.temp = W, b, filter_k, temp
+        self.n_cls = W.shape[0]
+        self.sup_z, self.sup_y, self.sup_ent = self._n(W.copy()), np.arange(self.n_cls), np.zeros(self.n_cls)
+
+    @staticmethod
+    def _n(a):
+        return a / (np.linalg.norm(a, axis=1, keepdims=True) + 1e-8)
+
+    def predict(self, z):
+        protos = np.stack([self.sup_z[self.sup_y == c].mean(0) for c in range(self.n_cls)])
+        return softmax((self._n(z) @ self._n(protos).T) / self.temp)
+
+    def update(self, z):
+        p = softmax(z @ self.W.T + self.b)
+        ent = -(p * np.log(p + 1e-8)).sum(1)
+        self.sup_z = np.vstack([self.sup_z, self._n(z)])
+        self.sup_y = np.concatenate([self.sup_y, p.argmax(1)])
+        self.sup_ent = np.concatenate([self.sup_ent, ent])
+        keep = []
+        for c in range(self.n_cls):
+            ic = np.where(self.sup_y == c)[0]
+            keep.extend(ic[np.argsort(self.sup_ent[ic])[:self.k]])
+        keep = np.array(sorted(keep))
+        self.sup_z, self.sup_y, self.sup_ent = self.sup_z[keep], self.sup_y[keep], self.sup_ent[keep]
+
+
+def lame_causal(p, feats, past_p, past_f, window=32, k=5, n_iter=10):
+    """Revision 2: causal LAME. For trial j of the batch the affinity graph is built on the previous
+    (window-1) trials of the stream plus trial j itself; only trial j's adjusted posterior is kept."""
+    out = np.empty_like(p)
+    hist_p = np.zeros((0, p.shape[1])) if past_p is None else past_p
+    hist_f = np.zeros((0, feats.shape[1])) if past_p is None else past_f
+    for j in range(len(p)):
+        Pw = np.vstack([hist_p, p[:j], p[j:j + 1]])[-window:]
+        Fw = np.vstack([hist_f, feats[:j], feats[j:j + 1]])[-window:]
+        # earlier trials of the SAME batch arrived before trial j, so they are past for trial j
+        out[j] = lame(Pw, Fw, k=k, n_iter=n_iter)[-1]
+    return out
+
+
 # ---------------------------------------------------------------- RCTTA
 class RCTTA:
     def __init__(self, n_classes, lam=1.0, n0=20, em_iters=5, band=(8.0, 30.0),
@@ -139,3 +197,48 @@ class RCTTA:
             q = softmax(logpf + lam_eff * logpg)
         self.last_geo = softmax(-d2 / tau)[-len(Xb):]
         return q[-len(Xb):]
+
+
+class RCTTAStrict(RCTTA):
+    """Revision 2: RCTTA with prediction strictly before the update. The current batch is projected to the
+    tangent space at the reference mean of PAST trials and classified with prototypes estimated from PAST
+    trials only (their fused posteriors from the last update); the batch is added afterwards."""
+
+    def __init__(self, *a, **k):
+        super().__init__(*a, **k)
+        self.mu, self.tau, self.ref, self.scale = None, None, None, None
+
+    def _cov(self, Xb):
+        Xf = bandpass(Xb, *self.band) if self.band else np.asarray(Xb, np.float64)
+        return covs(Xf)
+
+    def predict(self, Xb, p_fm):
+        if self.mu is None:
+            return p_fm
+        n = len(self.C)
+        lam_eff = self.lam * n / (n + self.n0)
+        Tb = tangent_space(self._cov(Xb), self.ref) / self.scale
+        d2 = ((Tb[:, None, :] - self.mu[None]) ** 2).sum(-1)
+        return softmax(np.log(p_fm + 1e-8) + lam_eff * np.log(softmax(-d2 / self.tau) + 1e-8))
+
+    def update(self, Xb, p_fm):
+        Cb = self._cov(Xb)
+        self.C = Cb if self.C is None else np.concatenate([self.C, Cb])
+        self.P = p_fm if self.P is None else np.concatenate([self.P, p_fm])
+        n = len(self.C)
+        lam_eff = self.lam * n / (n + self.n0)
+        if n < 2 * self.K or lam_eff <= 0:
+            return
+        self.ref = mean_riemann(self.C) if self.recenter else np.eye(self.C.shape[1])
+        T_ = tangent_space(self.C, self.ref)
+        self.scale = np.linalg.norm(T_, axis=1, keepdims=True).mean() + 1e-12
+        T_ = T_ / self.scale
+        logpf = np.log(self.P + 1e-8)
+        q = self.P.copy()
+        for _ in range(self.em_iters):
+            w = q * (q.max(1, keepdims=True) if self.conf_weight else 1.0)
+            mu = (w.T @ T_) / (w.sum(0)[:, None] + 1e-8)
+            d2 = ((T_[:, None, :] - mu[None]) ** 2).sum(-1)
+            tau = np.median(d2) + 1e-8
+            q = softmax(logpf + lam_eff * np.log(softmax(-d2 / tau) + 1e-8))
+        self.mu, self.tau = mu, tau
