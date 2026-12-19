@@ -3,7 +3,7 @@
 # Same source model is evaluated under --order strict (pre-registered order) and --order batch
 # (code path of the original benchmark), with per-trial predictions and stream-order metadata.
 # Transductive SHOT-IM / RCTTA offline are not affected by the order and are not re-run here.
-# worker: L1
+# worker: L5
 set -e
 cd "$(dirname "$0")/../.."
 export OMP_NUM_THREADS=8 MKL_NUM_THREADS=8 OPENBLAS_NUM_THREADS=8 NUMEXPR_NUM_THREADS=8
