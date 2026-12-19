@@ -1,1 +1,1 @@
-{"time": "2026-12-19T11:55:33Z", "pod": "e95wjfne8ak2ob", "gpu": "NVIDIA RTX A5000, 1369 MiB, 24564 MiB, 2 %", "state": "running 519_r2strict_lee2019_eegnet_s4", "agent_pid": 107}
+{"time": "2026-12-19T12:00:35Z", "pod": "e95wjfne8ak2ob", "gpu": "NVIDIA RTX A5000, 1369 MiB, 24564 MiB, 91 %", "state": "running 519_r2strict_lee2019_eegnet_s4", "agent_pid": 107}
