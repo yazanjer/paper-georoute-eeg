@@ -39,6 +39,11 @@
    "name": "r2_models_lee2019_mi_eegnet_s4.zip",
    "size": 121944,
    "checksum": "1c1bb2e5e668c870ddf7c84cd0bcd3d9"
+  },
+  {
+   "name": "r2_models_lee2019_mi_cbramod_s3.zip",
+   "size": 199773788,
+   "checksum": "0c1c96d0a1fc1388985dcaf4883eb737"
   }
  ]
 }
