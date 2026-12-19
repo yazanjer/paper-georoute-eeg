@@ -1,1 +1,1 @@
-{"time": "2026-12-19T13:57:44Z", "pod": "37oc0hty4o9y5l", "gpu": "NVIDIA GeForce RTX 3090, 1 MiB, 24576 MiB, 0 %", "state": "running 500_r2strict_bnci2a_cbramod_s0", "agent_pid": 70}
+{"time": "2026-12-19T14:02:46Z", "pod": "37oc0hty4o9y5l", "gpu": "NVIDIA GeForce RTX 3090, 1740 MiB, 24576 MiB, 84 %", "state": "running 500_r2strict_bnci2a_cbramod_s0", "agent_pid": 70}
