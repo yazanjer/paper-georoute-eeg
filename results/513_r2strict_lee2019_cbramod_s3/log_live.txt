@@ -1,26 +1,3 @@
-[data] lee2019_mi subject 45: X(200, 62, 800)
-This is nemar-py 0.3.3.
-Preparing to download nm000338 from https://data.nemar.org/
-Retrieving 6 of 1955 manifest files (16 concurrent downloads).
-S3:   0%|          | 0.00/1.16G [00:00<?, ?B/s]S3:   0%|          | 1.00M/1.16G [00:02<43:36, 477kB/s]S3:   0%|          | 2.00M/1.16G [00:02<27:26, 758kB/s]S3:   0%|          | 3.00M/1.16G [00:02<18:39, 1.11MB/s]S3:   1%|▏         | 15.0M/1.16G [00:02<02:48, 7.31MB/s]S3:   3%|▎         | 35.0M/1.16G [00:02<00:58, 20.7MB/s]S3:   6%|▌         | 70.0M/1.16G [00:02<00:23, 50.3MB/s]S3:  10%|▉         | 119M/1.16G [00:02<00:11, 100MB/s]  S3:  14%|█▍        | 171M/1.16G [00:02<00:06, 160MB/s]S3:  18%|█▊        | 214M/1.16G [00:02<00:04, 206MB/s]S3:  21%|██        | 252M/1.16G [00:03<00:04, 240MB/s]S3:  24%|██▍       | 290M/1.16G [00:03<00:03, 242MB/s]S3:  27%|██▋       | 326M/1.16G [00:03<00:03, 271MB/s]S3:  32%|███▏      | 383M/1.16G [00:03<00:02, 345MB/s]S3:  37%|███▋      | 445M/1.16G [00:03<00:01, 419MB/s]S3:  41%|████▏     | 492M/1.16G [00:03<00:01, 435MB/s]S3:  45%|████▌     | 539M/1.16G [00:03<00:01, 350MB/s]S3:  49%|████▊     | 579M/1.16G [00:03<00:01, 355MB/s]S3:  53%|█████▎    | 636M/1.16G [00:04<00:01, 411MB/s]S3:  58%|█████▊    | 688M/1.16G [00:04<00:01, 445MB/s]S3:  62%|██████▏   | 737M/1.16G [00:04<00:01, 451MB/s]S3:  66%|██████▌   | 783M/1.16G [00:04<00:01, 411MB/s]S3:  69%|██████▉   | 825M/1.16G [00:04<00:01, 375MB/s]S3:  73%|███████▎  | 868M/1.16G [00:04<00:00, 392MB/s]S3:  77%|███████▋  | 912M/1.16G [00:04<00:00, 410MB/s]S3:  81%|████████  | 967M/1.16G [00:04<00:00, 454MB/s]S3:  85%|████████▍ | 0.99G/1.16G [00:04<00:00, 448MB/s]S3:  89%|████████▊ | 1.03G/1.16G [00:05<00:00, 408MB/s]S3:  92%|█████████▏| 1.07G/1.16G [00:05<00:00, 387MB/s]S3:  95%|█████████▌| 1.11G/1.16G [00:05<00:00, 376MB/s]S3:  98%|█████████▊| 1.14G/1.16G [00:05<00:00, 336MB/s]S3: 100%|██████████| 1.16G/1.16G [00:06<00:00, 192MB/s]
-/usr/local/lib/python3.11/dist-packages/moabb/datasets/Lee2019.py:168: FutureWarning: Montage name 'standard_1005' is deprecated and will be removed in MNE 1.14. Use 'colin27_1005' instead.
-  montage = make_standard_montage("standard_1005")
-/usr/local/lib/python3.11/dist-packages/moabb/datasets/Lee2019.py:168: FutureWarning: Montage name 'standard_1005' is deprecated and will be removed in MNE 1.14. Use 'colin27_1005' instead.
-  montage = make_standard_montage("standard_1005")
-Finished downloading nm000338 v1.0.5.
-[data] purged 1.2 GB of lee2019_mi raw files; 77.4 GB free
-[data] lee2019_mi subject 46: X(200, 62, 800)
-This is nemar-py 0.3.3.
-Preparing to download nm000338 from https://data.nemar.org/
-Retrieving 6 of 1955 manifest files (16 concurrent downloads).
-S3:   0%|          | 0.00/1.17G [00:00<?, ?B/s]S3:   0%|          | 1.00M/1.17G [00:02<49:49, 419kB/s]S3:   1%|          | 7.00M/1.17G [00:02<05:29, 3.79MB/s]S3:   2%|▏         | 22.0M/1.17G [00:02<01:23, 14.7MB/s]S3:   4%|▍         | 46.0M/1.17G [00:02<00:32, 36.7MB/s]S3:   7%|▋         | 87.0M/1.17G [00:02<00:14, 82.5MB/s]S3:  12%|█▏        | 141M/1.17G [00:03<00:07, 151MB/s]  S3:  16%|█▌        | 193M/1.17G [00:03<00:04, 218MB/s]S3:  20%|█▉        | 237M/1.17G [00:03<00:03, 264MB/s]S3:  23%|██▎       | 278M/1.17G [00:03<00:03, 268MB/s]S3:  26%|██▋       | 315M/1.17G [00:03<00:03, 281MB/s]S3:  31%|███       | 371M/1.17G [00:03<00:02, 350MB/s]S3:  36%|███▌      | 430M/1.17G [00:03<00:01, 413MB/s]S3:  40%|███▉      | 478M/1.17G [00:03<00:01, 429MB/s]S3:  44%|████▍     | 524M/1.17G [00:03<00:01, 390MB/s]S3:  47%|████▋     | 565M/1.17G [00:04<00:01, 341MB/s]S3:  51%|█████▏    | 616M/1.17G [00:04<00:01, 385MB/s]S3:  56%|█████▋    | 674M/1.17G [00:04<00:01, 435MB/s]S3:  60%|██████    | 721M/1.17G [00:04<00:01, 438MB/s]S3:  64%|██████▍   | 766M/1.17G [00:04<00:01, 411MB/s]S3:  68%|██████▊   | 808M/1.17G [00:04<00:01, 396MB/s]S3:  71%|███████   | 847M/1.17G [00:04<00:00, 375MB/s]S3:  75%|███████▍  | 893M/1.17G [00:04<00:00, 402MB/s]S3:  79%|███████▊  | 942M/1.17G [00:05<00:00, 428MB/s]S3:  82%|████████▏ | 986M/1.17G [00:05<00:00, 418MB/s]S3:  86%|████████▌ | 1.00G/1.17G [00:05<00:00, 413MB/s]S3:  89%|████████▉ | 1.04G/1.17G [00:05<00:00, 378MB/s]S3:  92%|█████████▏| 1.08G/1.17G [00:05<00:00, 357MB/s]S3:  95%|█████████▌| 1.11G/1.17G [00:05<00:00, 342MB/s]S3:  98%|█████████▊| 1.15G/1.17G [00:05<00:00, 270MB/s]S3: 100%|██████████| 1.17G/1.17G [00:06<00:00, 191MB/s]
-/usr/local/lib/python3.11/dist-packages/moabb/datasets/Lee2019.py:168: FutureWarning: Montage name 'standard_1005' is deprecated and will be removed in MNE 1.14. Use 'colin27_1005' instead.
-  montage = make_standard_montage("standard_1005")
-/usr/local/lib/python3.11/dist-packages/moabb/datasets/Lee2019.py:168: FutureWarning: Montage name 'standard_1005' is deprecated and will be removed in MNE 1.14. Use 'colin27_1005' instead.
-  montage = make_standard_montage("standard_1005")
-Finished downloading nm000338 v1.0.5.
-[data] purged 1.2 GB of lee2019_mi raw files; 77.3 GB free
-[data] lee2019_mi subject 47: X(200, 62, 800)
 This is nemar-py 0.3.3.
 Preparing to download nm000338 from https://data.nemar.org/
 Retrieving 6 of 1955 manifest files (16 concurrent downloads).
@@ -148,3 +125,26 @@ Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF
 [fold 4] target 33 (cbramod): source=0.930 t3a=0.960 lame=0.930 tent=0.930 rctta=0.930 rctta+t3a=0.960
 [fold 4] target 34 (cbramod): source=0.710 t3a=0.760 lame=0.640 tent=0.730 rctta=0.730 rctta+t3a=0.750
 [fold 4] target 38 (cbramod): source=0.740 t3a=0.800 lame=0.730 tent=0.720 rctta=0.750 rctta+t3a=0.800
+[fold 5] target 3 (cbramod): source=0.980 t3a=0.980 lame=0.980 tent=0.980 rctta=0.980 rctta+t3a=0.980
+[fold 5] target 11 (cbramod): source=0.630 t3a=0.650 lame=0.630 tent=0.630 rctta=0.660 rctta+t3a=0.650
+[fold 5] target 18 (cbramod): source=0.840 t3a=0.840 lame=0.830 tent=0.830 rctta=0.850 rctta+t3a=0.850
+[fold 5] target 26 (cbramod): source=0.820 t3a=0.840 lame=0.800 tent=0.840 rctta=0.820 rctta+t3a=0.840
+[fold 5] target 31 (cbramod): source=0.860 t3a=0.880 lame=0.880 tent=0.880 rctta=0.860 rctta+t3a=0.880
+[fold 5] target 32 (cbramod): source=0.900 t3a=0.940 lame=0.900 tent=0.920 rctta=0.900 rctta+t3a=0.940
+[fold 5] target 46 (cbramod): source=0.750 t3a=0.740 lame=0.750 tent=0.730 rctta=0.750 rctta+t3a=0.750
+[fold 5] target 48 (cbramod): source=0.620 t3a=0.570 lame=0.590 tent=0.610 rctta=0.590 rctta+t3a=0.580
+[fold 5] target 52 (cbramod): source=0.730 t3a=0.760 lame=0.730 tent=0.730 rctta=0.710 rctta+t3a=0.760
+Choosing from all possible events
+[data] purged 0.0 GB of lee2019_mi raw files; 76.8 GB free
+/usr/local/lib/python3.11/dist-packages/braindecode/models/eegpt.py:497: FutureWarning: Montage name 'standard_1020' is deprecated and will be removed in MNE 1.14. Use 'colin27_1020' instead.
+  montage = mne.channels.make_standard_montage("standard_1020")
+/usr/local/lib/python3.11/dist-packages/braindecode/models/eegpt.py:1452: FutureWarning: Montage name 'standard_1020' is deprecated and will be removed in MNE 1.14. Use 'colin27_1020' instead.
+  montage = make_standard_montage("standard_1020")
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+/workspace/georoute-eeg/scripts/run_tta.py:120: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
+  model.load_state_dict(torch.load(ckpt, map_location=T.DEV))
+[fold 0] target 1 (cbramod): source=0.790 t3a=0.830 lame=0.770 tent=0.780 rctta=0.760 rctta+t3a=0.820
+[fold 0] target 7 (cbramod): source=0.910 t3a=0.900 lame=0.870 tent=0.890 rctta=0.880 rctta+t3a=0.890
+[fold 0] target 29 (cbramod): source=0.750 t3a=0.790 lame=0.680 tent=0.780 rctta=0.840 rctta+t3a=0.790
+[fold 0] target 41 (cbramod): source=0.840 t3a=0.850 lame=0.840 tent=0.830 rctta=0.860 rctta+t3a=0.850
+[fold 0] target 42 (cbramod): source=0.800 t3a=0.770 lame=0.750 tent=0.800 rctta=0.800 rctta+t3a=0.770
