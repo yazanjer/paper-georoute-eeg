@@ -1,1 +1,1 @@
-{"time": "2026-12-19T10:29:15Z", "pod": "lrdnabg1t6wd15", "gpu": "NVIDIA GeForce RTX 4090, 1 MiB, 24564 MiB, 0 %", "state": "running 499_r2_zenodo_draft", "agent_pid": 100}
+{"time": "2026-12-19T10:29:38Z", "pod": "lrdnabg1t6wd15", "gpu": "NVIDIA GeForce RTX 4090, 1 MiB, 24564 MiB, 0 %", "state": "idle", "agent_pid": 100}
