@@ -2,3 +2,22 @@ constraints:
 torch==2.4.1+cu124
 torchaudio==2.4.1+cu124
 torchvision==0.19.1+cu124
+WARNING: Running pip as the 'root' user can result in broken permissions and conflicting behaviour with the system package manager, possibly rendering your system unusable.It is recommended to use a virtual environment instead: https://pip.pypa.io/warnings/venv. Use the --root-user-action option if you know what you are doing and want to suppress this warning.
+
+[notice] A new release of pip is available: 24.2 -> 26.3.1
+[notice] To update, run: python -m pip install --upgrade pip
+/usr/local/lib/python3.11/dist-packages/braindecode/models/eegpt.py:497: FutureWarning: Montage name 'standard_1020' is deprecated and will be removed in MNE 1.14. Use 'colin27_1020' instead.
+  montage = mne.channels.make_standard_montage("standard_1020")
+/usr/local/lib/python3.11/dist-packages/braindecode/models/eegpt.py:1452: FutureWarning: Montage name 'standard_1020' is deprecated and will be removed in MNE 1.14. Use 'colin27_1020' instead.
+  montage = make_standard_montage("standard_1020")
+env ok 2.4.1+cu124 True 1.8.1 1.7.2
+Choosing from all possible events
+This is nemar-py 0.3.3.
+Preparing to download nm000139 from https://data.nemar.org/
+Retrieving 5 of 769 manifest files (16 concurrent downloads).
+Overall:   0%|          | 0.00/12.6k [00:00<?, ?B/s]Overall:   3%|▎         | 365/12.6k [00:00<00:04, 3.10kB/s]Overall:  21%|██        | 2.63k/12.6k [00:00<00:01, 7.56kB/s]Overall:  28%|██▊       | 3.54k/12.6k [00:00<00:02, 3.54kB/s]Overall:  45%|████▍     | 5.65k/12.6k [00:00<00:01, 6.01kB/s]
+Finished downloading nm000139 v1.0.3.
+This is nemar-py 0.3.3.
+Preparing to download nm000139 from https://data.nemar.org/
+Retrieving 6 of 769 manifest files (16 concurrent downloads).
+S3:   0%|          | 0.00/82.6M [00:00<?, ?B/s]S3:   1%|          | 1.00M/82.6M [00:24<32:40, 43.6kB/s]S3:   2%|▏         | 2.00M/82.6M [00:26<14:54, 94.5kB/s]S3:   2%|▏         | 2.00M/82.6M [00:37<14:54, 94.5kB/s]S3:   4%|▎         | 3.00M/82.6M [00:46<20:12, 68.8kB/s]S3:   5%|▍         | 4.00M/82.6M [00:54<16:22, 83.8kB/s]S3:   6%|▌         | 5.00M/82.6M [01:05<15:39, 86.6kB/s]S3:   7%|▋         | 6.00M/82.6M [01:16<14:54, 89.7kB/s]S3:   7%|▋         | 6.00M/82.6M [01:27<14:54, 89.7kB/s]S3:   8%|▊         | 7.00M/82.6M [01:31<15:47, 83.6kB/s]S3:  10%|▉         | 8.00M/82.6M [01:39<14:01, 92.9kB/s]S3:  10%|▉         | 8.00M/82.6M [01:57<14:01, 92.9kB/s]S3:  11%|█         | 9.00M/82.6M [01:57<16:22, 78.5kB/s]S3:  12%|█▏        | 10.0M/82.6M [02:03<13:19, 95.2kB/s]S3:  12%|█▏        | 10.0M/82.6M [02:17<13:19, 95.2kB/s]
