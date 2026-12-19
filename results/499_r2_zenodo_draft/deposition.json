@@ -6,6 +6,11 @@
  "bucket": "https://zenodo.org/api/files/b8e7573a-6df7-4ba0-bee1-9ed9f794f4fb",
  "files": [
   {
+   "name": "r2_models_lee2019_mi_eegnet_s0.zip",
+   "size": 121944,
+   "checksum": "5286980d1849eff8dd1a8769c81dd160"
+  },
+  {
    "name": "r2_models_bnci2014_001_eegnet_s2.zip",
    "size": 188596,
    "checksum": "9e02800ac2ba91cfe5126be6e47e26fd"
