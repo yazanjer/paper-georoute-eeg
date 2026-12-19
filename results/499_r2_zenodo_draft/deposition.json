@@ -34,6 +34,11 @@
    "name": "r2_models_bnci2014_001_eegnet_s4.zip",
    "size": 188596,
    "checksum": "9ea33cc4edbd1d550bb7d9735b53d3c1"
+  },
+  {
+   "name": "r2_models_lee2019_mi_eegnet_s4.zip",
+   "size": 121944,
+   "checksum": "1c1bb2e5e668c870ddf7c84cd0bcd3d9"
   }
  ]
 }
