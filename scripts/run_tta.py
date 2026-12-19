@@ -4,8 +4,13 @@ Protocol (identical for every method):
   * source model trained on the source subjects of the fold (EA per source subject)
   * target stream = session 1 (unscored warm-up) followed by the evaluation session,
     presented in fixed chronological order, batch size --bs
-  * Euclidean alignment of the stream is ONLINE (running mean of past+current trials)
-  * online methods predict-then-update; nothing ever sees target labels
+  * Euclidean alignment of the stream is ONLINE; nothing ever sees target labels
+  * order of prediction and update (--order):
+      batch  (default; the code path of the original benchmark runs, jobs 100-134 and 400-414)
+             EA, T3A, LAME and RCTTA use the CURRENT batch before returning its predictions
+             (batch-causal); Tent returns predictions before its gradient step
+      strict prediction-before-update, as in BENCHMARK_PROTOCOL.md: every prediction uses only
+             trials streamed before it (revision-2 jobs 500-519; tests/test_causality.py)
     NOTE (revision 2, 2026-12): in the code path used for the original benchmark (--order batch, the
     default, kept for reproducibility) EA, T3A, LAME and RCTTA use the CURRENT batch before returning its
     predictions (batch-causal, up to bs-1 later trials of the same batch).  --order strict implements the

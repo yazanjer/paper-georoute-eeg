@@ -3,7 +3,7 @@
 Code, pre-registered protocol and all results for the paper
 **"EEG Foundation Models vs Compact Decoders under Test-Time Adaptation: A Pre-Registered Cross-Subject Motor-Imagery Benchmark"** (Y. Aljeroudi, 2026).
 
-Archive: Zenodo, reserved DOI [10.5281/zenodo.22965131](https://doi.org/10.5281/zenodo.22965131) (record in draft until published; metadata in `.zenodo.json`). The record holds a snapshot of this repository and the trained seed-0 source models for every fold, dataset and backbone (see [`MODELS.md`](MODELS.md)).
+Archive: Zenodo, DOI [10.5281/zenodo.22965131](https://doi.org/10.5281/zenodo.22965131) (published 2026-10-15, open access, version 1.1.0; metadata in `.zenodo.json`). The record holds a snapshot of this repository and the trained seed-0 source models for every fold, dataset and backbone (see [`MODELS.md`](MODELS.md)).
 
 ## What is benchmarked
 
@@ -12,7 +12,7 @@ Archive: Zenodo, reserved DOI [10.5281/zenodo.22965131](https://doi.org/10.5281/
 | Datasets | BCI Competition IV-2a (BNCI2014-001, 9 subjects, 4 classes, LOSO) and Lee2019-MI (54 subjects, 2 classes, 6-fold) via MOABB |
 | Backbones | CBraMod (pretrained, frozen) + rank-8 LoRA + MLP head; EEGNet trained from scratch; both with Euclidean alignment |
 | TTA methods | source, T3A, LAME, Tent (lr 1e-3, 1e-4), SHOT-IM (lr 1e-4, 1e-5), geo_src (Riemannian MDM), RCTTA, RCTTA+T3A, RCTTA offline |
-| Target stream | session 1 = unscored warm-up, last session = scored, batches of 32, online EA, predict-then-update, no target labels |
+| Target stream | session 1 = unscored warm-up, last session = scored, batches of 32, online EA, predict-then-update, no target labels. The original benchmark runs (jobs 100–134, 400–414) used the batch-causal order (`--order batch`); revision-2 runs (jobs 500–519) repeat them with `--order strict`, which follows this row exactly. See [`docs/DEVIATIONS.md`](docs/DEVIATIONS.md). |
 | Seeds / stats | 5 seeds; per-subject seed-averaged accuracy; Wilcoxon signed-rank, Holm within (dataset, backbone); runs below source |
 | Baselines | CSP+LDA, MDM, TS+LR, EEGNet ±EA, ShallowConvNet, EEG-Conformer, CBraMod linear probe / full fine-tune |
 | Rejected methods | GeoRoute (covariance-distance routing of subject LoRA adapters), RCTTA (Riemannian co-training) — see `docs/PRIOR_PILOTS.md` |
