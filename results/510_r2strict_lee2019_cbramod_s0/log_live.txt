@@ -1,17 +1,6 @@
 /usr/local/lib/python3.11/dist-packages/moabb/datasets/Lee2019.py:168: FutureWarning: Montage name 'standard_1005' is deprecated and will be removed in MNE 1.14. Use 'colin27_1005' instead.
   montage = make_standard_montage("standard_1005")
 Finished downloading nm000338 v1.0.5.
-[data] purged 1.2 GB of lee2019_mi raw files; 77.3 GB free
-[data] lee2019_mi subject 47: X(200, 62, 800)
-This is nemar-py 0.3.3.
-Preparing to download nm000338 from https://data.nemar.org/
-Retrieving 6 of 1955 manifest files (16 concurrent downloads).
-S3:   0%|          | 0.00/1.06G [00:00<?, ?B/s]S3:   0%|          | 1.00M/1.06G [00:02<44:44, 424kB/s]S3:   0%|          | 5.00M/1.06G [00:02<07:01, 2.69MB/s]S3:   2%|▏         | 20.0M/1.06G [00:02<01:21, 13.8MB/s]S3:   3%|▎         | 32.0M/1.06G [00:02<00:45, 24.2MB/s]S3:   7%|▋         | 76.0M/1.06G [00:02<00:14, 75.4MB/s]S3:  11%|█         | 121M/1.06G [00:02<00:07, 132MB/s]  S3:  16%|█▋        | 177M/1.06G [00:03<00:04, 209MB/s]S3:  20%|█▉        | 216M/1.06G [00:03<00:03, 240MB/s]S3:  23%|██▎       | 254M/1.06G [00:03<00:03, 272MB/s]S3:  27%|██▋       | 291M/1.06G [00:03<00:03, 233MB/s]S3:  27%|██▋       | 292M/1.06G [00:03<00:03, 213MB/s]S3:  31%|███       | 335M/1.06G [00:03<00:03, 256MB/s]S3:  36%|███▋      | 396M/1.06G [00:03<00:02, 338MB/s]S3:  42%|████▏     | 460M/1.06G [00:03<00:01, 414MB/s]S3:  47%|████▋     | 508M/1.06G [00:04<00:01, 325MB/s]S3:  50%|█████     | 547M/1.06G [00:04<00:01, 309MB/s]S3:  55%|█████▍    | 596M/1.06G [00:04<00:01, 350MB/s]S3:  59%|█████▉    | 641M/1.06G [00:04<00:01, 375MB/s]S3:  63%|██████▎   | 682M/1.06G [00:04<00:01, 369MB/s]S3:  66%|██████▋   | 721M/1.06G [00:04<00:01, 355MB/s]S3:  70%|██████▉   | 757M/1.06G [00:04<00:01, 343MB/s]S3:  70%|██████▉   | 758M/1.06G [00:04<00:01, 336MB/s]S3:  73%|███████▎  | 792M/1.06G [00:04<00:00, 339MB/s]S3:  78%|███████▊  | 843M/1.06G [00:04<00:00, 390MB/s]S3:  81%|████████  | 882M/1.06G [00:05<00:00, 390MB/s]S3:  85%|████████▍ | 920M/1.06G [00:05<00:00, 388MB/s]S3:  88%|████████▊ | 958M/1.06G [00:05<00:00, 378MB/s]S3:  92%|█████████▏| 995M/1.06G [00:05<00:00, 354MB/s]S3:  95%|█████████▍| 1.01G/1.06G [00:05<00:00, 345MB/s]S3:  98%|█████████▊| 1.04G/1.06G [00:05<00:00, 291MB/s]S3: 100%|██████████| 1.06G/1.06G [00:06<00:00, 178MB/s]
-/usr/local/lib/python3.11/dist-packages/moabb/datasets/Lee2019.py:168: FutureWarning: Montage name 'standard_1005' is deprecated and will be removed in MNE 1.14. Use 'colin27_1005' instead.
-  montage = make_standard_montage("standard_1005")
-/usr/local/lib/python3.11/dist-packages/moabb/datasets/Lee2019.py:168: FutureWarning: Montage name 'standard_1005' is deprecated and will be removed in MNE 1.14. Use 'colin27_1005' instead.
-  montage = make_standard_montage("standard_1005")
-Finished downloading nm000338 v1.0.5.
 [data] purged 1.1 GB of lee2019_mi raw files; 77.3 GB free
 [data] lee2019_mi subject 48: X(200, 62, 800)
 This is nemar-py 0.3.3.
@@ -146,5 +135,16 @@ Choosing from all possible events
 /usr/local/lib/python3.11/dist-packages/braindecode/models/eegpt.py:1452: FutureWarning: Montage name 'standard_1020' is deprecated and will be removed in MNE 1.14. Use 'colin27_1020' instead.
   montage = make_standard_montage("standard_1020")
 Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+/workspace/georoute-eeg/scripts/run_tta.py:120: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
+  model.load_state_dict(torch.load(ckpt, map_location=T.DEV))
+[fold 0] target 1 (cbramod): source=0.820 t3a=0.820 lame=0.800 tent=0.810 rctta=0.820 rctta+t3a=0.820
+[fold 0] target 7 (cbramod): source=0.860 t3a=0.850 lame=0.790 tent=0.830 rctta=0.880 rctta+t3a=0.850
+[fold 0] target 29 (cbramod): source=0.700 t3a=0.780 lame=0.830 tent=0.720 rctta=0.830 rctta+t3a=0.810
+[fold 0] target 41 (cbramod): source=0.870 t3a=0.870 lame=0.840 tent=0.870 rctta=0.860 rctta+t3a=0.870
+[fold 0] target 42 (cbramod): source=0.800 t3a=0.790 lame=0.770 tent=0.780 rctta=0.800 rctta+t3a=0.790
+[fold 0] target 44 (cbramod): source=0.900 t3a=0.890 lame=0.870 tent=0.900 rctta=0.900 rctta+t3a=0.890
+[fold 0] target 45 (cbramod): source=0.920 t3a=0.920 lame=0.930 tent=0.910 rctta=0.930 rctta+t3a=0.920
+[fold 0] target 47 (cbramod): source=0.890 t3a=0.890 lame=0.870 tent=0.890 rctta=0.880 rctta+t3a=0.890
+[fold 0] target 54 (cbramod): source=0.820 t3a=0.810 lame=0.780 tent=0.840 rctta=0.770 rctta+t3a=0.810
 /workspace/georoute-eeg/scripts/run_tta.py:120: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
   model.load_state_dict(torch.load(ckpt, map_location=T.DEV))
