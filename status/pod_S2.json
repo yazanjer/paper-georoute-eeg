@@ -1,1 +1,1 @@
-{"time": "2026-12-19T11:16:22Z", "pod": "3r7fxj3g3pwx2a", "gpu": "NVIDIA GeForce RTX 3090, 730 MiB, 24576 MiB, 80 %", "state": "running 508_r2strict_bnci2a_eegnet_s3", "agent_pid": 96}
+{"time": "2026-12-19T11:19:04Z", "pod": "3r7fxj3g3pwx2a", "gpu": "NVIDIA GeForce RTX 3090, 1 MiB, 24576 MiB, 0 %", "state": "idle", "agent_pid": 96}

@@ -19,6 +19,11 @@
    "name": "r2_models_bnci2014_001_eegnet_s1.zip",
    "size": 188596,
    "checksum": "952d7464bd1d0991574a208b2bcb6c05"
+  },
+  {
+   "name": "r2_models_bnci2014_001_eegnet_s3.zip",
+   "size": 188596,
+   "checksum": "d2715e2fd322852c6cabce96290f8160"
   }
  ]
 }
