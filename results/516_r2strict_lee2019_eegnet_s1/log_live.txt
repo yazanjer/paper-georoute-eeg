@@ -36,3 +36,16 @@ Choosing from all possible events
 [fold 3] target 30 (eegnet): source=0.760 t3a=0.740 lame=0.580 tent=0.760 rctta=0.770 rctta+t3a=0.730
 [fold 3] target 35 (eegnet): source=0.790 t3a=0.850 lame=0.730 tent=0.790 rctta=0.780 rctta+t3a=0.850
 [fold 3] target 36 (eegnet): source=0.980 t3a=0.990 lame=0.970 tent=0.980 rctta=0.990 rctta+t3a=0.990
+[fold 3] target 37 (eegnet): source=0.930 t3a=0.990 lame=0.960 tent=0.930 rctta=0.940 rctta+t3a=0.990
+[fold 3] target 39 (eegnet): source=0.790 t3a=0.780 lame=0.630 tent=0.790 rctta=0.770 rctta+t3a=0.780
+[fold 3] target 51 (eegnet): source=0.710 t3a=0.690 lame=0.640 tent=0.720 rctta=0.710 rctta+t3a=0.700
+[fold 3] target 53 (eegnet): source=0.710 t3a=0.710 lame=0.570 tent=0.710 rctta=0.720 rctta+t3a=0.740
+[fold 4] target 2 (eegnet): source=0.650 t3a=0.610 lame=0.500 tent=0.650 rctta=0.600 rctta+t3a=0.610
+[fold 4] target 8 (eegnet): source=0.920 t3a=0.890 lame=0.830 tent=0.900 rctta=0.900 rctta+t3a=0.900
+[fold 4] target 14 (eegnet): source=0.740 t3a=0.690 lame=0.540 tent=0.750 rctta=0.720 rctta+t3a=0.710
+[fold 4] target 16 (eegnet): source=0.850 t3a=0.860 lame=0.740 tent=0.850 rctta=0.880 rctta+t3a=0.850
+[fold 4] target 17 (eegnet): source=0.770 t3a=0.660 lame=0.600 tent=0.770 rctta=0.750 rctta+t3a=0.610
+[fold 4] target 21 (eegnet): source=0.990 t3a=0.990 lame=0.980 tent=1.000 rctta=1.000 rctta+t3a=0.990
+[fold 4] target 33 (eegnet): source=0.980 t3a=0.960 lame=0.960 tent=0.980 rctta=0.980 rctta+t3a=0.960
+[fold 4] target 34 (eegnet): source=0.680 t3a=0.630 lame=0.490 tent=0.680 rctta=0.650 rctta+t3a=0.650
+[fold 4] target 38 (eegnet): source=0.780 t3a=0.750 lame=0.610 tent=0.790 rctta=0.800 rctta+t3a=0.750
