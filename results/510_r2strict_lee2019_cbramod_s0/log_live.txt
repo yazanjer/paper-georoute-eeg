@@ -1,7 +1,3 @@
-  montage = make_standard_montage("standard_1005")
-/usr/local/lib/python3.11/dist-packages/moabb/datasets/Lee2019.py:168: FutureWarning: Montage name 'standard_1005' is deprecated and will be removed in MNE 1.14. Use 'colin27_1005' instead.
-  montage = make_standard_montage("standard_1005")
-Finished downloading nm000338 v1.0.5.
 [data] purged 1.1 GB of lee2019_mi raw files; 77.5 GB free
 [data] lee2019_mi subject 43: X(200, 62, 800)
 This is nemar-py 0.3.3.
@@ -148,3 +144,7 @@ Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF
 [fold 1] target 43 (cbramod): source=0.860 t3a=0.880 lame=0.890 tent=0.870 rctta=0.840 rctta+t3a=0.890
 [fold 1] target 49 (cbramod): source=0.700 t3a=0.810 lame=0.710 tent=0.660 rctta=0.630 rctta+t3a=0.800
 [fold 1] target 50 (cbramod): source=0.580 t3a=0.710 lame=0.570 tent=0.580 rctta=0.560 rctta+t3a=0.710
+[fold 2] target 9 (cbramod): source=0.780 t3a=0.740 lame=0.730 tent=0.790 rctta=0.760 rctta+t3a=0.730
+[fold 2] target 10 (cbramod): source=0.650 t3a=0.650 lame=0.610 tent=0.650 rctta=0.600 rctta+t3a=0.660
+[fold 2] target 12 (cbramod): source=0.790 t3a=0.740 lame=0.770 tent=0.770 rctta=0.720 rctta+t3a=0.740
+[fold 2] target 19 (cbramod): source=0.760 t3a=0.750 lame=0.690 tent=0.780 rctta=0.760 rctta+t3a=0.760
