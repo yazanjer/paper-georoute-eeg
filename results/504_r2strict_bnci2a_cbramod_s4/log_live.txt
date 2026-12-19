@@ -7,8 +7,6 @@
   montage = make_standard_montage("standard_1005")
 /usr/local/lib/python3.11/dist-packages/moabb/datasets/bnci/base.py:456: FutureWarning: Montage name 'standard_1005' is deprecated and will be removed in MNE 1.14. Use 'colin27_1005' instead.
   montage = make_standard_montage("standard_1005")
-/usr/local/lib/python3.11/dist-packages/moabb/datasets/bnci/base.py:456: FutureWarning: Montage name 'standard_1005' is deprecated and will be removed in MNE 1.14. Use 'colin27_1005' instead.
-  montage = make_standard_montage("standard_1005")
 Finished downloading nm000139 v1.0.3.
 [data] bnci2014_001 subject 6: X(576, 22, 800)
 This is nemar-py 0.3.3.
@@ -148,3 +146,5 @@ Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF
 [fold 3] target 4 (cbramod): source=0.535 t3a=0.604 lame=0.444 tent=0.278 rctta=0.538 rctta+t3a=0.597
 [fold 4] target 5 (cbramod): source=0.465 t3a=0.479 lame=0.420 tent=0.500 rctta=0.465 rctta+t3a=0.472
 [fold 5] target 6 (cbramod): source=0.469 t3a=0.472 lame=0.361 tent=0.288 rctta=0.472 rctta+t3a=0.469
+[fold 6] target 7 (cbramod): source=0.642 t3a=0.729 lame=0.646 tent=0.615 rctta=0.667 rctta+t3a=0.747
+[fold 7] target 8 (cbramod): source=0.743 t3a=0.740 lame=0.708 tent=0.517 rctta=0.740 rctta+t3a=0.740
