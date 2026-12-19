@@ -14,50 +14,6 @@
   montage = make_standard_montage("standard_1005")
 /usr/local/lib/python3.11/dist-packages/moabb/datasets/bnci/base.py:456: FutureWarning: Montage name 'standard_1005' is deprecated and will be removed in MNE 1.14. Use 'colin27_1005' instead.
   montage = make_standard_montage("standard_1005")
-/usr/local/lib/python3.11/dist-packages/moabb/datasets/bnci/base.py:456: FutureWarning: Montage name 'standard_1005' is deprecated and will be removed in MNE 1.14. Use 'colin27_1005' instead.
-  montage = make_standard_montage("standard_1005")
-Finished downloading nm000139 v1.0.3.
-[data] bnci2014_001 subject 5: X(576, 22, 800)
-This is nemar-py 0.3.3.
-Preparing to download nm000139 from https://data.nemar.org/
-Retrieving 6 of 769 manifest files (16 concurrent downloads).
-S3:   0%|          | 0.00/83.9M [00:00<?, ?B/s]S3:   1%|          | 1.00M/83.9M [00:01<02:29, 580kB/s]S3:   2%|▏         | 2.00M/83.9M [00:02<01:20, 1.07MB/s]S3:   5%|▍         | 4.00M/83.9M [00:02<00:34, 2.46MB/s]S3:   6%|▌         | 5.00M/83.9M [00:02<00:32, 2.53MB/s]S3:   7%|▋         | 6.00M/83.9M [00:02<00:26, 3.04MB/s]S3:   8%|▊         | 7.00M/83.9M [00:03<00:27, 2.90MB/s]S3:  10%|▉         | 8.00M/83.9M [00:03<00:23, 3.36MB/s]S3:  11%|█         | 9.00M/83.9M [00:03<00:24, 3.15MB/s]S3:  12%|█▏        | 10.0M/83.9M [00:04<00:25, 2.99MB/s]S3:  13%|█▎        | 11.0M/83.9M [00:04<00:26, 2.89MB/s]S3:  14%|█▍        | 12.0M/83.9M [00:05<00:26, 2.82MB/s]S3:  15%|█▌        | 13.0M/83.9M [00:05<00:23, 3.22MB/s]S3:  17%|█▋        | 14.0M/83.9M [00:05<00:23, 3.06MB/s]S3:  18%|█▊        | 15.0M/83.9M [00:06<00:28, 2.51MB/s]S3:  19%|█▉        | 16.0M/83.9M [00:07<00:35, 2.00MB/s]S3:  20%|██        | 17.0M/83.9M [00:07<00:36, 1.92MB/s]S3:  21%|██▏       | 18.0M/83.9M [00:08<00:40, 1.71MB/s]S3:  23%|██▎       | 19.0M/83.9M [00:09<00:39, 1.73MB/s]S3:  24%|██▍       | 20.0M/83.9M [00:09<00:38, 1.74MB/s]S3:  26%|██▌       | 22.0M/83.9M [00:10<00:28, 2.28MB/s]S3:  27%|██▋       | 23.0M/83.9M [00:10<00:29, 2.13MB/s]S3:  29%|██▊       | 24.0M/83.9M [00:11<00:33, 1.87MB/s]S3:  30%|██▉       | 25.0M/83.9M [00:12<00:33, 1.83MB/s]S3:  31%|███       | 26.0M/83.9M [00:12<00:33, 1.81MB/s]S3:  32%|███▏      | 27.0M/83.9M [00:13<00:29, 1.99MB/s]S3:  33%|███▎      | 28.0M/83.9M [00:13<00:27, 2.12MB/s]S3:  35%|███▍      | 29.0M/83.9M [00:14<00:31, 1.84MB/s]S3:  36%|███▌      | 30.0M/83.9M [00:15<00:36, 1.54MB/s]S3:  37%|███▋      | 31.0M/83.9M [00:15<00:33, 1.68MB/s]S3:  38%|███▊      | 32.0M/83.9M [00:16<00:28, 1.94MB/s]S3:  39%|███▉      | 33.0M/83.9M [00:17<00:33, 1.60MB/s]S3:  41%|████      | 34.0M/83.9M [00:17<00:35, 1.49MB/s]S3:  42%|████▏     | 35.0M/83.9M [00:18<00:33, 1.52MB/s]S3:  43%|████▎     | 36.0M/83.9M [00:18<00:24, 2.02MB/s]S3:  44%|████▍     | 37.0M/83.9M [00:19<00:28, 1.75MB/s]S3:  45%|████▌     | 38.0M/83.9M [00:20<00:30, 1.59MB/s]S3:  46%|████▋     | 39.0M/83.9M [00:21<00:32, 1.44MB/s]S3:  48%|████▊     | 40.0M/83.9M [00:21<00:32, 1.43MB/s]S3:  49%|████▉     | 41.0M/83.9M [00:22<00:26, 1.72MB/s]S3:  50%|█████     | 42.0M/83.9M [00:22<00:23, 1.89MB/s]S3:  51%|█████▏    | 43.0M/83.9M [00:23<00:24, 1.73MB/s]S3:  52%|█████▏    | 44.0M/83.9M [00:24<00:26, 1.60MB/s]S3:  54%|█████▎    | 45.0M/83.9M [00:24<00:24, 1.65MB/s]S3:  55%|█████▍    | 46.0M/83.9M [00:25<00:23, 1.67MB/s]S3:  56%|█████▌    | 47.0M/83.9M [00:26<00:31, 1.24MB/s]S3:  56%|█████▋    | 47.4M/83.9M [00:26<00:29, 1.29MB/s]S3:  58%|█████▊    | 48.4M/83.9M [00:26<00:20, 1.85MB/s]S3:  58%|█████▊    | 48.4M/83.9M [00:37<00:20, 1.85MB/s]S3:  59%|█████▉    | 49.4M/83.9M [00:38<02:29, 242kB/s] S3:  60%|██████    | 50.4M/83.9M [00:41<02:09, 272kB/s]S3:  61%|██████    | 51.4M/83.9M [00:43<01:46, 319kB/s]S3:  62%|██████▏   | 52.4M/83.9M [00:45<01:31, 360kB/s]S3:  64%|██████▎   | 53.4M/83.9M [00:47<01:18, 406kB/s]S3:  65%|██████▍   | 54.4M/83.9M [00:49<01:06, 466kB/s]S3:  66%|██████▌   | 55.4M/83.9M [00:50<00:54, 545kB/s]S3:  67%|██████▋   | 56.4M/83.9M [00:51<00:43, 660kB/s]S3:  68%|██████▊   | 57.4M/83.9M [00:52<00:36, 772kB/s]S3:  70%|██████▉   | 58.4M/83.9M [00:52<00:31, 857kB/s]S3:  71%|███████   | 59.4M/83.9M [00:53<00:26, 962kB/s]S3:  72%|███████▏  | 60.4M/83.9M [00:54<00:22, 1.09MB/s]S3:  73%|███████▎  | 61.4M/83.9M [00:55<00:19, 1.18MB/s]S3:  74%|███████▍  | 62.4M/83.9M [00:55<00:17, 1.27MB/s]S3:  76%|███████▌  | 63.4M/83.9M [00:56<00:17, 1.22MB/s]S3:  77%|███████▋  | 64.4M/83.9M [00:57<00:17, 1.20MB/s]S3:  78%|███████▊  | 65.4M/83.9M [00:58<00:15, 1.23MB/s]S3:  79%|███████▉  | 66.4M/83.9M [00:59<00:14, 1.26MB/s]S3:  80%|████████  | 67.4M/83.9M [01:00<00:13, 1.28MB/s]S3:  82%|████████▏ | 68.4M/83.9M [01:00<00:12, 1.28MB/s]S3:  83%|████████▎ | 69.4M/83.9M [01:01<00:11, 1.29MB/s]S3:  84%|████████▍ | 70.4M/83.9M [01:02<00:11, 1.26MB/s]S3:  85%|████████▌ | 71.4M/83.9M [01:03<00:11, 1.18MB/s]S3:  86%|████████▋ | 72.4M/83.9M [01:04<00:10, 1.20MB/s]S3:  87%|████████▋ | 73.4M/83.9M [01:05<00:09, 1.11MB/s]S3:  89%|████████▊ | 74.4M/83.9M [01:06<00:09, 1.08MB/s]S3:  90%|████████▉ | 75.4M/83.9M [01:07<00:08, 1.06MB/s]S3:  91%|█████████ | 76.4M/83.9M [01:08<00:07, 1.06MB/s]S3:  92%|█████████▏| 77.4M/83.9M [01:09<00:06, 1.06MB/s]S3:  93%|█████████▎| 78.4M/83.9M [01:10<00:05, 1.06MB/s]S3:  95%|█████████▍| 79.4M/83.9M [01:11<00:04, 1.07MB/s]S3:  96%|█████████▌| 80.4M/83.9M [01:12<00:03, 1.08MB/s]S3:  97%|█████████▋| 81.4M/83.9M [01:13<00:02, 1.14MB/s]S3:  98%|█████████▊| 82.4M/83.9M [01:14<00:01, 1.20MB/s]S3:  99%|█████████▉| 83.4M/83.9M [01:14<00:00, 1.28MB/s]S3: 100%|██████████| 83.9M/83.9M [01:15<00:00, 1.34MB/s]S3: 100%|██████████| 83.9M/83.9M [01:15<00:00, 1.17MB/s]
-/usr/local/lib/python3.11/dist-packages/moabb/datasets/bnci/base.py:456: FutureWarning: Montage name 'standard_1005' is deprecated and will be removed in MNE 1.14. Use 'colin27_1005' instead.
-  montage = make_standard_montage("standard_1005")
-/usr/local/lib/python3.11/dist-packages/moabb/datasets/bnci/base.py:456: FutureWarning: Montage name 'standard_1005' is deprecated and will be removed in MNE 1.14. Use 'colin27_1005' instead.
-  montage = make_standard_montage("standard_1005")
-/usr/local/lib/python3.11/dist-packages/moabb/datasets/bnci/base.py:456: FutureWarning: Montage name 'standard_1005' is deprecated and will be removed in MNE 1.14. Use 'colin27_1005' instead.
-  montage = make_standard_montage("standard_1005")
-/usr/local/lib/python3.11/dist-packages/moabb/datasets/bnci/base.py:456: FutureWarning: Montage name 'standard_1005' is deprecated and will be removed in MNE 1.14. Use 'colin27_1005' instead.
-  montage = make_standard_montage("standard_1005")
-/usr/local/lib/python3.11/dist-packages/moabb/datasets/bnci/base.py:456: FutureWarning: Montage name 'standard_1005' is deprecated and will be removed in MNE 1.14. Use 'colin27_1005' instead.
-  montage = make_standard_montage("standard_1005")
-/usr/local/lib/python3.11/dist-packages/moabb/datasets/bnci/base.py:456: FutureWarning: Montage name 'standard_1005' is deprecated and will be removed in MNE 1.14. Use 'colin27_1005' instead.
-  montage = make_standard_montage("standard_1005")
-/usr/local/lib/python3.11/dist-packages/moabb/datasets/bnci/base.py:456: FutureWarning: Montage name 'standard_1005' is deprecated and will be removed in MNE 1.14. Use 'colin27_1005' instead.
-  montage = make_standard_montage("standard_1005")
-/usr/local/lib/python3.11/dist-packages/moabb/datasets/bnci/base.py:456: FutureWarning: Montage name 'standard_1005' is deprecated and will be removed in MNE 1.14. Use 'colin27_1005' instead.
-  montage = make_standard_montage("standard_1005")
-/usr/local/lib/python3.11/dist-packages/moabb/datasets/bnci/base.py:456: FutureWarning: Montage name 'standard_1005' is deprecated and will be removed in MNE 1.14. Use 'colin27_1005' instead.
-  montage = make_standard_montage("standard_1005")
-/usr/local/lib/python3.11/dist-packages/moabb/datasets/bnci/base.py:456: FutureWarning: Montage name 'standard_1005' is deprecated and will be removed in MNE 1.14. Use 'colin27_1005' instead.
-  montage = make_standard_montage("standard_1005")
-/usr/local/lib/python3.11/dist-packages/moabb/datasets/bnci/base.py:456: FutureWarning: Montage name 'standard_1005' is deprecated and will be removed in MNE 1.14. Use 'colin27_1005' instead.
-  montage = make_standard_montage("standard_1005")
-/usr/local/lib/python3.11/dist-packages/moabb/datasets/bnci/base.py:456: FutureWarning: Montage name 'standard_1005' is deprecated and will be removed in MNE 1.14. Use 'colin27_1005' instead.
-  montage = make_standard_montage("standard_1005")
-/usr/local/lib/python3.11/dist-packages/moabb/datasets/bnci/base.py:456: FutureWarning: Montage name 'standard_1005' is deprecated and will be removed in MNE 1.14. Use 'colin27_1005' instead.
-  montage = make_standard_montage("standard_1005")
-/usr/local/lib/python3.11/dist-packages/moabb/datasets/bnci/base.py:456: FutureWarning: Montage name 'standard_1005' is deprecated and will be removed in MNE 1.14. Use 'colin27_1005' instead.
-  montage = make_standard_montage("standard_1005")
-/usr/local/lib/python3.11/dist-packages/moabb/datasets/bnci/base.py:456: FutureWarning: Montage name 'standard_1005' is deprecated and will be removed in MNE 1.14. Use 'colin27_1005' instead.
-  montage = make_standard_montage("standard_1005")
-/usr/local/lib/python3.11/dist-packages/moabb/datasets/bnci/base.py:456: FutureWarning: Montage name 'standard_1005' is deprecated and will be removed in MNE 1.14. Use 'colin27_1005' instead.
-  montage = make_standard_montage("standard_1005")
-/usr/local/lib/python3.11/dist-packages/moabb/datasets/bnci/base.py:456: FutureWarning: Montage name 'standard_1005' is deprecated and will be removed in MNE 1.14. Use 'colin27_1005' instead.
-  montage = make_standard_montage("standard_1005")
-/usr/local/lib/python3.11/dist-packages/moabb/datasets/bnci/base.py:456: FutureWarning: Montage name 'standard_1005' is deprecated and will be removed in MNE 1.14. Use 'colin27_1005' instead.
-  montage = make_standard_montage("standard_1005")
 Finished downloading nm000139 v1.0.3.
 [data] bnci2014_001 subject 6: X(576, 22, 800)
 This is nemar-py 0.3.3.
@@ -147,4 +103,48 @@ Finished downloading nm000139 v1.0.3.
 This is nemar-py 0.3.3.
 Preparing to download nm000139 from https://data.nemar.org/
 Retrieving 6 of 769 manifest files (16 concurrent downloads).
-S3:   0%|          | 0.00/85.4M [00:00<?, ?B/s]S3:   1%|          | 1.00M/85.4M [00:01<02:28, 596kB/s]S3:   2%|▏         | 2.00M/85.4M [00:01<01:07, 1.29MB/s]S3:   5%|▍         | 4.00M/85.4M [00:02<00:30, 2.77MB/s]
+S3:   0%|          | 0.00/85.4M [00:00<?, ?B/s]S3:   1%|          | 1.00M/85.4M [00:01<02:28, 596kB/s]S3:   2%|▏         | 2.00M/85.4M [00:01<01:07, 1.29MB/s]S3:   5%|▍         | 4.00M/85.4M [00:02<00:30, 2.77MB/s]S3:   6%|▌         | 5.00M/85.4M [00:02<00:24, 3.40MB/s]S3:   7%|▋         | 6.00M/85.4M [00:02<00:19, 4.19MB/s]S3:   9%|▉         | 8.00M/85.4M [00:02<00:12, 6.56MB/s]S3:  13%|█▎        | 11.0M/85.4M [00:02<00:07, 10.6MB/s]S3:  16%|█▋        | 14.0M/85.4M [00:02<00:06, 11.5MB/s]S3:  19%|█▊        | 16.0M/85.4M [00:03<00:06, 12.1MB/s]S3:  21%|██        | 18.0M/85.4M [00:03<00:06, 10.9MB/s]S3:  23%|██▎       | 20.0M/85.4M [00:03<00:06, 11.3MB/s]S3:  26%|██▌       | 22.0M/85.4M [00:03<00:05, 12.2MB/s]S3:  29%|██▉       | 25.0M/85.4M [00:03<00:05, 12.0MB/s]S3:  32%|███▏      | 27.0M/85.4M [00:04<00:05, 12.0MB/s]S3:  36%|███▋      | 31.0M/85.4M [00:04<00:03, 14.7MB/s]S3:  39%|███▊      | 33.0M/85.4M [00:04<00:04, 11.3MB/s]S3:  44%|████▍     | 38.0M/85.4M [00:04<00:03, 15.5MB/s]S3:  47%|████▋     | 40.0M/85.4M [00:04<00:03, 14.3MB/s]S3:  50%|█████     | 43.0M/85.4M [00:05<00:03, 13.2MB/s]S3:  53%|█████▎    | 45.0M/85.4M [00:05<00:03, 12.5MB/s]S3:  55%|█████▌    | 47.0M/85.4M [00:05<00:03, 12.1MB/s]S3:  57%|█████▋    | 49.0M/85.4M [00:05<00:02, 13.0MB/s]S3:  60%|█████▉    | 51.0M/85.4M [00:05<00:02, 12.4MB/s]S3:  62%|██████▏   | 53.0M/85.4M [00:06<00:02, 12.0MB/s]S3:  64%|██████▍   | 55.0M/85.4M [00:06<00:02, 11.8MB/s]S3:  68%|██████▊   | 58.0M/85.4M [00:06<00:02, 11.6MB/s]S3:  70%|███████   | 60.0M/85.4M [00:06<00:02, 11.5MB/s]S3:  73%|███████▎  | 62.0M/85.4M [00:06<00:01, 12.3MB/s]S3:  75%|███████▍  | 64.0M/85.4M [00:07<00:01, 12.0MB/s]S3:  77%|███████▋  | 66.0M/85.4M [00:07<00:01, 11.8MB/s]S3:  81%|████████  | 69.0M/85.4M [00:07<00:01, 11.8MB/s]S3:  83%|████████▎ | 71.0M/85.4M [00:07<00:01, 12.5MB/s]S3:  87%|████████▋ | 74.0M/85.4M [00:07<00:00, 13.8MB/s]S3:  89%|████████▉ | 76.0M/85.4M [00:08<00:00, 13.0MB/s]S3:  92%|█████████▏| 79.0M/85.4M [00:08<00:00, 12.4MB/s]S3:  94%|█████████▍| 80.7M/85.4M [00:08<00:00, 12.9MB/s]S3:  97%|█████████▋| 82.7M/85.4M [00:08<00:00, 11.0MB/s]S3:  99%|█████████▉| 84.7M/85.4M [00:09<00:00, 8.59MB/s]S3: 100%|██████████| 85.4M/85.4M [00:09<00:00, 9.83MB/s]
+/usr/local/lib/python3.11/dist-packages/moabb/datasets/bnci/base.py:456: FutureWarning: Montage name 'standard_1005' is deprecated and will be removed in MNE 1.14. Use 'colin27_1005' instead.
+  montage = make_standard_montage("standard_1005")
+/usr/local/lib/python3.11/dist-packages/moabb/datasets/bnci/base.py:456: FutureWarning: Montage name 'standard_1005' is deprecated and will be removed in MNE 1.14. Use 'colin27_1005' instead.
+  montage = make_standard_montage("standard_1005")
+/usr/local/lib/python3.11/dist-packages/moabb/datasets/bnci/base.py:456: FutureWarning: Montage name 'standard_1005' is deprecated and will be removed in MNE 1.14. Use 'colin27_1005' instead.
+  montage = make_standard_montage("standard_1005")
+/usr/local/lib/python3.11/dist-packages/moabb/datasets/bnci/base.py:456: FutureWarning: Montage name 'standard_1005' is deprecated and will be removed in MNE 1.14. Use 'colin27_1005' instead.
+  montage = make_standard_montage("standard_1005")
+/usr/local/lib/python3.11/dist-packages/moabb/datasets/bnci/base.py:456: FutureWarning: Montage name 'standard_1005' is deprecated and will be removed in MNE 1.14. Use 'colin27_1005' instead.
+  montage = make_standard_montage("standard_1005")
+/usr/local/lib/python3.11/dist-packages/moabb/datasets/bnci/base.py:456: FutureWarning: Montage name 'standard_1005' is deprecated and will be removed in MNE 1.14. Use 'colin27_1005' instead.
+  montage = make_standard_montage("standard_1005")
+/usr/local/lib/python3.11/dist-packages/moabb/datasets/bnci/base.py:456: FutureWarning: Montage name 'standard_1005' is deprecated and will be removed in MNE 1.14. Use 'colin27_1005' instead.
+  montage = make_standard_montage("standard_1005")
+/usr/local/lib/python3.11/dist-packages/moabb/datasets/bnci/base.py:456: FutureWarning: Montage name 'standard_1005' is deprecated and will be removed in MNE 1.14. Use 'colin27_1005' instead.
+  montage = make_standard_montage("standard_1005")
+/usr/local/lib/python3.11/dist-packages/moabb/datasets/bnci/base.py:456: FutureWarning: Montage name 'standard_1005' is deprecated and will be removed in MNE 1.14. Use 'colin27_1005' instead.
+  montage = make_standard_montage("standard_1005")
+/usr/local/lib/python3.11/dist-packages/moabb/datasets/bnci/base.py:456: FutureWarning: Montage name 'standard_1005' is deprecated and will be removed in MNE 1.14. Use 'colin27_1005' instead.
+  montage = make_standard_montage("standard_1005")
+/usr/local/lib/python3.11/dist-packages/moabb/datasets/bnci/base.py:456: FutureWarning: Montage name 'standard_1005' is deprecated and will be removed in MNE 1.14. Use 'colin27_1005' instead.
+  montage = make_standard_montage("standard_1005")
+/usr/local/lib/python3.11/dist-packages/moabb/datasets/bnci/base.py:456: FutureWarning: Montage name 'standard_1005' is deprecated and will be removed in MNE 1.14. Use 'colin27_1005' instead.
+  montage = make_standard_montage("standard_1005")
+/usr/local/lib/python3.11/dist-packages/moabb/datasets/bnci/base.py:456: FutureWarning: Montage name 'standard_1005' is deprecated and will be removed in MNE 1.14. Use 'colin27_1005' instead.
+  montage = make_standard_montage("standard_1005")
+/usr/local/lib/python3.11/dist-packages/moabb/datasets/bnci/base.py:456: FutureWarning: Montage name 'standard_1005' is deprecated and will be removed in MNE 1.14. Use 'colin27_1005' instead.
+  montage = make_standard_montage("standard_1005")
+/usr/local/lib/python3.11/dist-packages/moabb/datasets/bnci/base.py:456: FutureWarning: Montage name 'standard_1005' is deprecated and will be removed in MNE 1.14. Use 'colin27_1005' instead.
+  montage = make_standard_montage("standard_1005")
+/usr/local/lib/python3.11/dist-packages/moabb/datasets/bnci/base.py:456: FutureWarning: Montage name 'standard_1005' is deprecated and will be removed in MNE 1.14. Use 'colin27_1005' instead.
+  montage = make_standard_montage("standard_1005")
+/usr/local/lib/python3.11/dist-packages/moabb/datasets/bnci/base.py:456: FutureWarning: Montage name 'standard_1005' is deprecated and will be removed in MNE 1.14. Use 'colin27_1005' instead.
+  montage = make_standard_montage("standard_1005")
+/usr/local/lib/python3.11/dist-packages/moabb/datasets/bnci/base.py:456: FutureWarning: Montage name 'standard_1005' is deprecated and will be removed in MNE 1.14. Use 'colin27_1005' instead.
+  montage = make_standard_montage("standard_1005")
+Finished downloading nm000139 v1.0.3.
+[data] bnci2014_001 subject 9: X(576, 22, 800)
+/usr/local/lib/python3.11/dist-packages/braindecode/models/eegpt.py:497: FutureWarning: Montage name 'standard_1020' is deprecated and will be removed in MNE 1.14. Use 'colin27_1020' instead.
+  montage = mne.channels.make_standard_montage("standard_1020")
+/usr/local/lib/python3.11/dist-packages/braindecode/models/eegpt.py:1452: FutureWarning: Montage name 'standard_1020' is deprecated and will be removed in MNE 1.14. Use 'colin27_1020' instead.
+  montage = make_standard_montage("standard_1020")
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Your IP address has downloaded a large amount without being logged in over the last 30 days. To protect our platform health, once it reaches the max quota for anonymous downloads, downloads will be throttled or blocked. Log in to use your account's own allowance.
