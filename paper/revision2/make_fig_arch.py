@@ -48,7 +48,7 @@ arrow(1.85, 4.55, 1.85, 4.25); arrow(1.85, 2.35, 1.85, 2.05)
 
 # column 2: source training
 label(3.9, 6.95, "(b) Source training (source labels only)")
-box(3.9, 5.05, 3.7, 1.75, "Per-subject Euclidean alignment\n$\\tilde X = R^{-1/2} X$, $R$ = mean covariance\nof the subject's trials (Eq. 1)", fc=BLUE)
+box(3.9, 5.05, 3.7, 1.75, "Per-subject Euclidean alignment\n$\\tilde X = R^{-1/2} X$, $R$ = mean covariance\nof the subject's trials", fc=BLUE)
 box(3.9, 2.35, 1.75, 2.4, "CBraMod-LoRA\nfrozen pretrained\nencoder, rank-8\nLoRA, 2-layer\nhead (≤30 ep.)", fc=BLUE)
 box(5.85, 2.35, 1.75, 2.4, "EEGNet\n≈3 k parameters,\ntrained from\nscratch\n(≤100 ep.)", fc=ORANGE)
 box(3.9, 0.25, 3.7, 1.8, "Source model $f_\\theta$\nAdamW, early stopping on a 10 %\nvalidation split; checkpoint archived", fc="white")
