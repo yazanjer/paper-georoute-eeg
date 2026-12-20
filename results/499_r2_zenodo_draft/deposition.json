@@ -6,6 +6,11 @@
  "bucket": "https://zenodo.org/api/files/b8e7573a-6df7-4ba0-bee1-9ed9f794f4fb",
  "files": [
   {
+   "name": "r2_models_lee2019_mi_cbramod_s2.zip",
+   "size": 199773788,
+   "checksum": "68e2f1a3aea66ffae993340e9b204133"
+  },
+  {
    "name": "r2_models_lee2019_mi_eegnet_s1.zip",
    "size": 121944,
    "checksum": "2bf202199a9b55bb7dfecfdaa308deef"
