@@ -117,28 +117,30 @@ MDM, TS+LR & OAS covariances, per-subject Riemannian re-centring; MDM (pyRiemann
 
 Every TTA method sees the same stream (Fig.~\ref{fig:protocol}). Session~1 of the target subject is played first as an unscored warm-up, then the scored session, in chronological order and in batches of 32 trials. \rev{The order of the target stream is fixed by the recording order; it never changes across seeds, methods or backbones. The seed changes only the source model: its initialisation, the trial-level validation split and the order of source mini-batches. The mini-batch order inside SHOT-IM uses a fixed generator (seed 0) and is identical for every run.} Euclidean alignment of the stream is computed online from all past and current trials, using shrinkage covariance estimates (Oracle Approximating Shrinkage, OAS~\cite{chen2010oas}). No target label is ever used\rev{; this was verified by re-running the pipeline with the scored labels randomly permuted, which leaves every prediction unchanged (Data Availability)}. Algorithm~\ref{alg:stream} states the procedure exactly as implemented.
 
-\rev{\textbf{Information access and latency.} Table~\ref{tab:access} lists, for each method, which unlabelled target trials can influence the prediction of a trial. With batches of 32, the alignment reference, the T3A support set, the LAME graph and the RCTTA prototypes all include the current batch before its predictions are returned, so a prediction can depend on up to 31 later trials of the same batch. Predictions are therefore issued once per batch, i.e.\ after about 4 minutes of recording on BCI IV-2a ($\approx$8\,s per trial) and about 7 minutes on Lee2019-MI ($\approx$13\,s per trial); we call this setting \emph{batch-causal}. Tent returns the predictions computed before its gradient step, but its normalisation layers use statistics of the current batch (EEGNet's batch normalisation; CBraMod uses layer normalisation, which is computed per trial). SHOT-IM and RCTTA offline are \emph{transductive}: they adapt on all trials of both sessions and then re-predict the scored session, so their predictions depend on future trials of that session; they are an upper reference, not a deployable online decoder. A \emph{sample-causal} decoder, whose prediction for a trial depends only on that trial and earlier ones, is obtained by running the same code with batches of one trial (Section 4.2 of the main text).}
+\rev{\textbf{Information access and latency.} Table~\ref{tab:access} lists, for each method, which unlabelled target trials can influence the prediction of a trial. Every online method predicts a batch of 32 trials before it adapts on it, as the protocol requires: the batch is aligned with the mean covariance of earlier trials only (the first batch of the stream, which has no past, is aligned with itself and lies in the unscored warm-up); T3A, RCTTA and MDM-RC classify the batch with the state left by earlier batches and then update; LAME builds the graph of each trial from the 31 preceding trials and the trial itself and keeps only that trial's output; Tent classifies the batch in evaluation mode, without current-batch statistics, and then takes its gradient step. The prediction of a trial therefore depends only on earlier trials and on the trial itself (tests/test\_causality.py checks this by replacing all later trials with noise). Predictions are still returned once per batch, i.e.\ after about 4 minutes of recording on BCI IV-2a ($\approx$8\,s per trial) and about 7 minutes on Lee2019-MI ($\approx$13\,s per trial). SHOT-IM and RCTTA offline are \emph{transductive}: they adapt on all trials of both sessions and then re-predict the scored session, so their predictions depend on future trials of that session; they are an upper reference, not a deployable online decoder. A decoder that also returns each prediction immediately is obtained by running the same code with batches of one trial (\emph{sample-causal}, Section 4.2 of the main text).}
 
-\rev{\textbf{Session boundary.} On BCI IV-2a the warm-up session has 288 trials, a multiple of 32, so no batch mixes sessions. On Lee2019-MI the warm-up has 100 trials, so the fourth batch holds the last 4 warm-up and the first 28 scored trials; it is processed as one batch and only its 28 scored trials are scored. With batches of one trial no batch crosses the boundary.}
+\rev{\textbf{Deviation from the protocol.} The benchmark code (commit \texttt{47b26bd}, committed 5\,h 36\,min before the protocol was frozen in commit \texttt{60c9c6c} on 24 September 2026, and not changed afterwards) used the current batch before returning its predictions: the alignment reference included the current batch, T3A added the batch to its supports, LAME built its graph within the batch, RCTTA and MDM-RC updated their means and prototypes with the batch, and Tent's prediction used EEGNet's current-batch normalisation statistics. A prediction could therefore depend on up to 31 later trials of its batch (\emph{batch-causal}). The original benchmark (jobs 100--134) and the first-revision runs (jobs 400--414) used this order. All online cells were re-run with the same five seeds in the protocol order (jobs 500--519, option \texttt{--order strict}); the same source models were also evaluated in the original order, which reproduces the original benchmark, and Table~\ref{tab:strict} gives both. The online results of the main text are the strict ones. The dated deviation record is \texttt{docs/DEVIATIONS.md}; \texttt{results/PROVENANCE.csv} gives, for every job, its commit, its start and end time, its command and the hashes of the code it executed.}
+
+\rev{\textbf{Session boundary.} On BCI IV-2a the warm-up session has 288 trials, a multiple of 32, so no batch mixes sessions. On Lee2019-MI the warm-up has 100 trials, so the fourth batch holds the last 4 warm-up and the first 28 scored trials; it is processed as one batch and only its 28 scored trials are scored. With batches of one trial no batch crosses the boundary. In the strict order this batch is aligned with the reference of the 96 preceding warm-up trials.}
 
 \begin{table}[!htbp]
 \centering
-\caption{\rev{Information available to each method when it predicts a target trial (batch size $B=32$ unless stated). ``Current batch'' means that the prediction of a trial can depend on later trials of the same batch.}}
+\caption{\rev{Information available to each method when it predicts a target trial (batch size $B=32$ unless stated), in the protocol order used for all online results of the main text. In the original order (jobs 100--134 and 400--414) every online method also used the later trials of the current batch (Table~\ref{tab:strict}).}}
 \label{tab:access}
-\revfloat
 \setlength{\tabcolsep}{3pt}
 \begin{adjustbox}{max width=\textwidth}
 \begin{tabular}{@{}>{\raggedright\arraybackslash}p{2.6cm}>{\raggedright\arraybackslash}p{4.4cm}>{\raggedright\arraybackslash}p{3.5cm}>{\raggedright\arraybackslash}p{2.6cm}@{}}
 \toprule
-Method & Target trials used for a prediction & Retained prediction & Setting \\
+Method & Target trials used for a prediction & Returned prediction & Setting \\
 \midrule
-Source & past + current batch (alignment) & forward pass & batch-causal \\
-T3A, LAME & past + current batch & after adding the batch & batch-causal \\
-Tent & past + current batch (alignment, batch statistics) & before the gradient step & batch-causal \\
-RCTTA, RCTTA+T3A, MDM-RC & past + current batch & after the EM update & batch-causal \\
+Source & earlier trials (alignment) + the trial & forward pass & online \\
+T3A & earlier trials + the trial & before the batch is added to the supports & online \\
+LAME & 31 preceding trials + the trial & that trial's refined posterior & online \\
+Tent & earlier trials (alignment, adapted parameters) + the trial; evaluation-mode normalisation & before the gradient step & online \\
+RCTTA, RCTTA+T3A, MDM-RC & earlier trials + the trial & before the update & online \\
 SHOT-IM, RCTTA offline & all trials of both sessions & re-prediction after adaptation & transductive \\
-SHOT-IM (warm-up only) & warm-up session only for adaptation; past + current batch for alignment & after adaptation on warm-up & batch-causal \\
-Any method with $B=1$ & past + current trial & as above & sample-causal \\
+SHOT-IM (warm-up only) & warm-up session for adaptation; earlier trials for alignment & after adaptation on warm-up & online \\
+Any method with $B=1$ & earlier trials + the trial & as above, returned at once & sample-causal \\
 \bottomrule
 \end{tabular}
 \end{adjustbox}
@@ -152,9 +154,9 @@ Any method with $B=1$ & past + current trial & as above & sample-causal \\
 \Ensure accuracy on $S_{\mathrm{last}}$
 \State $\Sigma \gets 0$, $n\gets 0$; initialise $\mathcal{A}$ from $f_\theta$ \Comment{no target labels are used}
 \For{each batch $X_b$ of $S_1 \Vert S_{\mathrm{last}}$ in chronological order}
-  \State $\Sigma \gets \Sigma + \sum_{i\in b} \mathrm{OAS}(X_i)$;\ \ $n \gets n + |b|$
-  \State $R \gets (\Sigma/n)^{-1/2}$;\ \ $\tilde X_b \gets R\,X_b$ \Comment{online EA, includes batch $b$}
-  \State \rev{$\hat p_b \gets \mathcal{A}.\textsc{Step}(\tilde X_b)$} \Comment{\rev{predictions of batch $b$ (Table~\ref{tab:access})}}
+  \State \rev{$R \gets (\Sigma/n)^{-1/2}$ if $n>0$, else the reference of $X_b$ itself;\ \ $\tilde X_b \gets R\,X_b$} \Comment{\rev{online EA, earlier trials only}}
+  \State \rev{$\hat p_b \gets \mathcal{A}.\textsc{Predict}(\tilde X_b)$} \Comment{\rev{state left by earlier batches}}
+  \State \rev{$\mathcal{A}.\textsc{Update}(\tilde X_b)$;\ \ $\Sigma \gets \Sigma + \sum_{i\in b} \mathrm{OAS}(X_i)$;\ \ $n \gets n + |b|$} \Comment{\rev{after the prediction}}
   \State store $\arg\max \hat p_i$ for every $i\in b$ that belongs to $S_{\mathrm{last}}$ \rev{(a batch may contain both sessions)}
 \EndFor
 \State \textbf{if} $\mathcal{A}$ is transductive (SHOT-IM, RCTTA offline) \textbf{then} adapt on all aligned trials $\tilde X_{S_1\Vert S_{\mathrm{last}}}$ and re-predict $S_{\mathrm{last}}$
@@ -165,7 +167,7 @@ Any method with $B=1$ & past + current trial & as above & sample-causal \\
 \begin{figure}[!htbp]
 \centering
 \includegraphics{figures/fig_protocol.pdf}
-\caption{Benchmark protocol. A source model is trained on labelled source subjects only. The target subject's sessions are then streamed without labels: session~1 is an unscored warm-up and the last session is scored. Alignment is estimated online, \rev{and each online method returns its predictions for a batch at the point listed in Table~\ref{tab:access}}. The same stream is used for all methods, backbones and seeds.}
+\caption{Benchmark protocol. A source model is trained on labelled source subjects only. The target subject's sessions are then streamed without labels: session~1 is an unscored warm-up and the last session is scored. Alignment is estimated online \rev{from earlier trials, and each online method predicts a batch before it adapts on it (Table~\ref{tab:access})}. The same stream is used for all methods, backbones and seeds.}
 \label{fig:protocol}
 \end{figure}
 
@@ -184,14 +186,14 @@ Table~\ref{tab:tta} lists the pre-specified method set. Fig.~\ref{fig:models_fm}
 Method & Family & Updates & Setting \\
 \midrule
 Source & none & -- & -- \\
-T3A~\cite{iwasawa2021t3a} & gradient-free, \rev{batch-causal} & last-layer prototypes & 20 supports/class \\
-LAME~\cite{boudiaf2022lame} & gradient-free, \rev{batch-causal} & output posteriors & 5-NN graph, 10 iter. \\
-Tent~\cite{wang2021tent} & gradient, \rev{batch-causal} & normalisation scale/shift & SGD, mom.\ 0.9, lr $10^{-3}$, $10^{-4}$ \\
+T3A~\cite{iwasawa2021t3a} & gradient-free, \rev{online} & last-layer prototypes & 20 supports/class \\
+LAME~\cite{boudiaf2022lame} & gradient-free, \rev{online} & output posteriors & 5-NN graph over the 31 preceding trials, 10 iter. \\
+Tent~\cite{wang2021tent} & gradient, \rev{online} & normalisation scale/shift & SGD, mom.\ 0.9, lr $10^{-3}$, $10^{-4}$ \\
 SHOT-IM~\cite{liang2020shot} & gradient, \rev{transductive} & all but last layer & Adam, 10 epochs, lr $10^{-4}$, $10^{-5}$ \\
-\rev{SHOT-IM (warm-up only)} & \rev{gradient, batch-causal} & \rev{all but last layer} & \rev{as SHOT-IM, warm-up trials only} \\
-MDM-RC & Riemannian, \rev{batch-causal} & target re-centring & MDM, 8--30\,Hz \\
-RCTTA (\S\ref{sec:rctta}) & gradient-free, \rev{batch-causal} & target Riemannian prototypes & $\lambda=1$, $n_0=20$ \\
-RCTTA+T3A & gradient-free, \rev{batch-causal} & both & as above \\
+\rev{SHOT-IM (warm-up only)} & \rev{gradient, online} & \rev{all but last layer} & \rev{as SHOT-IM, warm-up trials only} \\
+MDM-RC & Riemannian, \rev{online} & target re-centring & MDM, 8--30\,Hz \\
+RCTTA (\S\ref{sec:rctta}) & gradient-free, \rev{online} & target Riemannian prototypes & $\lambda=1$, $n_0=20$ \\
+RCTTA+T3A & gradient-free, \rev{online} & both & as above \\
 \rev{RCTTA offline} & \rev{gradient-free, transductive} & \rev{as RCTTA, final EM pass} & \rev{as above} \\
 \bottomrule
 \end{tabular}
@@ -206,13 +208,13 @@ RCTTA+T3A & gradient-free, \rev{batch-causal} & both & as above \\
 \Statex \textbf{T3A} (gradient-free; $M=20$, $\tau=0.1$)
 \State \textbf{init:} support set $\mathcal{S}_c \gets \{\bar w_c\}$ (normalised head row $c$), entropy $0$
 \State $z_i \gets g_\phi(\tilde x_i)$;\ \ $p_i \gets \mathrm{softmax}(W z_i + b)$;\ \ $H_i \gets -\sum_c p_{ic}\log p_{ic}$
-\State add $(\bar z_i, H_i)$ of \rev{every trial of the batch} to $\mathcal{S}_{\arg\max p_i}$; keep the $M$ lowest-entropy supports per class
-\State $\mu_c \gets \mathrm{mean}(\mathcal{S}_c)$;\ \ \Return $\hat p_{ic} \propto \exp(\langle \bar z_i, \bar\mu_c\rangle/\tau)$ \Comment{\rev{uses the updated supports}}
+\State $\mu_c \gets \mathrm{mean}(\mathcal{S}_c)$;\ \ $\hat p_{ic} \propto \exp(\langle \bar z_i, \bar\mu_c\rangle/\tau)$ \Comment{\rev{supports of earlier batches}}
+\State \rev{\textbf{after} returning $\hat p_b$:} add $(\bar z_i, H_i)$ of every trial of the batch to $\mathcal{S}_{\arg\max p_i}$; keep the $M$ lowest-entropy supports per class
 \Statex \textbf{Tent} (gradient; SGD, momentum 0.9, lr $\eta\in\{10^{-3},10^{-4}\}$)
 \State \textbf{init:} trainable $\psi \gets$ affine params of all LayerNorm (CBraMod) / BatchNorm (EEGNet) layers; freeze the rest
-\State normalisation layers use current-batch statistics; dropout off
-\State $\hat p_b \gets \mathrm{softmax}(f_\theta(\tilde X_b))$ \Comment{\rev{returned before the update}}
-\State $\psi \gets \psi - \eta\,\nabla_\psi \tfrac{1}{|b|}\sum_i H(\hat p_i)$ \Comment{one step per batch, never reset}
+\State \rev{$\hat p_b \gets \mathrm{softmax}(f_\theta(\tilde X_b))$ in evaluation mode (running statistics)} \Comment{\rev{returned before the update}}
+\State \rev{for the update:} normalisation layers use current-batch statistics; dropout off
+\State $\psi \gets \psi - \eta\,\nabla_\psi \tfrac{1}{|b|}\sum_i H(p_i)$, \rev{$p_i$ from the training-mode pass} \Comment{one step per batch, never reset}
 \Statex \textbf{SHOT-IM} (gradient, \rev{transductive}; Adam, 10 epochs, mini-batch 32, lr $\eta\in\{10^{-4},10^{-5}\}$)
 \State trainable: all parameters except the linear head (CBraMod: frozen encoder \emph{and} LoRA, plus MLP pre-head)
 \State \rev{use the trials exactly as aligned online in Algorithm~\ref{alg:stream} (each with the reference available at its batch)}
@@ -266,21 +268,24 @@ Both methods failed their criteria, which were committed before the first real-d
 \end{algorithm}
 
 \begin{algorithm}[!htbp]
-\caption{RCTTA: Riemannian co-training at test time (one online step)}
+\caption{RCTTA: Riemannian co-training at test time (one online step\rev{, prediction before update})}
 \label{alg:rctta}
 \begin{algorithmic}[1]
-\Require aligned batch $\tilde X_b$; decoder posteriors $p^{\mathrm{dec}}_b$ (source or T3A); memory $\mathcal{C}$ (covariances) and $\mathcal{P}$ (decoder posteriors); $N_c$ classes; $\lambda=1$, $n_0=20$, 5 EM iterations
+\Require aligned batch $\tilde X_b$; decoder posteriors $p^{\mathrm{dec}}_b$ (source or T3A); memory $\mathcal{C}$ (covariances) and $\mathcal{P}$ (decoder posteriors) \rev{of earlier batches; reference $M$, scale $s$, prototypes $\mu_c$ and temperature $\tau$ from the last update}; $N_c$ classes; $\lambda=1$, $n_0=20$, 5 EM iterations
 \Ensure fused posteriors $q_b$
-\State $\mathcal{C} \gets \mathcal{C}\cup\{\mathrm{OAS}(\mathrm{BP}_{8\text{--}30}(x)) : x\in\tilde X_b\}$;\ \ $\mathcal P \gets \mathcal P \cup p^{\mathrm{dec}}_b$;\ \ $n\gets|\mathcal C|$
-\State \textbf{if} $n < 2N_c$ \textbf{then return} $p^{\mathrm{dec}}_b$
-\State $M \gets \mathrm{RiemannianMean}(\mathcal C)$;\ \ $t_i \gets \mathrm{Log}_M(C_i)$ for $C_i\in\mathcal C$, scaled to unit mean norm
+\State \rev{\textbf{Predict:} \textbf{if} no update has been made \textbf{then} $q_b \gets p^{\mathrm{dec}}_b$ \textbf{else}}
+\State \rev{\quad $t_i \gets \mathrm{Log}_M(\mathrm{OAS}(\mathrm{BP}_{8\text{--}30}(x_i)))/s$ for $x_i\in\tilde X_b$;\ \ $\lambda_{\mathrm{eff}} \gets \lambda\,|\mathcal C|/(|\mathcal C|+n_0)$}
+\State \rev{\quad $q_{ic} \gets \mathrm{softmax}_c\big(\log p^{\mathrm{dec}}_{ic} + \lambda_{\mathrm{eff}} \log \mathrm{softmax}_c(-\lVert t_i-\mu_c\rVert^2/\tau)\big)$;\ \ \textbf{return} $q_b$} \Comment{\rev{earlier batches only}}
+\State \rev{\textbf{Update} (after the prediction):} $\mathcal{C} \gets \mathcal{C}\cup\{\mathrm{OAS}(\mathrm{BP}_{8\text{--}30}(x)) : x\in\tilde X_b\}$;\ \ $\mathcal P \gets \mathcal P \cup p^{\mathrm{dec}}_b$;\ \ $n\gets|\mathcal C|$
+\State \textbf{if} $n < 2N_c$ \textbf{then} \rev{keep the decoder posteriors for the next batch}
+\State $M \gets \mathrm{RiemannianMean}(\mathcal C)$;\ \ $t_i \gets \mathrm{Log}_M(C_i)$ for $C_i\in\mathcal C$, scaled to unit mean norm \rev{(scale $s$)}
 \State $\lambda_{\mathrm{eff}} \gets \lambda\, n/(n+n_0)$;\ \ $q \gets \mathcal P$
 \For{5 iterations} \Comment{soft EM on the whole stream so far}
   \State $\omega_{ic} \gets q_{ic}\max_c q_{ic}$ \Comment{confidence-weighted responsibilities}
   \State $\mu_c \gets \sum_i \omega_{ic} t_i / \sum_i \omega_{ic}$;\ \ $d^2_{ic}\gets\lVert t_i-\mu_c\rVert^2$;\ \ $\tau\gets\mathrm{median}(d^2)$
   \State $q_i \gets \mathrm{softmax}_c\big(\log \mathcal P_{ic} + \lambda_{\mathrm{eff}} \log \mathrm{softmax}_c(-d^2_{ic}/\tau)\big)$
 \EndFor
-\State \Return $q$ restricted to the trials of batch $b$ \Comment{\rev{includes the current batch}}
+\State \rev{keep $M$, $s$, $\mu_c$, $\tau$ for the prediction of the next batch} \Comment{\rev{the original order returned $q$ of batch $b$ from this EM step}}
 \end{algorithmic}
 \end{algorithm}
 
@@ -306,6 +311,7 @@ where $t_i$ is the tangent vector, $\tau$ the median squared distance and $n$ th
 %======================================================================
 
 \section{Additional Results}
+The online results of the main text use the protocol order (jobs 500--519). The per-subject changes, heatmaps, rank-based comparisons, effect sizes, balanced accuracy, $\kappa$, online dynamics and per-subject tables of this section are analyses of the original benchmark runs (jobs 100--134, original order); Table~\ref{tab:strict} gives every online cell in both orders.
 \subsection{Per-Subject Changes}
 Fig.~\ref{fig:delta} shows the per-subject change of every method relative to the same backbone's source model.
 \begin{figure}[!htbp]
@@ -605,27 +611,11 @@ To show how the source models train and how each online method evolves along the
 
 
 \subsection{Pre-Specified Hypotheses}
-Table~\ref{tab:hyp} collects the verdicts. \rev{H1 and H2 are confirmed on Lee2019-MI. On BCI IV-2a both effects have the predicted sign and bootstrap intervals that exclude zero, but their pre-specified tests do not reach significance (Wilcoxon $p=0.074$; T3A, Holm-corrected $p=0.070$); with nine subjects the smallest attainable two-sided Wilcoxon $p$ is 0.0039 before correction, and percentile bootstrap intervals are optimistic for so few subjects, so we call these results directional rather than confirmed.} H3 holds only partly: the instability is specific to the adaptation method (SHOT-IM) rather than universal to gradient TTA. \rev{H4 is supported where the intervals exclude the 1.5\,pp margin (all contrasts on Lee2019-MI and RCTTA on BCI IV-2a) and inconclusive for GeoRoute on BCI IV-2a; failing to detect a geometry contribution is not by itself evidence that none exists.}
+Table~\ref{tab:hyp} collects the verdicts, with the online methods in the protocol order. \rev{H1 and H2 are confirmed on Lee2019-MI. On BCI IV-2a both effects have the predicted sign and bootstrap intervals that exclude zero, but their pre-specified tests do not reach significance; with nine subjects the smallest attainable two-sided Wilcoxon $p$ is 0.0039 before correction, and percentile bootstrap intervals are optimistic for so few subjects, so we call these results directional rather than confirmed.} H3 is supported descriptively on both datasets: CBraMod-LoRA ends below its source model more often than EEGNet+EA with Tent and with SHOT-IM. In the original batch order, Tent showed no such difference on Lee2019-MI (CBraMod $-$ EEGNet: $-$5.6\,pp [$-$16.3, 5.2]) and H3 was only partly supported. \rev{H4 is supported where the intervals exclude the 1.5\,pp margin (all contrasts on Lee2019-MI and RCTTA on BCI IV-2a) and inconclusive for GeoRoute on BCI IV-2a; failing to detect a geometry contribution is not by itself evidence that none exists.}
 
-\begin{table}[!htbp]
-\centering
-\caption{Verdicts on the pre-specified hypotheses. Paired differences with 95\,\% bootstrap CIs over subjects; confirmed = pre-specified test significant after the pre-specified correction.}
-\label{tab:hyp}
-\revfloat
-\setlength{\tabcolsep}{4pt}
-\begin{adjustbox}{max width=\textwidth}
-\begin{tabular}{@{}>{\raggedright\arraybackslash}p{3.4cm}>{\raggedright\arraybackslash}p{4.4cm}>{\raggedright\arraybackslash}p{4.4cm}>{\raggedright\arraybackslash}p{4.4cm}@{}}
-\toprule
-Hypothesis & BCI IV-2a & Lee2019-MI & Verdict \\
-\midrule
-H1: EEGNet+EA source $\ge$ CBraMod-LoRA source & +4.1\,pp [0.8, 7.4], 6/0/3, $p=0.074$ & +2.9\,pp [1.5, 4.3], 39/0/15, $p=1.5{\times}10^{-4}$ & \textbf{Confirmed} on Lee2019-MI; \textbf{directional} on BCI IV-2a \\
-H2: T3A improves CBraMod & +3.7\,pp [1.7, 6.1], 8/1/0, Holm $p=0.070$ & +1.8\,pp [1.1, 2.6], 40/4/10, Holm $p=8.4{\times}10^{-6}$ & \textbf{Confirmed} on Lee2019-MI; \textbf{directional} on BCI IV-2a \\
-H3: gradient TTA less stable on CBraMod (share of runs below source, aggressive lr; CBraMod $-$ EEGNet) & Tent +64.4 [51.1, 75.6]; SHOT-IM +68.9 [42.2, 93.3]\,pp & Tent $-$5.6 [$-$16.3, 5.2]; SHOT-IM +47.4 [37.0, 57.4]\,pp & \textbf{Partly supported} (descriptive): SHOT-IM on both datasets, Tent on BCI IV-2a only \\
-H4: GeoRoute / RCTTA add $<1.5$\,pp over the best geometry-free alternative & GeoRoute vs shared +0.6 [$-$1.0, 2.8]; RCTTA+T3A vs T3A +0.4 [$-$0.1, 0.8] & GeoRoute vs shared +0.3 [$-$0.4, 1.0]; RCTTA+T3A vs T3A +0.0 [$-$0.2, 0.1] & \textbf{Supported} on Lee2019-MI and for RCTTA on BCI IV-2a (CI excludes 1.5\,pp); \textbf{inconclusive} for GeoRoute on BCI IV-2a \\
-\bottomrule
-\end{tabular}
-\end{adjustbox}
-\end{table}
+\input{revision2_hyp.tex}
+
+
 
 
 %======================================================================
@@ -686,6 +676,11 @@ MDM (RA) & 48.6 & 21.9 & 54.9 & 44.4 & 27.4 & 34.7 & 36.1 & 40.6 & 62.5 & 41.2 \
 
 
 
+
+\subsection{Protocol Order and Original Order}
+Table~\ref{tab:strict} compares, for every online cell, the protocol order used for the online results of the main text with the original order, on the same source models, and with the value of the original benchmark runs. Run in the original order, the new runs reproduce the original benchmark; the protocol order lowers most online accuracies slightly, mainly because each batch is aligned with the reference of earlier trials only (the source models themselves change by the same amount).
+
+\input{revision2_strict.tex}
 
 \bibliographystyle{elsarticle-num}
 \bibliography{refs}
