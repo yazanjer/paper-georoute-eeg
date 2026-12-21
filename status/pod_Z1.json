@@ -1,1 +1,1 @@
-{"time": "2026-12-21T02:28:23Z", "pod": "sq6ewvsn6vd8fz", "gpu": "NVIDIA RTX A4000, 2 MiB, 16376 MiB, 0 %", "state": "running 520_r2_zenodo_publish", "agent_pid": 69}
+{"time": "2026-12-21T02:28:46Z", "pod": "sq6ewvsn6vd8fz", "gpu": "NVIDIA RTX A4000, 2 MiB, 16376 MiB, 0 %", "state": "idle", "agent_pid": 69}

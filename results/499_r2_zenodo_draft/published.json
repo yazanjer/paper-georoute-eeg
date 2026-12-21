@@ -1,0 +1,30 @@
+{
+ "id": 25414976,
+ "doi": "10.5281/zenodo.25414976",
+ "state": "done",
+ "submitted": true,
+ "html": "https://zenodo.org/records/25414976",
+ "record": "https://zenodo.org/record/25414976",
+ "files": [
+  "r2_models_bnci2014_001_cbramod_s0.zip",
+  "r2_models_bnci2014_001_cbramod_s1.zip",
+  "r2_models_bnci2014_001_cbramod_s2.zip",
+  "r2_models_bnci2014_001_cbramod_s3.zip",
+  "r2_models_bnci2014_001_cbramod_s4.zip",
+  "r2_models_bnci2014_001_eegnet_s0.zip",
+  "r2_models_bnci2014_001_eegnet_s1.zip",
+  "r2_models_bnci2014_001_eegnet_s2.zip",
+  "r2_models_bnci2014_001_eegnet_s3.zip",
+  "r2_models_bnci2014_001_eegnet_s4.zip",
+  "r2_models_lee2019_mi_cbramod_s0.zip",
+  "r2_models_lee2019_mi_cbramod_s1.zip",
+  "r2_models_lee2019_mi_cbramod_s2.zip",
+  "r2_models_lee2019_mi_cbramod_s3.zip",
+  "r2_models_lee2019_mi_cbramod_s4.zip",
+  "r2_models_lee2019_mi_eegnet_s0.zip",
+  "r2_models_lee2019_mi_eegnet_s1.zip",
+  "r2_models_lee2019_mi_eegnet_s2.zip",
+  "r2_models_lee2019_mi_eegnet_s3.zip",
+  "r2_models_lee2019_mi_eegnet_s4.zip"
+ ]
+}
