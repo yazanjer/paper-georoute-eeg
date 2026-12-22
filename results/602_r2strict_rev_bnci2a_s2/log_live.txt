@@ -1,6 +1,3 @@
-  montage = make_standard_montage("standard_1005")
-/usr/local/lib/python3.11/dist-packages/moabb/datasets/bnci/base.py:456: FutureWarning: Montage name 'standard_1005' is deprecated and will be removed in MNE 1.14. Use 'colin27_1005' instead.
-  montage = make_standard_montage("standard_1005")
 /usr/local/lib/python3.11/dist-packages/moabb/datasets/bnci/base.py:456: FutureWarning: Montage name 'standard_1005' is deprecated and will be removed in MNE 1.14. Use 'colin27_1005' instead.
   montage = make_standard_montage("standard_1005")
 /usr/local/lib/python3.11/dist-packages/moabb/datasets/bnci/base.py:456: FutureWarning: Montage name 'standard_1005' is deprecated and will be removed in MNE 1.14. Use 'colin27_1005' instead.
@@ -148,3 +145,6 @@ Finished downloading nm000139 v1.0.3.
 [fold 0] target 1 (cbramod): source=0.642 t3a=0.736 lame=0.618 tent=0.281
 [fold 1] target 2 (cbramod): source=0.434 t3a=0.438 lame=0.319 tent=0.396
 [fold 2] target 3 (cbramod): source=0.757 t3a=0.844 lame=0.684 tent=0.372
+[fold 3] target 4 (cbramod): source=0.500 t3a=0.552 lame=0.382 tent=0.507
+[fold 4] target 5 (cbramod): source=0.455 t3a=0.514 lame=0.420 tent=0.476
+[fold 5] target 6 (cbramod): source=0.410 t3a=0.444 lame=0.344 tent=0.285
