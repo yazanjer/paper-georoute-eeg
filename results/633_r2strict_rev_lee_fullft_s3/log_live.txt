@@ -49,3 +49,7 @@ Choosing from all possible events
 [fold 4] target 21 (cbramod): source=0.970 t3a=0.980 lame=0.980 tent=0.970
 [fold 4] target 33 (cbramod): source=0.960 t3a=0.980 lame=0.970 tent=0.960
 [fold 4] target 34 (cbramod): source=0.770 t3a=0.810 lame=0.800 tent=0.770
+[fold 4] target 38 (cbramod): source=0.770 t3a=0.870 lame=0.710 tent=0.770
+[fold 5] target 3 (cbramod): source=0.990 t3a=0.970 lame=0.980 tent=0.990
+[fold 5] target 11 (cbramod): source=0.700 t3a=0.700 lame=0.630 tent=0.700
+[fold 5] target 18 (cbramod): source=0.910 t3a=0.920 lame=0.920 tent=0.920
