@@ -2,7 +2,7 @@
 # REVISION 2 (IJIES 20267270): protocol-order (--order strict) re-run of revision-1 job 432.
 # Retry of job 632 (mirror download failed with a transient HTTP/2 error).
 # Original: Lee2019-MI seed 2, model fullft; protocol sensitivity
-# worker: S3
+# worker: T1
 set -e
 cd "$(dirname "$0")/../.."
 export OMP_NUM_THREADS=8 MKL_NUM_THREADS=8 OPENBLAS_NUM_THREADS=8 NUMEXPR_NUM_THREADS=8

@@ -10,7 +10,7 @@ if [ "${1:-}" = "_s" ] && [ -n "${GEOROUTE_WORKER:-}" ] && ls jobs/queue/6*_r2st
     git pull -q --rebase -X theirs 2>/dev/null || true
     left=0
     for j in jobs/queue/*.sh; do
-      w=$(grep -m1 '^# worker:' "$j" | awk '{print $3}'); [ "$w" = "$GEOROUTE_WORKER" ] || continue
+      w=$(grep -m1 '^# worker:' "$j" | awk '{print $3}' || true); [ "$w" = "$GEOROUTE_WORKER" ] || continue
       st="results/$(basename "$j" .sh)/status"; { [ -f "$st" ] && grep -qE 'done|failed' "$st"; } || left=$((left+1))
     done
     [ $left -eq 0 ] && break
