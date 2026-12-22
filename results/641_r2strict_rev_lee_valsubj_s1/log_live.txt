@@ -50,3 +50,18 @@ Choosing from all possible events
 [fold 4] target 33 (cbramod): source=0.920 t3a=0.920 lame=0.910 tent=0.940
 [fold 4] target 34 (cbramod): source=0.700 t3a=0.680 lame=0.650 tent=0.700
 [fold 4] target 38 (cbramod): source=0.750 t3a=0.800 lame=0.740 tent=0.750
+[fold 5] target 3 (cbramod): source=0.990 t3a=0.980 lame=0.990 tent=0.980
+[fold 5] target 11 (cbramod): source=0.630 t3a=0.690 lame=0.600 tent=0.660
+[fold 5] target 18 (cbramod): source=0.880 t3a=0.840 lame=0.850 tent=0.890
+[fold 5] target 26 (cbramod): source=0.830 t3a=0.800 lame=0.790 tent=0.810
+[fold 5] target 31 (cbramod): source=0.910 t3a=0.930 lame=0.910 tent=0.880
+[fold 5] target 32 (cbramod): source=0.920 t3a=0.930 lame=0.930 tent=0.930
+[fold 5] target 46 (cbramod): source=0.710 t3a=0.710 lame=0.670 tent=0.720
+[fold 5] target 48 (cbramod): source=0.590 t3a=0.590 lame=0.590 tent=0.610
+[fold 5] target 52 (cbramod): source=0.810 t3a=0.800 lame=0.790 tent=0.810
+Choosing from all possible events
+[data] purged 0.0 GB of lee2019_mi raw files; 44.3 GB free
+/usr/local/lib/python3.11/dist-packages/braindecode/models/eegpt.py:497: FutureWarning: Montage name 'standard_1020' is deprecated and will be removed in MNE 1.14. Use 'colin27_1020' instead.
+  montage = mne.channels.make_standard_montage("standard_1020")
+/usr/local/lib/python3.11/dist-packages/braindecode/models/eegpt.py:1452: FutureWarning: Montage name 'standard_1020' is deprecated and will be removed in MNE 1.14. Use 'colin27_1020' instead.
+  montage = make_standard_montage("standard_1020")
