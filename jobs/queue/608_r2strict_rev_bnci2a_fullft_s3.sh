@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 # REVISION 2 (IJIES 20267270): protocol-order (--order strict) re-run of revision-1 job 408.
 # Original: BCI IV-2a seed 3, CBraMod matched full fine-tuning (re-queued: the first queue overwrote names)
-# worker: S5
+# worker: S6
 set -e
 cd "$(dirname "$0")/../.."
 export OMP_NUM_THREADS=8 MKL_NUM_THREADS=8 OPENBLAS_NUM_THREADS=8 NUMEXPR_NUM_THREADS=8
