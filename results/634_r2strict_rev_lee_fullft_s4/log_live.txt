@@ -1,3 +1,12 @@
 curl: (56) OpenSSL SSL_read: error:0A000126:SSL routines::unexpected eof while reading, errno 0
 curl: (18) transfer closed with 5674848 bytes remaining to read
 curl: (18) transfer closed with 4934896 bytes remaining to read
+model.safetensors: OK
+Choosing from all possible events
+[data] purged 0.0 GB of lee2019_mi raw files; 45.6 GB free
+/usr/local/lib/python3.11/dist-packages/braindecode/models/eegpt.py:497: FutureWarning: Montage name 'standard_1020' is deprecated and will be removed in MNE 1.14. Use 'colin27_1020' instead.
+  montage = mne.channels.make_standard_montage("standard_1020")
+/usr/local/lib/python3.11/dist-packages/braindecode/models/eegpt.py:1452: FutureWarning: Montage name 'standard_1020' is deprecated and will be removed in MNE 1.14. Use 'colin27_1020' instead.
+  montage = make_standard_montage("standard_1020")
+[fold 0] target 1 (cbramod): source=0.830 t3a=0.840 lame=0.840 tent=0.830
+[fold 0] target 7 (cbramod): source=0.890 t3a=0.910 lame=0.880 tent=0.890
