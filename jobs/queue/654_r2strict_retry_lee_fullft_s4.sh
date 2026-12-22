@@ -2,7 +2,7 @@
 # REVISION 2 (IJIES 20267270): protocol-order (--order strict) re-run of revision-1 job 434.
 # Retry of job 634 (its pod stopped at the time limit before the job finished).
 # Original: Lee2019-MI seed 4, model fullft; protocol sensitivity
-# worker: T1
+# worker: T3
 set -e
 cd "$(dirname "$0")/../.."
 export OMP_NUM_THREADS=8 MKL_NUM_THREADS=8 OPENBLAS_NUM_THREADS=8 NUMEXPR_NUM_THREADS=8
