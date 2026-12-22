@@ -1,1 +1,1 @@
-{"time": "2026-12-22T17:47:02Z", "pod": "877z1w2o7xigg1", "gpu": "NVIDIA GeForce RTX 3090, 1436 MiB, 24576 MiB, 88 %", "state": "running 622_r2strict_rev_lee_eegnet_s2", "agent_pid": 70}
+{"time": "2026-12-22T17:52:05Z", "pod": "877z1w2o7xigg1", "gpu": "NVIDIA GeForce RTX 3090, 1108 MiB, 24576 MiB, 8 %", "state": "running 622_r2strict_rev_lee_eegnet_s2", "agent_pid": 70}
