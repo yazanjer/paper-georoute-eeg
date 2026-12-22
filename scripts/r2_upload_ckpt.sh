@@ -2,6 +2,23 @@
 # Revision 2: zip the checkpoints whose names contain PATTERN, record SHA-256, upload to the revision-2 Zenodo draft.
 # usage: r2_upload_ckpt.sh PATTERN RESULTS_DIR
 set -eo pipefail
+# Jobs 600-653 (protocol-order re-run): when r2_pod.sh reaches MAX_HOURS ("_s" call), keep the pod up while this
+# worker still has unfinished jobs, for at most R2_EXTEND_HOURS more hours, so a running job is not cut off.
+if [ "${1:-}" = "_s" ] && [ -n "${GEOROUTE_WORKER:-}" ] && ls jobs/queue/6*_r2strict_*.sh >/dev/null 2>&1; then
+  END=$(( $(date +%s) + ${R2_EXTEND_HOURS:-3}*3600 ))
+  while [ "$(date +%s)" -lt "$END" ]; do
+    git pull -q --rebase -X theirs 2>/dev/null || true
+    left=0
+    for j in jobs/queue/*.sh; do
+      w=$(grep -m1 '^# worker:' "$j" | awk '{print $3}'); [ "$w" = "$GEOROUTE_WORKER" ] || continue
+      st="results/$(basename "$j" .sh)/status"; { [ -f "$st" ] && grep -qE 'done|failed' "$st"; } || left=$((left+1))
+    done
+    [ $left -eq 0 ] && break
+    echo "[r2_upload_ckpt] $left job(s) left for $GEOROUTE_WORKER; extending"; sleep 120
+  done
+  sleep 90
+  exit 0
+fi
 PAT=$1; OUT=$2; CK=${GEOROUTE_CKPT:-/workspace/ckpt}
 STATE=results/499_r2_zenodo_draft/deposition.json
 for i in $(seq 1 30); do [ -f "$STATE" ] && break; git pull -q --rebase || true; sleep 20; done
