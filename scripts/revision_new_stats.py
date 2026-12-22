@@ -12,6 +12,9 @@ import numpy as np
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from revision_stats import boot_mean_ci, wil, wtl, holm, RES, OUT  # noqa: E402
 
+# R2STRICT=1: read the protocol-order re-run (jobs 600-653, tags with a _strict suffix) instead of jobs 400-443
+STRICT = os.environ.get("R2STRICT", "0") == "1"
+JOBGLOB = "6[0-5]?_r2strict_*" if STRICT else "4[0-4]?_rev_*"
 COND = ["c1", "bs1", "bs1w0", "bs1w32", "bs1w96", "valsubj_c1"]
 
 
@@ -27,7 +30,7 @@ def load():
     preds = collections.defaultdict(dict)     # (ds, model, cond) -> {(subj, seed): (y, {method: pred}, n_warmup)}
     fits = collections.defaultdict(list)
     seen = set()   # a pod that ran several jobs pushes its whole output dir, so files can appear in two job dirs
-    for f in sorted(glob.glob(os.path.join(RES, "4[0-4]?_rev_*", "*_tta_*.json"))):
+    for f in sorted(glob.glob(os.path.join(RES, JOBGLOB, "*_tta_*.json"))):
         if os.path.basename(f) in seen:
             continue
         seen.add(os.path.basename(f))
@@ -35,6 +38,10 @@ def load():
         cond = j["config"]["tag"].replace("_" + j["backbone"] + "_", "", 1)
         ds = "bci" if j["dataset"].startswith("bnci") else "lee"
         mdl = model_of(j)
+        if STRICT:
+            if not cond.endswith("_strict") or j["config"].get("order") != "strict":
+                continue
+            cond = cond[: -len("_strict")]
         if cond.startswith("fullft_"):
             cond = cond[len("fullft_"):]
         key = (int(j["target"]), int(j["seed"]))
@@ -194,8 +201,9 @@ def main():
                 if a and b:
                     rep[f"{ds}|{mdl}|{m}"] = paired(a, b)
     R["replication_rerun_minus_original"] = rep
-    json.dump(R, open(os.path.join(OUT, "new_stats.json"), "w"), indent=1)
-    print("written", os.path.join(OUT, "new_stats.json"), len(R["summary"]), "cells")
+    NAME = "new_stats_strict.json" if STRICT else "new_stats.json"
+    json.dump(R, open(os.path.join(OUT, NAME), "w"), indent=1)
+    print("written", os.path.join(OUT, NAME), len(R["summary"]), "cells")
 
 
 if __name__ == "__main__":
