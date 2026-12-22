@@ -1,1 +1,1 @@
-{"time": "2026-12-22T13:36:27Z", "pod": "91mzx8ct9q0q8v", "gpu": "NVIDIA L4, 1822 MiB, 23034 MiB, 98 %", "state": "running 608_r2strict_rev_bnci2a_fullft_s3", "agent_pid": 107}
+{"time": "2026-12-22T13:41:29Z", "pod": "91mzx8ct9q0q8v", "gpu": "NVIDIA L4, 348 MiB, 23034 MiB, 20 %", "state": "running 608_r2strict_rev_bnci2a_fullft_s3", "agent_pid": 107}
