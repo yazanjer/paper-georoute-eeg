@@ -1,0 +1,3 @@
+To https://github.com/yazanjer/paper-georoute-eeg.git
+ ! [remote rejected]   revision2-strict -> revision2-strict (cannot lock ref 'refs/heads/revision2-strict': is at 4806ab64a8f1af99afef3663b91d6a523c9f1dcd but expected fdc14f9196ce1204f6d5ab7623f43a6efa1ae703)
+error: failed to push some refs to 'https://github.com/yazanjer/paper-georoute-eeg.git'
