@@ -2,3 +2,65 @@ constraints:
 torch==2.4.1+cu124
 torchaudio==2.4.1+cu124
 torchvision==0.19.1+cu124
+WARNING: Running pip as the 'root' user can result in broken permissions and conflicting behaviour with the system package manager, possibly rendering your system unusable.It is recommended to use a virtual environment instead: https://pip.pypa.io/warnings/venv. Use the --root-user-action option if you know what you are doing and want to suppress this warning.
+
+[notice] A new release of pip is available: 24.2 -> 26.3.1
+[notice] To update, run: python -m pip install --upgrade pip
+/usr/local/lib/python3.11/dist-packages/braindecode/models/eegpt.py:497: FutureWarning: Montage name 'standard_1020' is deprecated and will be removed in MNE 1.14. Use 'colin27_1020' instead.
+  montage = mne.channels.make_standard_montage("standard_1020")
+/usr/local/lib/python3.11/dist-packages/braindecode/models/eegpt.py:1452: FutureWarning: Montage name 'standard_1020' is deprecated and will be removed in MNE 1.14. Use 'colin27_1020' instead.
+  montage = make_standard_montage("standard_1020")
+env ok 2.4.1+cu124 True 1.8.1 1.7.2
+model.safetensors: OK
+Choosing from all possible events
+This is nemar-py 0.3.4.
+Preparing to download nm000139 from https://data.nemar.org/
+Retrieving 5 of 769 manifest files (16 concurrent downloads).
+Overall:   0%|          | 0.00/12.6k [00:00<?, ?B/s]Overall:   7%|▋         | 932/12.6k [00:00<00:02, 4.90kB/s]Overall:  45%|████▌     | 5.67k/12.6k [00:00<00:00, 24.9kB/s]
+Finished downloading nm000139 v1.0.3.
+This is nemar-py 0.3.4.
+Preparing to download nm000139 from https://data.nemar.org/
+Retrieving 6 of 769 manifest files (16 concurrent downloads).
+S3:   0%|          | 0.00/82.6M [00:00<?, ?B/s]S3:   1%|          | 1.00M/82.6M [00:00<01:06, 1.28MB/s]S3:   4%|▎         | 3.00M/82.6M [00:01<00:32, 2.57MB/s]S3:   5%|▍         | 4.00M/82.6M [00:01<00:26, 3.09MB/s]S3:   6%|▌         | 5.00M/82.6M [00:01<00:26, 3.04MB/s]S3:   7%|▋         | 6.00M/82.6M [00:02<00:24, 3.29MB/s]S3:   8%|▊         | 7.00M/82.6M [00:04<01:05, 1.21MB/s]S3:  10%|▉         | 8.00M/82.6M [00:06<01:36, 811kB/s] S3:  11%|█         | 9.00M/82.6M [00:06<01:14, 1.03MB/s]S3:  12%|█▏        | 10.0M/82.6M [00:09<01:48, 703kB/s] S3:  13%|█▎        | 11.0M/82.6M [00:10<01:44, 717kB/s]S3:  15%|█▍        | 12.0M/82.6M [00:12<01:41, 732kB/s]S3:  16%|█▌        | 13.0M/82.6M [00:13<01:38, 738kB/s]S3:  17%|█▋        | 14.0M/82.6M [00:14<01:19, 903kB/s]S3:  18%|█▊        | 15.0M/82.6M [00:16<01:49, 645kB/s]S3:  19%|█▉        | 16.0M/82.6M [00:18<01:57, 593kB/s]S3:  21%|██        | 17.0M/82.6M [00:19<01:39, 691kB/s]S3:  22%|██▏       | 18.0M/82.6M [00:21<01:45, 643kB/s]S3:  23%|██▎       | 19.0M/82.6M [00:23<01:36, 692kB/s]S3:  24%|██▍       | 20.0M/82.6M [00:25<01:53, 577kB/s]S3:  25%|██▌       | 21.0M/82.6M [00:27<01:49, 587kB/s]S3:  27%|██▋       | 22.0M/82.6M [00:28<01:42, 620kB/s]S3:  28%|██▊       | 23.0M/82.6M [00:31<01:54, 544kB/s]S3:  30%|███       | 25.0M/82.6M [00:33<01:23, 721kB/s]S3:  31%|███▏      | 26.0M/82.6M [00:33<01:12, 820kB/s]S3:  33%|███▎      | 27.0M/82.6M [00:36<01:30, 645kB/s]S3:  34%|███▍      | 28.0M/82.6M [00:36<01:10, 813kB/s]S3:  35%|███▌      | 29.0M/82.6M [00:38<01:20, 698kB/s]S3:  36%|███▋      | 30.0M/82.6M [00:40<01:18, 706kB/s]S3:  38%|███▊      | 31.0M/82.6M [00:42<01:27, 614kB/s]S3:  39%|███▉      | 32.0M/82.6M [00:42<01:06, 800kB/s]S3:  40%|███▉      | 33.0M/82.6M [00:44<01:07, 765kB/s]S3:  41%|████      | 34.0M/82.6M [00:46<01:15, 678kB/s]S3:  42%|████▏     | 35.0M/82.6M [00:46<00:54, 909kB/s]S3:  44%|████▎     | 36.0M/82.6M [00:49<01:16, 635kB/s]S3:  45%|████▍     | 37.0M/82.6M [00:49<00:59, 807kB/s]S3:  46%|████▌     | 38.0M/82.6M [00:51<01:04, 727kB/s]S3:  47%|████▋     | 39.0M/82.6M [00:52<00:58, 783kB/s]S3:  48%|████▊     | 40.0M/82.6M [00:53<00:47, 931kB/s]S3:  50%|████▉     | 41.0M/82.6M [00:54<00:50, 865kB/s]S3:  51%|█████     | 42.0M/82.6M [00:56<00:50, 842kB/s]S3:  52%|█████▏    | 43.0M/82.6M [00:57<00:47, 881kB/s]S3:  53%|█████▎    | 44.0M/82.6M [00:58<00:41, 966kB/s]S3:  55%|█████▍    | 45.0M/82.6M [01:00<00:58, 673kB/s]S3:  56%|█████▌    | 46.0M/82.6M [01:01<00:49, 767kB/s]S3:  57%|█████▋    | 47.0M/82.6M [01:04<01:03, 591kB/s]S3:  58%|█████▊    | 48.0M/82.6M [01:05<00:57, 631kB/s]S3:  59%|█████▉    | 49.0M/82.6M [01:09<01:17, 456kB/s]S3:  61%|██████    | 50.0M/82.6M [01:11<01:13, 465kB/s]S3:  62%|██████▏   | 51.0M/82.6M [01:14<01:16, 431kB/s]S3:  63%|██████▎   | 52.0M/82.6M [01:16<01:12, 441kB/s]S3:  64%|██████▍   | 53.0M/82.6M [01:19<01:12, 425kB/s]S3:  65%|██████▌   | 54.0M/82.6M [01:21<01:05, 459kB/s]S3:  67%|██████▋   | 55.0M/82.6M [01:23<01:01, 470kB/s]S3:  68%|██████▊   | 56.0M/82.6M [01:25<00:55, 506kB/s]S3:  69%|██████▉   | 57.0M/82.6M [01:27<00:52, 507kB/s]S3:  70%|███████   | 58.0M/82.6M [01:30<01:03, 407kB/s]S3:  71%|███████▏  | 59.0M/82.6M [01:31<00:48, 507kB/s]S3:  73%|███████▎  | 60.0M/82.6M [01:34<00:52, 455kB/s]S3:  75%|███████▌  | 62.0M/82.6M [01:36<00:36, 594kB/s]S3:  76%|███████▋  | 63.0M/82.6M [01:37<00:30, 684kB/s]S3:  78%|███████▊  | 64.0M/82.6M [01:40<00:36, 531kB/s]S3:  79%|███████▊  | 65.0M/82.6M [01:41<00:26, 705kB/s]S3:  80%|███████▉  | 66.0M/82.6M [01:43<00:30, 570kB/s]S3:  81%|████████  | 67.0M/82.6M [01:44<00:23, 684kB/s]S3:  82%|████████▏ | 68.0M/82.6M [01:46<00:23, 652kB/s]S3:  84%|████████▎ | 69.0M/82.6M [01:47<00:19, 742kB/s]S3:  85%|████████▍ | 70.0M/82.6M [01:50<00:22, 595kB/s]S3:  86%|████████▌ | 71.0M/82.6M [01:51<00:19, 628kB/s]S3:  87%|████████▋ | 72.0M/82.6M [01:52<00:14, 771kB/s]S3:  88%|████████▊ | 73.0M/82.6M [01:53<00:14, 715kB/s]S3:  90%|████████▉ | 74.0M/82.6M [01:54<00:09, 945kB/s]S3:  91%|█████████ | 75.0M/82.6M [01:56<00:10, 724kB/s]S3:  92%|█████████▏| 76.0M/82.6M [01:57<00:09, 759kB/s]S3:  93%|█████████▎| 77.0M/82.6M [02:00<00:10, 584kB/s]S3:  94%|█████████▍| 77.8M/82.6M [02:01<00:07, 649kB/s]S3:  95%|█████████▌| 78.8M/82.6M [02:04<00:08, 480kB/s]S3:  97%|█████████▋| 79.8M/82.6M [02:07<00:06, 469kB/s]S3:  98%|█████████▊| 80.8M/82.6M [02:09<00:04, 437kB/s]S3:  99%|█████████▉| 81.8M/82.6M [02:11<00:01, 466kB/s]S3: 100%|██████████| 82.6M/82.6M [02:13<00:00, 471kB/s]S3: 100%|██████████| 82.6M/82.6M [02:13<00:00, 650kB/s]
+/usr/local/lib/python3.11/dist-packages/moabb/datasets/bnci/base.py:456: FutureWarning: Montage name 'standard_1005' is deprecated and will be removed in MNE 1.14. Use 'colin27_1005' instead.
+  montage = make_standard_montage("standard_1005")
+/usr/local/lib/python3.11/dist-packages/moabb/datasets/bnci/base.py:456: FutureWarning: Montage name 'standard_1005' is deprecated and will be removed in MNE 1.14. Use 'colin27_1005' instead.
+  montage = make_standard_montage("standard_1005")
+/usr/local/lib/python3.11/dist-packages/moabb/datasets/bnci/base.py:456: FutureWarning: Montage name 'standard_1005' is deprecated and will be removed in MNE 1.14. Use 'colin27_1005' instead.
+  montage = make_standard_montage("standard_1005")
+/usr/local/lib/python3.11/dist-packages/moabb/datasets/bnci/base.py:456: FutureWarning: Montage name 'standard_1005' is deprecated and will be removed in MNE 1.14. Use 'colin27_1005' instead.
+  montage = make_standard_montage("standard_1005")
+/usr/local/lib/python3.11/dist-packages/moabb/datasets/bnci/base.py:456: FutureWarning: Montage name 'standard_1005' is deprecated and will be removed in MNE 1.14. Use 'colin27_1005' instead.
+  montage = make_standard_montage("standard_1005")
+/usr/local/lib/python3.11/dist-packages/moabb/datasets/bnci/base.py:456: FutureWarning: Montage name 'standard_1005' is deprecated and will be removed in MNE 1.14. Use 'colin27_1005' instead.
+  montage = make_standard_montage("standard_1005")
+/usr/local/lib/python3.11/dist-packages/moabb/datasets/bnci/base.py:456: FutureWarning: Montage name 'standard_1005' is deprecated and will be removed in MNE 1.14. Use 'colin27_1005' instead.
+  montage = make_standard_montage("standard_1005")
+/usr/local/lib/python3.11/dist-packages/moabb/datasets/bnci/base.py:456: FutureWarning: Montage name 'standard_1005' is deprecated and will be removed in MNE 1.14. Use 'colin27_1005' instead.
+  montage = make_standard_montage("standard_1005")
+/usr/local/lib/python3.11/dist-packages/moabb/datasets/bnci/base.py:456: FutureWarning: Montage name 'standard_1005' is deprecated and will be removed in MNE 1.14. Use 'colin27_1005' instead.
+  montage = make_standard_montage("standard_1005")
+/usr/local/lib/python3.11/dist-packages/moabb/datasets/bnci/base.py:456: FutureWarning: Montage name 'standard_1005' is deprecated and will be removed in MNE 1.14. Use 'colin27_1005' instead.
+  montage = make_standard_montage("standard_1005")
+/usr/local/lib/python3.11/dist-packages/moabb/datasets/bnci/base.py:456: FutureWarning: Montage name 'standard_1005' is deprecated and will be removed in MNE 1.14. Use 'colin27_1005' instead.
+  montage = make_standard_montage("standard_1005")
+/usr/local/lib/python3.11/dist-packages/moabb/datasets/bnci/base.py:456: FutureWarning: Montage name 'standard_1005' is deprecated and will be removed in MNE 1.14. Use 'colin27_1005' instead.
+  montage = make_standard_montage("standard_1005")
+/usr/local/lib/python3.11/dist-packages/moabb/datasets/bnci/base.py:456: FutureWarning: Montage name 'standard_1005' is deprecated and will be removed in MNE 1.14. Use 'colin27_1005' instead.
+  montage = make_standard_montage("standard_1005")
+/usr/local/lib/python3.11/dist-packages/moabb/datasets/bnci/base.py:456: FutureWarning: Montage name 'standard_1005' is deprecated and will be removed in MNE 1.14. Use 'colin27_1005' instead.
+  montage = make_standard_montage("standard_1005")
+/usr/local/lib/python3.11/dist-packages/moabb/datasets/bnci/base.py:456: FutureWarning: Montage name 'standard_1005' is deprecated and will be removed in MNE 1.14. Use 'colin27_1005' instead.
+  montage = make_standard_montage("standard_1005")
+/usr/local/lib/python3.11/dist-packages/moabb/datasets/bnci/base.py:456: FutureWarning: Montage name 'standard_1005' is deprecated and will be removed in MNE 1.14. Use 'colin27_1005' instead.
+  montage = make_standard_montage("standard_1005")
+/usr/local/lib/python3.11/dist-packages/moabb/datasets/bnci/base.py:456: FutureWarning: Montage name 'standard_1005' is deprecated and will be removed in MNE 1.14. Use 'colin27_1005' instead.
+  montage = make_standard_montage("standard_1005")
+/usr/local/lib/python3.11/dist-packages/moabb/datasets/bnci/base.py:456: FutureWarning: Montage name 'standard_1005' is deprecated and will be removed in MNE 1.14. Use 'colin27_1005' instead.
+  montage = make_standard_montage("standard_1005")
+Finished downloading nm000139 v1.0.3.
+[data] bnci2014_001 subject 1: X(576, 22, 800)
+This is nemar-py 0.3.4.
+Preparing to download nm000139 from https://data.nemar.org/
+Retrieving 6 of 769 manifest files (16 concurrent downloads).
+S3:   0%|          | 0.00/83.2M [00:00<?, ?B/s]S3:   1%|          | 1.00M/83.2M [00:02<02:59, 481kB/s]S3:   2%|▏         | 2.00M/83.2M [00:02<01:25, 996kB/s]S3:   4%|▎         | 3.00M/83.2M [00:04<02:17, 613kB/s]S3:   5%|▍         | 4.00M/83.2M [00:05<01:50, 751kB/s]S3:   6%|▌         | 5.00M/83.2M [00:07<02:01, 675kB/s]S3:   7%|▋         | 6.00M/83.2M [00:08<01:30, 892kB/s]S3:   8%|▊         | 7.00M/83.2M [00:09<01:40, 794kB/s]S3:  10%|▉         | 8.00M/83.2M [00:11<01:52, 700kB/s]S3:  11%|█         | 9.00M/83.2M [00:14<02:16, 568kB/s]S3:  12%|█▏        | 10.0M/83.2M [00:14<01:41, 758kB/s]S3:  13%|█▎        | 11.0M/83.2M [00:16<01:42, 737kB/s]S3:  14%|█▍        | 12.0M/83.2M [00:16<01:13, 1.01MB/s]S3:  16%|█▌        | 13.0M/83.2M [00:17<01:22, 891kB/s] S3:  17%|█▋        | 14.0M/83.2M [00:19<01:30, 799kB/s]S3:  18%|█▊        | 15.0M/83.2M [00:21<01:51, 643kB/s]S3:  19%|█▉        | 16.0M/83.2M [00:22<01:40, 700kB/s]S3:  20%|██        | 17.0M/83.2M [00:25<02:10, 534kB/s]
