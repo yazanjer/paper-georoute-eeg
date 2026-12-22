@@ -188,6 +188,24 @@ def main():
                 ep = [f["epochs_run"] for f in F]
                 R["fits"][f"{ds}|{mdl}"] = {"epochs_median": float(np.median(ep)), "epochs_range": [int(min(ep)), int(max(ep))],
                                             "n_train": F[0]["n_train"], "n_val": F[0]["n_val"], "n": len(F)}
+    # best configuration per backbone (by mean accuracy) and paired comparisons between backbones (added in revision 2;
+    # computed after every other contrast so that the bootstrap stream of the earlier contrasts is unchanged)
+    ONL_W = ["source", "t3a", "lame", "tent", "tent@1e-4", "shot_past", "shot_past@1e-5"]
+    TRN = ["shot_im", "shot_im@1e-5"]
+    BEST = R["best"] = {}
+    for ds in ("bci", "lee"):
+        for cond in ("c1", "bs1"):
+            for fam, ms in (("online", ONL_W), ("transductive", TRN)):
+                bm = {}
+                for mdl in ("lora", "eegnet", "fullft"):
+                    cand = [(R["summary"][f"{ds}|{mdl}|{cond}|{x}"]["mean"], x) for x in ms
+                            if f"{ds}|{mdl}|{cond}|{x}" in R["summary"]]
+                    if cand:
+                        bm[mdl] = max(cand)[1]
+                BEST[f"{ds}|{cond}|{fam}"] = bm
+                for a_, b_ in (("eegnet", "lora"), ("eegnet", "fullft"), ("fullft", "lora")):
+                    if a_ in bm and b_ in bm:
+                        C[f"{ds}|{cond}|best_{fam}|{a_}-{b_}"] = paired(acc[(ds, a_, cond, bm[a_])], acc[(ds, b_, cond, bm[b_])])
     R["timing"] = timing()
     # replication: re-run c1 source vs the original benchmark (same subject, seed)
     sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))

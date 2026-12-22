@@ -286,7 +286,7 @@ def fig_conv():
 
 
 def fig_warmup():
-    p = os.path.join(ROOT, 'paper', 'revision', 'new_stats.json')
+    p = os.path.join(ROOT, 'paper', 'revision', 'new_stats_strict.json' if os.environ.get('R2STRICT') == '1' else 'new_stats.json')
     if not os.path.exists(p): return
     N = json.load(open(p)); CD = N.get('cold', {})
     if not CD: return
