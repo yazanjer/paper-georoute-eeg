@@ -1,13 +1,3 @@
-/usr/local/lib/python3.11/dist-packages/braindecode/models/eegpt.py:1452: FutureWarning: Montage name 'standard_1020' is deprecated and will be removed in MNE 1.14. Use 'colin27_1020' instead.
-  montage = make_standard_montage("standard_1020")
-[fold 0] target 1 (eegnet): source=0.747 t3a=0.767 lame=0.611 tent=0.743
-[fold 1] target 2 (eegnet): source=0.444 t3a=0.472 lame=0.267 tent=0.455
-[fold 2] target 3 (eegnet): source=0.705 t3a=0.802 lame=0.354 tent=0.708
-[fold 3] target 4 (eegnet): source=0.538 t3a=0.569 lame=0.260 tent=0.538
-[fold 4] target 5 (eegnet): source=0.549 t3a=0.531 lame=0.372 tent=0.542
-[fold 5] target 6 (eegnet): source=0.510 t3a=0.479 lame=0.344 tent=0.503
-[fold 6] target 7 (eegnet): source=0.747 t3a=0.736 lame=0.503 tent=0.743
-[fold 7] target 8 (eegnet): source=0.708 t3a=0.708 lame=0.573 tent=0.715
 [fold 8] target 9 (eegnet): source=0.646 t3a=0.656 lame=0.549 tent=0.649
 Choosing from all possible events
 /usr/local/lib/python3.11/dist-packages/braindecode/models/eegpt.py:497: FutureWarning: Montage name 'standard_1020' is deprecated and will be removed in MNE 1.14. Use 'colin27_1020' instead.
@@ -148,3 +138,13 @@ Choosing from all possible events
 [fold 3] target 4 (cbramod): source=0.493 t3a=0.597 lame=0.378 tent=0.510
 [fold 4] target 5 (cbramod): source=0.472 t3a=0.497 lame=0.424 tent=0.483
 [fold 5] target 6 (cbramod): source=0.497 t3a=0.531 lame=0.358 tent=0.285
+[fold 6] target 7 (cbramod): source=0.615 t3a=0.729 lame=0.615 tent=0.576
+[fold 7] target 8 (cbramod): source=0.767 t3a=0.781 lame=0.701 tent=0.455
+[fold 8] target 9 (cbramod): source=0.604 t3a=0.639 lame=0.531 tent=0.632
+Choosing from all possible events
+/usr/local/lib/python3.11/dist-packages/braindecode/models/eegpt.py:497: FutureWarning: Montage name 'standard_1020' is deprecated and will be removed in MNE 1.14. Use 'colin27_1020' instead.
+  montage = mne.channels.make_standard_montage("standard_1020")
+/usr/local/lib/python3.11/dist-packages/braindecode/models/eegpt.py:1452: FutureWarning: Montage name 'standard_1020' is deprecated and will be removed in MNE 1.14. Use 'colin27_1020' instead.
+  montage = make_standard_montage("standard_1020")
+[fold 0] target 1 (eegnet): source=0.753 t3a=0.760 lame=0.618 tent=0.753
+[fold 1] target 2 (eegnet): source=0.479 t3a=0.538 lame=0.302 tent=0.486
