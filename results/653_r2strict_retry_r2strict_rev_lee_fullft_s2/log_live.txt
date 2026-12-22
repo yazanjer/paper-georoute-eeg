@@ -12,3 +12,7 @@ WARNING: Running pip as the 'root' user can result in broken permissions and con
   montage = make_standard_montage("standard_1020")
 env ok 2.4.1+cu124 True 1.8.1 1.7.2
 curl: (56) OpenSSL SSL_read: error:0A000126:SSL routines::unexpected eof while reading, errno 0
+curl: (56) OpenSSL SSL_read: error:0A000126:SSL routines::unexpected eof while reading, errno 0
+curl: (18) transfer closed with 2568836 bytes remaining to read
+curl: (18) transfer closed with 5489245 bytes remaining to read
+curl: (56) OpenSSL SSL_read: error:0A000126:SSL routines::unexpected eof while reading, errno 0
