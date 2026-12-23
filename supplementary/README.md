@@ -17,3 +17,8 @@ Figs. S1–S15 and Algorithms S1–S4:
 
 Every number is computed from the result files in `results/`. `build.sh` regenerates the statistics,
 the figures and the PDF from those files; `supplementary.tex`, `refs.bib` and `tikz/` are its sources.
+
+The current `supplementary.pdf` and `supplementary.tex` are the revision-2 version: every online result follows the
+protocol order (prediction before update, jobs 500–519 and 600–656), with statistics and figures from `paper/revision/`
+run with `R2STRICT=1`. Its tables are written into `supplementary.tex` itself; `revision2_hyp.tex` holds the hypothesis
+table.
