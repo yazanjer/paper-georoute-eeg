@@ -1,1 +1,1 @@
-{"time": "2026-12-23T00:24:57Z", "pod": "2lc1iq8ypsovs0", "gpu": "NVIDIA RTX A4000, 4665 MiB, 15352 MiB, 100 %", "state": "running 654_r2strict_retry_lee_fullft_s4", "agent_pid": 107}
+{"time": "2026-12-23T00:30:00Z", "pod": "2lc1iq8ypsovs0", "gpu": "NVIDIA RTX A4000, 4665 MiB, 15352 MiB, 96 %", "state": "running 654_r2strict_retry_lee_fullft_s4", "agent_pid": 107}
