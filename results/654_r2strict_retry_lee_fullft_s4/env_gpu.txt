@@ -1,0 +1,2 @@
+name, driver_version, memory.total [MiB]
+NVIDIA RTX A4000, 595.112.13, 15352 MiB

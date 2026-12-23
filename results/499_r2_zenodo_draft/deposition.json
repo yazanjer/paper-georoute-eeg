@@ -1,0 +1,109 @@
+{
+ "id": 25414976,
+ "doi": "10.5281/zenodo.25414976",
+ "state": "unsubmitted",
+ "html": "https://zenodo.org/deposit/25414976",
+ "bucket": "https://zenodo.org/api/files/b8e7573a-6df7-4ba0-bee1-9ed9f794f4fb",
+ "files": [
+  {
+   "name": "r2_models_lee2019_mi_cbramod_s2.zip",
+   "size": 199773788,
+   "checksum": "68e2f1a3aea66ffae993340e9b204133"
+  },
+  {
+   "name": "r2_models_lee2019_mi_eegnet_s1.zip",
+   "size": 121944,
+   "checksum": "2bf202199a9b55bb7dfecfdaa308deef"
+  },
+  {
+   "name": "r2_models_lee2019_mi_eegnet_s0.zip",
+   "size": 121944,
+   "checksum": "5286980d1849eff8dd1a8769c81dd160"
+  },
+  {
+   "name": "r2_models_lee2019_mi_cbramod_s4.zip",
+   "size": 199773788,
+   "checksum": "9b9973535700dc681b949f6311f90aa6"
+  },
+  {
+   "name": "r2_models_bnci2014_001_eegnet_s2.zip",
+   "size": 188596,
+   "checksum": "9e02800ac2ba91cfe5126be6e47e26fd"
+  },
+  {
+   "name": "r2_models_bnci2014_001_eegnet_s0.zip",
+   "size": 188596,
+   "checksum": "3cfff170fd4759feb1d05d7d605d69d6"
+  },
+  {
+   "name": "r2_models_bnci2014_001_eegnet_s1.zip",
+   "size": 188596,
+   "checksum": "952d7464bd1d0991574a208b2bcb6c05"
+  },
+  {
+   "name": "r2_models_lee2019_mi_eegnet_s2.zip",
+   "size": 121944,
+   "checksum": "f925a4192679c6d74da89c81337dfd19"
+  },
+  {
+   "name": "r2_models_bnci2014_001_eegnet_s3.zip",
+   "size": 188596,
+   "checksum": "d2715e2fd322852c6cabce96290f8160"
+  },
+  {
+   "name": "r2_models_lee2019_mi_eegnet_s3.zip",
+   "size": 121944,
+   "checksum": "b39078983187a6d71585fc1e189b1855"
+  },
+  {
+   "name": "r2_models_bnci2014_001_eegnet_s4.zip",
+   "size": 188596,
+   "checksum": "9ea33cc4edbd1d550bb7d9735b53d3c1"
+  },
+  {
+   "name": "r2_models_lee2019_mi_eegnet_s4.zip",
+   "size": 121944,
+   "checksum": "1c1bb2e5e668c870ddf7c84cd0bcd3d9"
+  },
+  {
+   "name": "r2_models_lee2019_mi_cbramod_s0.zip",
+   "size": 199773788,
+   "checksum": "069ee1545e00c72543a918bfff4fc041"
+  },
+  {
+   "name": "r2_models_lee2019_mi_cbramod_s3.zip",
+   "size": 199773788,
+   "checksum": "0c1c96d0a1fc1388985dcaf4883eb737"
+  },
+  {
+   "name": "r2_models_bnci2014_001_cbramod_s0.zip",
+   "size": 225951033,
+   "checksum": "809815f56423af33797baf9a1f15445c"
+  },
+  {
+   "name": "r2_models_lee2019_mi_cbramod_s1.zip",
+   "size": 199773788,
+   "checksum": "bbb0034991bad1b4e19760548c0a8956"
+  },
+  {
+   "name": "r2_models_bnci2014_001_cbramod_s3.zip",
+   "size": 225951033,
+   "checksum": "a7f76562d4c2d93050efcd21a138b6a2"
+  },
+  {
+   "name": "r2_models_bnci2014_001_cbramod_s1.zip",
+   "size": 225951033,
+   "checksum": "eed1b2649bd12be8c22d9849fed7f6ea"
+  },
+  {
+   "name": "r2_models_bnci2014_001_cbramod_s4.zip",
+   "size": 225951033,
+   "checksum": "366e569dc04d1124e1a909c02c5f9cb2"
+  },
+  {
+   "name": "r2_models_bnci2014_001_cbramod_s2.zip",
+   "size": 225951033,
+   "checksum": "09b7ee0230c3cd52e05212cba547f7bc"
+  }
+ ]
+}

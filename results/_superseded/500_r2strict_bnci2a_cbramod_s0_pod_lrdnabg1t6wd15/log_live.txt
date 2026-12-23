@@ -1,0 +1,150 @@
+/usr/local/lib/python3.11/dist-packages/moabb/datasets/bnci/base.py:456: FutureWarning: Montage name 'standard_1005' is deprecated and will be removed in MNE 1.14. Use 'colin27_1005' instead.
+  montage = make_standard_montage("standard_1005")
+/usr/local/lib/python3.11/dist-packages/moabb/datasets/bnci/base.py:456: FutureWarning: Montage name 'standard_1005' is deprecated and will be removed in MNE 1.14. Use 'colin27_1005' instead.
+  montage = make_standard_montage("standard_1005")
+/usr/local/lib/python3.11/dist-packages/moabb/datasets/bnci/base.py:456: FutureWarning: Montage name 'standard_1005' is deprecated and will be removed in MNE 1.14. Use 'colin27_1005' instead.
+  montage = make_standard_montage("standard_1005")
+/usr/local/lib/python3.11/dist-packages/moabb/datasets/bnci/base.py:456: FutureWarning: Montage name 'standard_1005' is deprecated and will be removed in MNE 1.14. Use 'colin27_1005' instead.
+  montage = make_standard_montage("standard_1005")
+/usr/local/lib/python3.11/dist-packages/moabb/datasets/bnci/base.py:456: FutureWarning: Montage name 'standard_1005' is deprecated and will be removed in MNE 1.14. Use 'colin27_1005' instead.
+  montage = make_standard_montage("standard_1005")
+/usr/local/lib/python3.11/dist-packages/moabb/datasets/bnci/base.py:456: FutureWarning: Montage name 'standard_1005' is deprecated and will be removed in MNE 1.14. Use 'colin27_1005' instead.
+  montage = make_standard_montage("standard_1005")
+/usr/local/lib/python3.11/dist-packages/moabb/datasets/bnci/base.py:456: FutureWarning: Montage name 'standard_1005' is deprecated and will be removed in MNE 1.14. Use 'colin27_1005' instead.
+  montage = make_standard_montage("standard_1005")
+Finished downloading nm000139 v1.0.3.
+[data] bnci2014_001 subject 7: X(576, 22, 800)
+This is nemar-py 0.3.3.
+Preparing to download nm000139 from https://data.nemar.org/
+Retrieving 6 of 769 manifest files (16 concurrent downloads).
+S3:   0%|          | 0.00/87.1M [00:00<?, ?B/s]S3:   1%|          | 1.00M/87.1M [00:01<02:30, 600kB/s]S3:   3%|▎         | 3.00M/87.1M [00:01<00:44, 2.00MB/s]S3:   5%|▍         | 4.00M/87.1M [00:02<00:35, 2.46MB/s]S3:   6%|▌         | 5.00M/87.1M [00:02<00:28, 3.01MB/s]S3:   8%|▊         | 7.00M/87.1M [00:02<00:17, 4.88MB/s]S3:  14%|█▍        | 12.0M/87.1M [00:02<00:08, 9.62MB/s]S3:  16%|█▌        | 14.0M/87.1M [00:02<00:07, 9.88MB/s]S3:  18%|█▊        | 16.0M/87.1M [00:03<00:07, 10.6MB/s]S3:  21%|██        | 18.0M/87.1M [00:03<00:06, 10.6MB/s]S3:  24%|██▍       | 21.0M/87.1M [00:03<00:05, 12.1MB/s]S3:  26%|██▋       | 23.0M/87.1M [00:03<00:05, 11.8MB/s]S3:  29%|██▊       | 25.0M/87.1M [00:03<00:05, 11.5MB/s]S3:  31%|███       | 27.0M/87.1M [00:04<00:05, 11.2MB/s]S3:  33%|███▎      | 29.0M/87.1M [00:04<00:05, 11.1MB/s]S3:  36%|███▌      | 31.0M/87.1M [00:04<00:05, 11.0MB/s]S3:  38%|███▊      | 33.0M/87.1M [00:04<00:05, 10.9MB/s]S3:  40%|████      | 35.0M/87.1M [00:04<00:05, 10.9MB/s]S3:  42%|████▏     | 37.0M/87.1M [00:05<00:04, 10.9MB/s]S3:  45%|████▍     | 39.0M/87.1M [00:05<00:04, 10.8MB/s]S3:  48%|████▊     | 42.0M/87.1M [00:05<00:03, 12.5MB/s]S3:  51%|█████     | 44.0M/87.1M [00:05<00:03, 12.0MB/s]S3:  53%|█████▎    | 46.0M/87.1M [00:05<00:03, 11.6MB/s]S3:  55%|█████▌    | 48.0M/87.1M [00:06<00:03, 11.4MB/s]S3:  57%|█████▋    | 50.0M/87.1M [00:06<00:03, 11.2MB/s]S3:  60%|█████▉    | 52.0M/87.1M [00:06<00:03, 11.2MB/s]S3:  63%|██████▎   | 55.0M/87.1M [00:06<00:02, 12.9MB/s]S3:  67%|██████▋   | 58.0M/87.1M [00:06<00:02, 13.3MB/s]S3:  69%|██████▉   | 60.0M/87.1M [00:07<00:02, 12.6MB/s]S3:  71%|███████   | 62.0M/87.1M [00:07<00:02, 12.1MB/s]S3:  73%|███████▎  | 64.0M/87.1M [00:07<00:02, 11.7MB/s]S3:  77%|███████▋  | 67.0M/87.1M [00:07<00:01, 13.1MB/s]S3:  79%|███████▉  | 69.0M/87.1M [00:07<00:01, 12.4MB/s]S3:  82%|████████▏ | 71.0M/87.1M [00:07<00:01, 12.0MB/s]S3:  84%|████████▍ | 73.0M/87.1M [00:08<00:01, 11.9MB/s]S3:  87%|████████▋ | 76.0M/87.1M [00:08<00:00, 12.6MB/s]S3:  91%|█████████ | 79.0M/87.1M [00:08<00:00, 13.7MB/s]S3:  93%|█████████▎| 81.0M/87.1M [00:08<00:00, 12.8MB/s]S3:  95%|█████████▌| 83.0M/87.1M [00:08<00:00, 12.3MB/s]S3:  98%|█████████▊| 84.9M/87.1M [00:09<00:00, 11.9MB/s]S3: 100%|█████████▉| 86.9M/87.1M [00:09<00:00, 8.98MB/s]S3: 100%|██████████| 87.1M/87.1M [00:09<00:00, 9.57MB/s]
+/usr/local/lib/python3.11/dist-packages/moabb/datasets/bnci/base.py:456: FutureWarning: Montage name 'standard_1005' is deprecated and will be removed in MNE 1.14. Use 'colin27_1005' instead.
+  montage = make_standard_montage("standard_1005")
+/usr/local/lib/python3.11/dist-packages/moabb/datasets/bnci/base.py:456: FutureWarning: Montage name 'standard_1005' is deprecated and will be removed in MNE 1.14. Use 'colin27_1005' instead.
+  montage = make_standard_montage("standard_1005")
+/usr/local/lib/python3.11/dist-packages/moabb/datasets/bnci/base.py:456: FutureWarning: Montage name 'standard_1005' is deprecated and will be removed in MNE 1.14. Use 'colin27_1005' instead.
+  montage = make_standard_montage("standard_1005")
+/usr/local/lib/python3.11/dist-packages/moabb/datasets/bnci/base.py:456: FutureWarning: Montage name 'standard_1005' is deprecated and will be removed in MNE 1.14. Use 'colin27_1005' instead.
+  montage = make_standard_montage("standard_1005")
+/usr/local/lib/python3.11/dist-packages/moabb/datasets/bnci/base.py:456: FutureWarning: Montage name 'standard_1005' is deprecated and will be removed in MNE 1.14. Use 'colin27_1005' instead.
+  montage = make_standard_montage("standard_1005")
+/usr/local/lib/python3.11/dist-packages/moabb/datasets/bnci/base.py:456: FutureWarning: Montage name 'standard_1005' is deprecated and will be removed in MNE 1.14. Use 'colin27_1005' instead.
+  montage = make_standard_montage("standard_1005")
+/usr/local/lib/python3.11/dist-packages/moabb/datasets/bnci/base.py:456: FutureWarning: Montage name 'standard_1005' is deprecated and will be removed in MNE 1.14. Use 'colin27_1005' instead.
+  montage = make_standard_montage("standard_1005")
+/usr/local/lib/python3.11/dist-packages/moabb/datasets/bnci/base.py:456: FutureWarning: Montage name 'standard_1005' is deprecated and will be removed in MNE 1.14. Use 'colin27_1005' instead.
+  montage = make_standard_montage("standard_1005")
+/usr/local/lib/python3.11/dist-packages/moabb/datasets/bnci/base.py:456: FutureWarning: Montage name 'standard_1005' is deprecated and will be removed in MNE 1.14. Use 'colin27_1005' instead.
+  montage = make_standard_montage("standard_1005")
+/usr/local/lib/python3.11/dist-packages/moabb/datasets/bnci/base.py:456: FutureWarning: Montage name 'standard_1005' is deprecated and will be removed in MNE 1.14. Use 'colin27_1005' instead.
+  montage = make_standard_montage("standard_1005")
+/usr/local/lib/python3.11/dist-packages/moabb/datasets/bnci/base.py:456: FutureWarning: Montage name 'standard_1005' is deprecated and will be removed in MNE 1.14. Use 'colin27_1005' instead.
+  montage = make_standard_montage("standard_1005")
+/usr/local/lib/python3.11/dist-packages/moabb/datasets/bnci/base.py:456: FutureWarning: Montage name 'standard_1005' is deprecated and will be removed in MNE 1.14. Use 'colin27_1005' instead.
+  montage = make_standard_montage("standard_1005")
+/usr/local/lib/python3.11/dist-packages/moabb/datasets/bnci/base.py:456: FutureWarning: Montage name 'standard_1005' is deprecated and will be removed in MNE 1.14. Use 'colin27_1005' instead.
+  montage = make_standard_montage("standard_1005")
+/usr/local/lib/python3.11/dist-packages/moabb/datasets/bnci/base.py:456: FutureWarning: Montage name 'standard_1005' is deprecated and will be removed in MNE 1.14. Use 'colin27_1005' instead.
+  montage = make_standard_montage("standard_1005")
+/usr/local/lib/python3.11/dist-packages/moabb/datasets/bnci/base.py:456: FutureWarning: Montage name 'standard_1005' is deprecated and will be removed in MNE 1.14. Use 'colin27_1005' instead.
+  montage = make_standard_montage("standard_1005")
+/usr/local/lib/python3.11/dist-packages/moabb/datasets/bnci/base.py:456: FutureWarning: Montage name 'standard_1005' is deprecated and will be removed in MNE 1.14. Use 'colin27_1005' instead.
+  montage = make_standard_montage("standard_1005")
+/usr/local/lib/python3.11/dist-packages/moabb/datasets/bnci/base.py:456: FutureWarning: Montage name 'standard_1005' is deprecated and will be removed in MNE 1.14. Use 'colin27_1005' instead.
+  montage = make_standard_montage("standard_1005")
+/usr/local/lib/python3.11/dist-packages/moabb/datasets/bnci/base.py:456: FutureWarning: Montage name 'standard_1005' is deprecated and will be removed in MNE 1.14. Use 'colin27_1005' instead.
+  montage = make_standard_montage("standard_1005")
+Finished downloading nm000139 v1.0.3.
+[data] bnci2014_001 subject 8: X(576, 22, 800)
+This is nemar-py 0.3.3.
+Preparing to download nm000139 from https://data.nemar.org/
+Retrieving 6 of 769 manifest files (16 concurrent downloads).
+S3:   0%|          | 0.00/85.4M [00:00<?, ?B/s]S3:   1%|          | 1.00M/85.4M [00:01<02:28, 596kB/s]S3:   2%|▏         | 2.00M/85.4M [00:01<01:07, 1.29MB/s]S3:   5%|▍         | 4.00M/85.4M [00:02<00:30, 2.77MB/s]S3:   6%|▌         | 5.00M/85.4M [00:02<00:24, 3.40MB/s]S3:   7%|▋         | 6.00M/85.4M [00:02<00:19, 4.19MB/s]S3:   9%|▉         | 8.00M/85.4M [00:02<00:12, 6.56MB/s]S3:  13%|█▎        | 11.0M/85.4M [00:02<00:07, 10.6MB/s]S3:  16%|█▋        | 14.0M/85.4M [00:02<00:06, 11.5MB/s]S3:  19%|█▊        | 16.0M/85.4M [00:03<00:06, 12.1MB/s]S3:  21%|██        | 18.0M/85.4M [00:03<00:06, 10.9MB/s]S3:  23%|██▎       | 20.0M/85.4M [00:03<00:06, 11.3MB/s]S3:  26%|██▌       | 22.0M/85.4M [00:03<00:05, 12.2MB/s]S3:  29%|██▉       | 25.0M/85.4M [00:03<00:05, 12.0MB/s]S3:  32%|███▏      | 27.0M/85.4M [00:04<00:05, 12.0MB/s]S3:  36%|███▋      | 31.0M/85.4M [00:04<00:03, 14.7MB/s]S3:  39%|███▊      | 33.0M/85.4M [00:04<00:04, 11.3MB/s]S3:  44%|████▍     | 38.0M/85.4M [00:04<00:03, 15.5MB/s]S3:  47%|████▋     | 40.0M/85.4M [00:04<00:03, 14.3MB/s]S3:  50%|█████     | 43.0M/85.4M [00:05<00:03, 13.2MB/s]S3:  53%|█████▎    | 45.0M/85.4M [00:05<00:03, 12.5MB/s]S3:  55%|█████▌    | 47.0M/85.4M [00:05<00:03, 12.1MB/s]S3:  57%|█████▋    | 49.0M/85.4M [00:05<00:02, 13.0MB/s]S3:  60%|█████▉    | 51.0M/85.4M [00:05<00:02, 12.4MB/s]S3:  62%|██████▏   | 53.0M/85.4M [00:06<00:02, 12.0MB/s]S3:  64%|██████▍   | 55.0M/85.4M [00:06<00:02, 11.8MB/s]S3:  68%|██████▊   | 58.0M/85.4M [00:06<00:02, 11.6MB/s]S3:  70%|███████   | 60.0M/85.4M [00:06<00:02, 11.5MB/s]S3:  73%|███████▎  | 62.0M/85.4M [00:06<00:01, 12.3MB/s]S3:  75%|███████▍  | 64.0M/85.4M [00:07<00:01, 12.0MB/s]S3:  77%|███████▋  | 66.0M/85.4M [00:07<00:01, 11.8MB/s]S3:  81%|████████  | 69.0M/85.4M [00:07<00:01, 11.8MB/s]S3:  83%|████████▎ | 71.0M/85.4M [00:07<00:01, 12.5MB/s]S3:  87%|████████▋ | 74.0M/85.4M [00:07<00:00, 13.8MB/s]S3:  89%|████████▉ | 76.0M/85.4M [00:08<00:00, 13.0MB/s]S3:  92%|█████████▏| 79.0M/85.4M [00:08<00:00, 12.4MB/s]S3:  94%|█████████▍| 80.7M/85.4M [00:08<00:00, 12.9MB/s]S3:  97%|█████████▋| 82.7M/85.4M [00:08<00:00, 11.0MB/s]S3:  99%|█████████▉| 84.7M/85.4M [00:09<00:00, 8.59MB/s]S3: 100%|██████████| 85.4M/85.4M [00:09<00:00, 9.83MB/s]
+/usr/local/lib/python3.11/dist-packages/moabb/datasets/bnci/base.py:456: FutureWarning: Montage name 'standard_1005' is deprecated and will be removed in MNE 1.14. Use 'colin27_1005' instead.
+  montage = make_standard_montage("standard_1005")
+/usr/local/lib/python3.11/dist-packages/moabb/datasets/bnci/base.py:456: FutureWarning: Montage name 'standard_1005' is deprecated and will be removed in MNE 1.14. Use 'colin27_1005' instead.
+  montage = make_standard_montage("standard_1005")
+/usr/local/lib/python3.11/dist-packages/moabb/datasets/bnci/base.py:456: FutureWarning: Montage name 'standard_1005' is deprecated and will be removed in MNE 1.14. Use 'colin27_1005' instead.
+  montage = make_standard_montage("standard_1005")
+/usr/local/lib/python3.11/dist-packages/moabb/datasets/bnci/base.py:456: FutureWarning: Montage name 'standard_1005' is deprecated and will be removed in MNE 1.14. Use 'colin27_1005' instead.
+  montage = make_standard_montage("standard_1005")
+/usr/local/lib/python3.11/dist-packages/moabb/datasets/bnci/base.py:456: FutureWarning: Montage name 'standard_1005' is deprecated and will be removed in MNE 1.14. Use 'colin27_1005' instead.
+  montage = make_standard_montage("standard_1005")
+/usr/local/lib/python3.11/dist-packages/moabb/datasets/bnci/base.py:456: FutureWarning: Montage name 'standard_1005' is deprecated and will be removed in MNE 1.14. Use 'colin27_1005' instead.
+  montage = make_standard_montage("standard_1005")
+/usr/local/lib/python3.11/dist-packages/moabb/datasets/bnci/base.py:456: FutureWarning: Montage name 'standard_1005' is deprecated and will be removed in MNE 1.14. Use 'colin27_1005' instead.
+  montage = make_standard_montage("standard_1005")
+/usr/local/lib/python3.11/dist-packages/moabb/datasets/bnci/base.py:456: FutureWarning: Montage name 'standard_1005' is deprecated and will be removed in MNE 1.14. Use 'colin27_1005' instead.
+  montage = make_standard_montage("standard_1005")
+/usr/local/lib/python3.11/dist-packages/moabb/datasets/bnci/base.py:456: FutureWarning: Montage name 'standard_1005' is deprecated and will be removed in MNE 1.14. Use 'colin27_1005' instead.
+  montage = make_standard_montage("standard_1005")
+/usr/local/lib/python3.11/dist-packages/moabb/datasets/bnci/base.py:456: FutureWarning: Montage name 'standard_1005' is deprecated and will be removed in MNE 1.14. Use 'colin27_1005' instead.
+  montage = make_standard_montage("standard_1005")
+/usr/local/lib/python3.11/dist-packages/moabb/datasets/bnci/base.py:456: FutureWarning: Montage name 'standard_1005' is deprecated and will be removed in MNE 1.14. Use 'colin27_1005' instead.
+  montage = make_standard_montage("standard_1005")
+/usr/local/lib/python3.11/dist-packages/moabb/datasets/bnci/base.py:456: FutureWarning: Montage name 'standard_1005' is deprecated and will be removed in MNE 1.14. Use 'colin27_1005' instead.
+  montage = make_standard_montage("standard_1005")
+/usr/local/lib/python3.11/dist-packages/moabb/datasets/bnci/base.py:456: FutureWarning: Montage name 'standard_1005' is deprecated and will be removed in MNE 1.14. Use 'colin27_1005' instead.
+  montage = make_standard_montage("standard_1005")
+/usr/local/lib/python3.11/dist-packages/moabb/datasets/bnci/base.py:456: FutureWarning: Montage name 'standard_1005' is deprecated and will be removed in MNE 1.14. Use 'colin27_1005' instead.
+  montage = make_standard_montage("standard_1005")
+/usr/local/lib/python3.11/dist-packages/moabb/datasets/bnci/base.py:456: FutureWarning: Montage name 'standard_1005' is deprecated and will be removed in MNE 1.14. Use 'colin27_1005' instead.
+  montage = make_standard_montage("standard_1005")
+/usr/local/lib/python3.11/dist-packages/moabb/datasets/bnci/base.py:456: FutureWarning: Montage name 'standard_1005' is deprecated and will be removed in MNE 1.14. Use 'colin27_1005' instead.
+  montage = make_standard_montage("standard_1005")
+/usr/local/lib/python3.11/dist-packages/moabb/datasets/bnci/base.py:456: FutureWarning: Montage name 'standard_1005' is deprecated and will be removed in MNE 1.14. Use 'colin27_1005' instead.
+  montage = make_standard_montage("standard_1005")
+/usr/local/lib/python3.11/dist-packages/moabb/datasets/bnci/base.py:456: FutureWarning: Montage name 'standard_1005' is deprecated and will be removed in MNE 1.14. Use 'colin27_1005' instead.
+  montage = make_standard_montage("standard_1005")
+Finished downloading nm000139 v1.0.3.
+[data] bnci2014_001 subject 9: X(576, 22, 800)
+/usr/local/lib/python3.11/dist-packages/braindecode/models/eegpt.py:497: FutureWarning: Montage name 'standard_1020' is deprecated and will be removed in MNE 1.14. Use 'colin27_1020' instead.
+  montage = mne.channels.make_standard_montage("standard_1020")
+/usr/local/lib/python3.11/dist-packages/braindecode/models/eegpt.py:1452: FutureWarning: Montage name 'standard_1020' is deprecated and will be removed in MNE 1.14. Use 'colin27_1020' instead.
+  montage = make_standard_montage("standard_1020")
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Your IP address has downloaded a large amount without being logged in over the last 30 days. To protect our platform health, once it reaches the max quota for anonymous downloads, downloads will be throttled or blocked. Log in to use your account's own allowance.
+[fold 0] target 1 (cbramod): source=0.688 t3a=0.747 lame=0.719 tent=0.309 rctta=0.729 rctta+t3a=0.750
+[fold 1] target 2 (cbramod): source=0.385 t3a=0.438 lame=0.285 tent=0.385 rctta=0.389 rctta+t3a=0.413
+[fold 2] target 3 (cbramod): source=0.826 t3a=0.854 lame=0.806 tent=0.250 rctta=0.833 rctta+t3a=0.858
+[fold 3] target 4 (cbramod): source=0.507 t3a=0.562 lame=0.361 tent=0.333 rctta=0.503 rctta+t3a=0.562
+[fold 4] target 5 (cbramod): source=0.490 t3a=0.524 lame=0.448 tent=0.490 rctta=0.476 rctta+t3a=0.528
+[fold 5] target 6 (cbramod): source=0.448 t3a=0.465 lame=0.365 tent=0.250 rctta=0.455 rctta+t3a=0.476
+[fold 6] target 7 (cbramod): source=0.573 t3a=0.684 lame=0.556 tent=0.542 rctta=0.604 rctta+t3a=0.694
+[fold 7] target 8 (cbramod): source=0.750 t3a=0.747 lame=0.656 tent=0.663 rctta=0.753 rctta+t3a=0.743
+[fold 8] target 9 (cbramod): source=0.688 t3a=0.681 lame=0.660 tent=0.253 rctta=0.691 rctta+t3a=0.681
+/usr/local/lib/python3.11/dist-packages/torch/cuda/__init__.py:128: UserWarning: CUDA initialization: CUDA unknown error - this may be due to an incorrectly set up environment, e.g. changing env variable CUDA_VISIBLE_DEVICES after program start. Setting the available devices to be zero. (Triggered internally at ../c10/cuda/CUDAFunctions.cpp:108.)
+  return torch._C._cuda_getDeviceCount() > 0
+Choosing from all possible events
+/usr/local/lib/python3.11/dist-packages/braindecode/models/eegpt.py:497: FutureWarning: Montage name 'standard_1020' is deprecated and will be removed in MNE 1.14. Use 'colin27_1020' instead.
+  montage = mne.channels.make_standard_montage("standard_1020")
+/usr/local/lib/python3.11/dist-packages/braindecode/models/eegpt.py:1452: FutureWarning: Montage name 'standard_1020' is deprecated and will be removed in MNE 1.14. Use 'colin27_1020' instead.
+  montage = make_standard_montage("standard_1020")
+/workspace/georoute-eeg/scripts/run_tta.py:120: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
+  model.load_state_dict(torch.load(ckpt, map_location=T.DEV))
+[fold 0] target 1 (cbramod): source=0.688 t3a=0.757 lame=0.681 tent=0.292 rctta=0.729 rctta+t3a=0.757
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+/workspace/georoute-eeg/scripts/run_tta.py:120: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
+  model.load_state_dict(torch.load(ckpt, map_location=T.DEV))
+[fold 1] target 2 (cbramod): source=0.389 t3a=0.438 lame=0.323 tent=0.347 rctta=0.396 rctta+t3a=0.410
+/workspace/georoute-eeg/scripts/run_tta.py:120: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
+  model.load_state_dict(torch.load(ckpt, map_location=T.DEV))
+[fold 2] target 3 (cbramod): source=0.830 t3a=0.865 lame=0.830 tent=0.250 rctta=0.837 rctta+t3a=0.868
+/workspace/georoute-eeg/scripts/run_tta.py:120: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
+  model.load_state_dict(torch.load(ckpt, map_location=T.DEV))
+[fold 3] target 4 (cbramod): source=0.517 t3a=0.587 lame=0.361 tent=0.403 rctta=0.517 rctta+t3a=0.597
+/workspace/georoute-eeg/scripts/run_tta.py:120: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
+  model.load_state_dict(torch.load(ckpt, map_location=T.DEV))
+[fold 4] target 5 (cbramod): source=0.486 t3a=0.517 lame=0.431 tent=0.507 rctta=0.479 rctta+t3a=0.517
+/workspace/georoute-eeg/scripts/run_tta.py:120: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
+  model.load_state_dict(torch.load(ckpt, map_location=T.DEV))
+[fold 5] target 6 (cbramod): source=0.465 t3a=0.476 lame=0.330 tent=0.260 rctta=0.451 rctta+t3a=0.490
+/workspace/georoute-eeg/scripts/run_tta.py:120: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
+  model.load_state_dict(torch.load(ckpt, map_location=T.DEV))
+[fold 6] target 7 (cbramod): source=0.569 t3a=0.726 lame=0.601 tent=0.531 rctta=0.608 rctta+t3a=0.712
+/workspace/georoute-eeg/scripts/run_tta.py:120: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
+  model.load_state_dict(torch.load(ckpt, map_location=T.DEV))
+[fold 7] target 8 (cbramod): source=0.760 t3a=0.767 lame=0.663 tent=0.639 rctta=0.764 rctta+t3a=0.771
+/workspace/georoute-eeg/scripts/run_tta.py:120: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
+  model.load_state_dict(torch.load(ckpt, map_location=T.DEV))
+[fold 8] target 9 (cbramod): source=0.694 t3a=0.694 lame=0.674 tent=0.257 rctta=0.694 rctta+t3a=0.698

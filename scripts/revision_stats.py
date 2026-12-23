@@ -70,11 +70,22 @@ def wtl(d, tol=1e-9):
 # ------------------------------------------------------------------ load benchmark TTA results
 def load_tta():
     acc = collections.defaultdict(dict)   # (ds, bb, method) -> {(subject, seed): acc}
-    for f in glob.glob(os.path.join(RES, "1[0-3]?_bench_*", "*_tta_*.json")):
+    strict = os.environ.get("R2STRICT", "0") == "1"   # revision 2: protocol-order main runs (jobs 500-519)
+    pat = "5[01]?_r2strict_*" if strict else "1[0-3]?_bench_*"
+    for f in glob.glob(os.path.join(RES, pat, "*_tta_*.json")):
         j = json.load(open(f))
+        if strict and j["config"].get("order") != "strict":
+            continue
         ds = "bci" if j["dataset"].startswith("bnci") else "lee"
         for m, v in j["methods"].items():
             acc[(ds, j["backbone"], m)][(int(j["target"]), int(j["seed"]))] = float(v["acc"])
+    if strict:   # transductive methods do not depend on the online order: taken from the original benchmark runs
+        for f in glob.glob(os.path.join(RES, "1[0-3]?_bench_*", "*_tta_*.json")):
+            j = json.load(open(f))
+            ds = "bci" if j["dataset"].startswith("bnci") else "lee"
+            for m, v in j["methods"].items():
+                if m in OFFLINE:
+                    acc[(ds, j["backbone"], m)][(int(j["target"]), int(j["seed"]))] = float(v["acc"])
     return acc
 
 
