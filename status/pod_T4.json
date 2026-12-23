@@ -1,1 +1,1 @@
-{"time": "2026-12-23T02:57:16Z", "pod": "ukfhzcxwzj8lja", "gpu": "NVIDIA GeForce RTX 3090, 408 MiB, 24576 MiB, 0 %", "state": "running 656_r2strict_retry_lee_fullft_s2", "agent_pid": 70}
+{"time": "2026-12-23T03:02:18Z", "pod": "ukfhzcxwzj8lja", "gpu": "NVIDIA GeForce RTX 3090, 4848 MiB, 24576 MiB, 100 %", "state": "running 656_r2strict_retry_lee_fullft_s2", "agent_pid": 70}
