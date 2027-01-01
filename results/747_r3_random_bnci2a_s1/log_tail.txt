@@ -21,3 +21,16 @@ Choosing from all possible events
 [fold 4] target 5 (cbramod): source=0.250 t3a=0.250 lame=0.250
 /workspace/georoute-eeg/scripts/../src/georoute/models.py:16: UserWarning: CBraMod initialised RANDOMLY (no pretrained weights)
   warnings.warn("CBraMod initialised RANDOMLY (no pretrained weights)")
+[fold 5] target 6 (cbramod): source=0.378 t3a=0.361 lame=0.365
+/workspace/georoute-eeg/scripts/../src/georoute/models.py:16: UserWarning: CBraMod initialised RANDOMLY (no pretrained weights)
+  warnings.warn("CBraMod initialised RANDOMLY (no pretrained weights)")
+[fold 6] target 7 (cbramod): source=0.250 t3a=0.250 lame=0.250
+/workspace/georoute-eeg/scripts/../src/georoute/models.py:16: UserWarning: CBraMod initialised RANDOMLY (no pretrained weights)
+  warnings.warn("CBraMod initialised RANDOMLY (no pretrained weights)")
+[fold 7] target 8 (cbramod): source=0.250 t3a=0.250 lame=0.250
+/workspace/georoute-eeg/scripts/../src/georoute/models.py:16: UserWarning: CBraMod initialised RANDOMLY (no pretrained weights)
+  warnings.warn("CBraMod initialised RANDOMLY (no pretrained weights)")
+[fold 8] target 9 (cbramod): source=0.608 t3a=0.642 lame=0.597
+uploaded /workspace/r2_models_bnci2014_001_cbramod_random_s1.zip (218668967 bytes, md5:c9fe9c804cb46de40fa63e0b218624b3)
+draft 25867434 now has 51 files; NOT published
+uploaded r2_models_bnci2014_001_cbramod_random_s1.zip
