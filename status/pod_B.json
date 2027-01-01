@@ -1,1 +1,1 @@
-{"time": "2027-01-01T18:47:23Z", "pod": "c66e75qpgwc300", "gpu": "NVIDIA RTX A4000, 1799 MiB, 15352 MiB, 90 %", "state": "running 747_r3_random_bnci2a_s1", "agent_pid": 107}
+{"time": "2027-01-01T18:52:26Z", "pod": "c66e75qpgwc300", "gpu": "NVIDIA RTX A4000, 1799 MiB, 15352 MiB, 97 %", "state": "running 747_r3_random_bnci2a_s1", "agent_pid": 107}
