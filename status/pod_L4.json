@@ -1,1 +1,1 @@
-{"time": "2027-01-01T19:49:50Z", "pod": "tzdf5vcj7kpc4u", "gpu": "NVIDIA A40, 3619 MiB, 46068 MiB, 100 %", "state": "running 801_r3_noea_lee2019_cbramod_s0", "agent_pid": 107}
+{"time": "2027-01-01T19:54:52Z", "pod": "tzdf5vcj7kpc4u", "gpu": "NVIDIA A40, 4369 MiB, 46068 MiB, 97 %", "state": "running 801_r3_noea_lee2019_cbramod_s0", "agent_pid": 107}
