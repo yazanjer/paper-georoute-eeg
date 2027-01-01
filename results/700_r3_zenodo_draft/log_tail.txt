@@ -1,0 +1,48 @@
+constraints:
+torch==2.4.1+cu124
+torchaudio==2.4.1+cu124
+torchvision==0.19.1+cu124
+WARNING: Running pip as the 'root' user can result in broken permissions and conflicting behaviour with the system package manager, possibly rendering your system unusable.It is recommended to use a virtual environment instead: https://pip.pypa.io/warnings/venv. Use the --root-user-action option if you know what you are doing and want to suppress this warning.
+
+[notice] A new release of pip is available: 24.2 -> 26.3.1
+[notice] To update, run: python -m pip install --upgrade pip
+/usr/local/lib/python3.11/dist-packages/braindecode/models/eegpt.py:497: FutureWarning: Montage name 'standard_1020' is deprecated and will be removed in MNE 1.14. Use 'colin27_1020' instead.
+  montage = mne.channels.make_standard_montage("standard_1020")
+/usr/local/lib/python3.11/dist-packages/braindecode/models/eegpt.py:1452: FutureWarning: Montage name 'standard_1020' is deprecated and will be removed in MNE 1.14. Use 'colin27_1020' instead.
+  montage = make_standard_montage("standard_1020")
+env ok 2.4.1+cu124 True 1.8.1 1.7.2
+model.safetensors: OK
+{
+ "id": 25867434,
+ "doi": "10.5281/zenodo.25867434",
+ "conceptdoi": "10.5281/zenodo.25414975",
+ "conceptrecid": "25414975",
+ "state": "unsubmitted",
+ "submitted": false,
+ "html": "https://zenodo.org/deposit/25867434",
+ "files": [
+  "r2_code_snapshot.zip",
+  "r2_full_rerun_results.zip",
+  "r2_models_bnci2014_001_cbramod_s0.zip",
+  "r2_models_bnci2014_001_cbramod_s1.zip",
+  "r2_models_bnci2014_001_cbramod_s2.zip",
+  "r2_models_bnci2014_001_cbramod_s3.zip",
+  "r2_models_bnci2014_001_cbramod_s4.zip",
+  "r2_models_bnci2014_001_eegnet_s0.zip",
+  "r2_models_bnci2014_001_eegnet_s1.zip",
+  "r2_models_bnci2014_001_eegnet_s2.zip",
+  "r2_models_bnci2014_001_eegnet_s3.zip",
+  "r2_models_bnci2014_001_eegnet_s4.zip",
+  "r2_models_lee2019_mi_cbramod_s0.zip",
+  "r2_models_lee2019_mi_cbramod_s1.zip",
+  "r2_models_lee2019_mi_cbramod_s2.zip",
+  "r2_models_lee2019_mi_cbramod_s3.zip",
+  "r2_models_lee2019_mi_cbramod_s4.zip",
+  "r2_models_lee2019_mi_eegnet_s0.zip",
+  "r2_models_lee2019_mi_eegnet_s1.zip",
+  "r2_models_lee2019_mi_eegnet_s2.zip",
+  "r2_models_lee2019_mi_eegnet_s3.zip",
+  "r2_models_lee2019_mi_eegnet_s4.zip"
+ ]
+}
+NOT published
