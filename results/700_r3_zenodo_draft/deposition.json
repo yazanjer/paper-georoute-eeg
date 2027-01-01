@@ -118,6 +118,11 @@
    "checksum": "6e9bfbb4050354a9b27220628cd3b00e"
   },
   {
+   "name": "r2_models_bnci2014_001_cbramod_random_s3.zip",
+   "size": 218668967,
+   "checksum": "d82b1e883c385183edf2af06b0c35b2d"
+  },
+  {
    "name": "r2_models_bnci2014_001_cbramod_noea_s0.zip",
    "size": 225970168,
    "checksum": "6c04224653a2e870cdc7c14309791f72"
@@ -131,6 +136,11 @@
    "name": "r2_models_bnci2014_001_cbramod_noea_s2.zip",
    "size": 225970168,
    "checksum": "93255fd0ac4d1ec53102fa9c2fbc2b4c"
+  },
+  {
+   "name": "r2_models_lee2019_mi_cbramod_probe_s1.zip",
+   "size": 194904308,
+   "checksum": "4648b85d32e57d654928c20536ee2174"
   },
   {
    "name": "r2_models_bnci2014_001_cbramod_noea_s4.zip",
