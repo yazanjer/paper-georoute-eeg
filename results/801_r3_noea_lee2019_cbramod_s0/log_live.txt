@@ -14,3 +14,12 @@ Choosing from all possible events
 [fold 0] target 45 (cbramod): source=0.740 t3a=0.750 lame=0.740
 [fold 0] target 47 (cbramod): source=0.860 t3a=0.890 lame=0.850
 [fold 0] target 54 (cbramod): source=0.820 t3a=0.760 lame=0.740
+[fold 1] target 4 (cbramod): source=0.690 t3a=0.710 lame=0.670
+[fold 1] target 5 (cbramod): source=0.710 t3a=0.710 lame=0.720
+[fold 1] target 6 (cbramod): source=0.920 t3a=0.950 lame=0.940
+[fold 1] target 13 (cbramod): source=0.700 t3a=0.720 lame=0.740
+[fold 1] target 20 (cbramod): source=0.860 t3a=0.840 lame=0.860
+[fold 1] target 25 (cbramod): source=0.960 t3a=0.950 lame=0.940
+[fold 1] target 43 (cbramod): source=0.870 t3a=0.870 lame=0.820
+[fold 1] target 49 (cbramod): source=0.810 t3a=0.820 lame=0.810
+[fold 1] target 50 (cbramod): source=0.530 t3a=0.560 lame=0.560
