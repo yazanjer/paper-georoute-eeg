@@ -20,8 +20,8 @@ if [ "${1:-}" = "_s" ] && [ -n "${GEOROUTE_WORKER:-}" ] && ls jobs/queue/6*_r2st
   exit 0
 fi
 PAT=$1; OUT=$2; CK=${GEOROUTE_CKPT:-/workspace/ckpt}
-STATE=results/499_r2_zenodo_draft/deposition.json
-for i in $(seq 1 30); do [ -f "$STATE" ] && break; git pull -q --rebase || true; sleep 20; done
+STATE=${ZSTATE:-results/499_r2_zenodo_draft/deposition.json}   # revision 3 jobs set ZSTATE
+for i in $(seq 1 90); do [ -f "$STATE" ] && break; git pull -q --rebase || true; sleep 20; done
 [ -f "$STATE" ] || { echo "no Zenodo draft state"; exit 3; }
 python -c "import requests" 2>/dev/null || pip install -q requests
 cd "$CK"; ls | grep -F "$PAT" | grep '\.pt$' > /tmp/ck_$$.txt
