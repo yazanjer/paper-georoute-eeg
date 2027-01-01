@@ -1,1 +1,1 @@
-{"time": "2027-01-01T20:42:44Z", "pod": "sdr4eexbb5ut5e", "gpu": "NVIDIA RTX A4000, 2 MiB, 16376 MiB, 0 %", "state": "running 767_r3_inner_bnci2a_eegnet_s1", "agent_pid": 69}
+{"time": "2027-01-01T20:47:47Z", "pod": "sdr4eexbb5ut5e", "gpu": "NVIDIA RTX A4000, 615 MiB, 16376 MiB, 28 %", "state": "running 767_r3_inner_bnci2a_eegnet_s1", "agent_pid": 69}
