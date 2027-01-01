@@ -7,3 +7,14 @@ Choosing from all possible events
   montage = make_standard_montage("standard_1020")
 /workspace/georoute-eeg/scripts/../src/georoute/models.py:16: UserWarning: CBraMod initialised RANDOMLY (no pretrained weights)
   warnings.warn("CBraMod initialised RANDOMLY (no pretrained weights)")
+[fold 0] target 1 (cbramod): source=0.500 t3a=0.500 lame=0.500
+[fold 0] target 7 (cbramod): source=0.500 t3a=0.500 lame=0.500
+[fold 0] target 29 (cbramod): source=0.500 t3a=0.500 lame=0.500
+[fold 0] target 41 (cbramod): source=0.500 t3a=0.500 lame=0.500
+[fold 0] target 42 (cbramod): source=0.500 t3a=0.500 lame=0.500
+[fold 0] target 44 (cbramod): source=0.500 t3a=0.500 lame=0.500
+[fold 0] target 45 (cbramod): source=0.500 t3a=0.500 lame=0.500
+[fold 0] target 47 (cbramod): source=0.500 t3a=0.500 lame=0.500
+[fold 0] target 54 (cbramod): source=0.500 t3a=0.500 lame=0.500
+/workspace/georoute-eeg/scripts/../src/georoute/models.py:16: UserWarning: CBraMod initialised RANDOMLY (no pretrained weights)
+  warnings.warn("CBraMod initialised RANDOMLY (no pretrained weights)")
