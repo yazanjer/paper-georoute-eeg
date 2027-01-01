@@ -5,3 +5,5 @@ Choosing from all possible events
 /usr/local/lib/python3.11/dist-packages/braindecode/models/eegpt.py:1452: FutureWarning: Montage name 'standard_1020' is deprecated and will be removed in MNE 1.14. Use 'colin27_1020' instead.
   montage = make_standard_montage("standard_1020")
 [fold 0] target 1 (cbramod): source=0.472 t3a=0.507 lame=0.417
+[fold 1] target 2 (cbramod): source=0.319 t3a=0.337 lame=0.267
+[fold 2] target 3 (cbramod): source=0.497 t3a=0.562 lame=0.438
