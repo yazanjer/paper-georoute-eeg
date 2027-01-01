@@ -21,3 +21,7 @@ Choosing from all possible events
 [fold 7] target 4 (cbramod): source=0.497 t3a=0.497 lame=0.347 tent=0.406
 [fold 7] target 6 (cbramod): source=0.434 t3a=0.417 lame=0.333 tent=0.382
 [fold 8] target 1 (cbramod): source=0.663 t3a=0.747 lame=0.646 tent=0.670
+[fold 8] target 6 (cbramod): source=0.469 t3a=0.476 lame=0.365 tent=0.264
+uploaded /workspace/r2_models_bnci2014_001_cbramod_inner_s2.zip (225972843 bytes, md5:ea22417c5b3edcea460bde4763641441)
+draft 25867434 now has 47 files; NOT published
+uploaded r2_models_bnci2014_001_cbramod_inner_s2.zip
