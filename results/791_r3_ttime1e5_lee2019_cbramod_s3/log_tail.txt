@@ -140,3 +140,7 @@ Choosing from all possible events
 [fold 5] target 18 (cbramod): source=0.850
 [fold 5] target 26 (cbramod): source=0.860
 [fold 5] target 31 (cbramod): source=0.860
+[fold 5] target 32 (cbramod): source=0.900
+[fold 5] target 46 (cbramod): source=0.730
+[fold 5] target 48 (cbramod): source=0.620
+[fold 5] target 52 (cbramod): source=0.750
