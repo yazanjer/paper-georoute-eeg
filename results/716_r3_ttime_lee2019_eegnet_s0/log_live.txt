@@ -1,0 +1,15 @@
+model.safetensors: OK
+lee2019_mi_eegnet_s0_kfold6_f0.pt: FAILED open or read
+lee2019_mi_eegnet_s0_kfold6_f1.pt: FAILED open or read
+lee2019_mi_eegnet_s0_kfold6_f2.pt: FAILED open or read
+lee2019_mi_eegnet_s0_kfold6_f3.pt: FAILED open or read
+lee2019_mi_eegnet_s0_kfold6_f4.pt: FAILED open or read
+lee2019_mi_eegnet_s0_kfold6_f5.pt: FAILED open or read
+curl: (22) The requested URL returned error: 403
+[fetch] attempt 1 failed
+curl: (22) The requested URL returned error: 403
+[fetch] attempt 2 failed
+curl: (22) The requested URL returned error: 403
+[fetch] attempt 3 failed
+curl: (22) The requested URL returned error: 403
+[fetch] attempt 4 failed
