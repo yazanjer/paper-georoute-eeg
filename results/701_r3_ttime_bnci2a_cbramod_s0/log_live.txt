@@ -9,3 +9,6 @@ bnci2014_001_cbramod_s0_loso_f6.pt: FAILED open or read
 bnci2014_001_cbramod_s0_loso_f7.pt: FAILED open or read
 bnci2014_001_cbramod_s0_loso_f8.pt: FAILED open or read
 curl: (22) The requested URL returned error: 403
+curl: (18) transfer closed with outstanding read data remaining
+[fetch] attempt 1 failed
+curl: (22) The requested URL returned error: 403
