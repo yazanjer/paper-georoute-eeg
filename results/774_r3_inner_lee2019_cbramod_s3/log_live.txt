@@ -5,3 +5,7 @@ Choosing from all possible events
   montage = mne.channels.make_standard_montage("standard_1020")
 /usr/local/lib/python3.11/dist-packages/braindecode/models/eegpt.py:1452: FutureWarning: Montage name 'standard_1020' is deprecated and will be removed in MNE 1.14. Use 'colin27_1020' instead.
   montage = make_standard_montage("standard_1020")
+[fold 0] target 3 (cbramod): source=0.930 t3a=0.960 lame=0.960 tent=0.940
+[fold 0] target 5 (cbramod): source=0.630 t3a=0.790 lame=0.610 tent=0.650
+[fold 0] target 15 (cbramod): source=0.670 t3a=0.700 lame=0.650 tent=0.710
+[fold 0] target 17 (cbramod): source=0.650 t3a=0.660 lame=0.610 tent=0.640
