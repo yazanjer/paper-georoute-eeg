@@ -1,3 +1,11 @@
+model.safetensors: OK
+lee2019_mi_cbramod_s0_kfold6_f0.pt: FAILED open or read
+lee2019_mi_cbramod_s0_kfold6_f1.pt: FAILED open or read
+lee2019_mi_cbramod_s0_kfold6_f2.pt: FAILED open or read
+lee2019_mi_cbramod_s0_kfold6_f3.pt: FAILED open or read
+lee2019_mi_cbramod_s0_kfold6_f4.pt: FAILED open or read
+lee2019_mi_cbramod_s0_kfold6_f5.pt: FAILED open or read
+curl: (22) The requested URL returned error: 403
 lee2019_mi_cbramod_s0_kfold6_f0.pt: OK
 lee2019_mi_cbramod_s0_kfold6_f1.pt: OK
 lee2019_mi_cbramod_s0_kfold6_f2.pt: OK
@@ -148,3 +156,4 @@ Choosing from all possible events
 [fold 5] target 32 (cbramod): source=0.940
 [fold 5] target 46 (cbramod): source=0.730
 [fold 5] target 48 (cbramod): source=0.630
+[fold 5] target 52 (cbramod): source=0.710
