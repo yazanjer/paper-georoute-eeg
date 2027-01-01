@@ -32,5 +32,6 @@ cd "$CK"; ls | grep -F "$PAT" | grep '\.pt$' > /tmp/ck_$$.txt
 sha256sum $(cat /tmp/ck_$$.txt) > "SHA256SUMS_${PAT%_}.txt"; cp "SHA256SUMS_${PAT%_}.txt" "$OUT/models_sha256.txt"
 Z=/workspace/r2_models_${PAT%_}.zip; rm -f "$Z"; python3 -c "import sys,zipfile; z=zipfile.ZipFile(sys.argv[1],'w',zipfile.ZIP_STORED); [z.write(f) for f in sys.argv[2:]]; z.close()" "$Z" $(cat /tmp/ck_$$.txt) "SHA256SUMS_${PAT%_}.txt"
 cd - >/dev/null
-python scripts/zenodo_deposit.py upload --state "$STATE" "$Z"
+# revision 3: Zenodo answers 500 now and then; retry with backoff before giving up
+for t in 1 2 3 4 5 6; do python scripts/zenodo_deposit.py upload --state "$STATE" "$Z" && break; [ $t -eq 6 ] && exit 5; sleep $((t*60)); done
 echo "uploaded $(basename $Z)" | tee -a "$OUT/zenodo_upload.txt"
