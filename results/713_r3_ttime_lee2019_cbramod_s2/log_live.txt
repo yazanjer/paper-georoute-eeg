@@ -1,15 +1,3 @@
-[data] lee2019_mi subject 45: X(200, 62, 800)
-This is nemar-py 0.4.0.
-Preparing to download nm000338 from https://data.nemar.org/
-Retrieving 7 of 1961 manifest files (16 concurrent downloads).
-S3:   0%|          | 0.00/1.16G [00:00<?, ?B/s]S3:   0%|          | 1.00M/1.16G [00:02<42:36, 488kB/s]S3:   1%|          | 7.00M/1.16G [00:02<04:45, 4.35MB/s]S3:   2%|▏         | 18.0M/1.16G [00:02<01:32, 13.4MB/s]S3:   4%|▎         | 44.0M/1.16G [00:02<00:29, 40.3MB/s]S3:   7%|▋         | 82.0M/1.16G [00:02<00:13, 86.4MB/s]S3:  11%|█▏        | 137M/1.16G [00:02<00:06, 162MB/s]  S3:  16%|█▌        | 187M/1.16G [00:02<00:04, 227MB/s]S3:  19%|█▉        | 226M/1.16G [00:02<00:03, 263MB/s]S3:  22%|██▏       | 265M/1.16G [00:02<00:03, 281MB/s]S3:  25%|██▌       | 302M/1.16G [00:03<00:03, 288MB/s]S3:  29%|██▉       | 347M/1.16G [00:03<00:02, 328MB/s]S3:  34%|███▎      | 400M/1.16G [00:03<00:02, 386MB/s]S3:  34%|███▎      | 401M/1.16G [00:03<00:01, 433MB/s]S3:  38%|███▊      | 454M/1.16G [00:03<00:01, 462MB/s]S3:  42%|████▏     | 502M/1.16G [00:03<00:01, 405MB/s]S3:  46%|████▌     | 544M/1.16G [00:03<00:01, 372MB/s]S3:  46%|████▌     | 545M/1.16G [00:03<00:01, 352MB/s]S3:  49%|████▉     | 587M/1.16G [00:03<00:01, 369MB/s]S3:  54%|█████▎    | 639M/1.16G [00:03<00:01, 413MB/s]S3:  58%|█████▊    | 692M/1.16G [00:04<00:01, 448MB/s]S3:  62%|██████▏   | 737M/1.16G [00:04<00:01, 442MB/s]S3:  66%|██████▌   | 781M/1.16G [00:04<00:01, 383MB/s]S3:  69%|██████▉   | 820M/1.16G [00:04<00:01, 370MB/s]S3:  69%|██████▉   | 821M/1.16G [00:04<00:01, 363MB/s]S3:  73%|███████▎  | 868M/1.16G [00:04<00:00, 396MB/s]S3:  77%|███████▋  | 918M/1.16G [00:04<00:00, 427MB/s]S3:  81%|████████  | 960M/1.16G [00:04<00:00, 403MB/s]S3:  84%|████████▍ | 0.98G/1.16G [00:04<00:00, 385MB/s]S3:  87%|████████▋ | 1.01G/1.16G [00:05<00:00, 366MB/s]S3:  91%|█████████ | 1.06G/1.16G [00:05<00:00, 398MB/s]S3:  94%|█████████▍| 1.10G/1.16G [00:05<00:00, 395MB/s]S3:  98%|█████████▊| 1.14G/1.16G [00:05<00:00, 374MB/s]S3: 100%|██████████| 1.16G/1.16G [00:06<00:00, 182MB/s]
-/usr/local/lib/python3.11/dist-packages/moabb/datasets/Lee2019.py:168: FutureWarning: Montage name 'standard_1005' is deprecated and will be removed in MNE 1.14. Use 'colin27_1005' instead.
-  montage = make_standard_montage("standard_1005")
-/usr/local/lib/python3.11/dist-packages/moabb/datasets/Lee2019.py:168: FutureWarning: Montage name 'standard_1005' is deprecated and will be removed in MNE 1.14. Use 'colin27_1005' instead.
-  montage = make_standard_montage("standard_1005")
-Finished downloading nm000338 v1.0.6.
-[data] purged 1.2 GB of lee2019_mi raw files; 116.5 GB free
-[data] lee2019_mi subject 46: X(200, 62, 800)
 This is nemar-py 0.4.0.
 Preparing to download nm000338 from https://data.nemar.org/
 Retrieving 7 of 1961 manifest files (16 concurrent downloads).
@@ -148,3 +136,15 @@ Finished downloading nm000338 v1.0.6.
 [fold 3] target 53 (cbramod): source=0.720
 /workspace/georoute-eeg/scripts/run_tta.py:140: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
   model.load_state_dict(torch.load(ckpt, map_location=T.DEV))
+[fold 4] target 2 (cbramod): source=0.850
+[fold 4] target 8 (cbramod): source=0.910
+[fold 4] target 14 (cbramod): source=0.710
+[fold 4] target 16 (cbramod): source=0.800
+[fold 4] target 17 (cbramod): source=0.710
+[fold 4] target 21 (cbramod): source=0.990
+[fold 4] target 33 (cbramod): source=0.950
+[fold 4] target 34 (cbramod): source=0.680
+[fold 4] target 38 (cbramod): source=0.750
+/workspace/georoute-eeg/scripts/run_tta.py:140: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
+  model.load_state_dict(torch.load(ckpt, map_location=T.DEV))
+[fold 5] target 3 (cbramod): source=0.970
