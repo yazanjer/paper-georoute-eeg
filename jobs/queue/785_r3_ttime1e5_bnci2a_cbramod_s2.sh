@@ -1,0 +1,9 @@
+#!/usr/bin/env bash
+# REVISION 3 (IJIES 20268964): T-TIME at the third pre-specified learning rate (1e-5, as for the other CBraMod gradient methods) on the archived source models of job 502, B=32 and B=1
+# worker: A
+set -e
+cd "$(dirname "$0")/../.."
+source scripts/r3_job_env.sh
+bash scripts/r3_fetch_ckpt.sh bnci2014_001_cbramod_s2 results/502_r2strict_bnci2a_cbramod_s2
+python scripts/run_tta.py --dataset bnci2014_001 --cv loso --seed 2 --order strict --save-preds 1 --out "$RESULTS_DIR" --backbone cbramod --bs 32 --methods source,ttime@1e-5 --tag _ttime1e5_strict
+python scripts/run_tta.py --dataset bnci2014_001 --cv loso --seed 2 --order strict --save-preds 1 --out "$RESULTS_DIR" --backbone cbramod --bs 1 --methods source,ttime@1e-5 --tag _ttime1e5_bs1_strict
