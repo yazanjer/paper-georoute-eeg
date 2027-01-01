@@ -4,3 +4,6 @@ error: failed to push some refs to 'https://github.com/yazanjer/paper-georoute-e
 To https://github.com/yazanjer/paper-georoute-eeg.git
  ! [remote rejected]   revision3 -> revision3 (cannot lock ref 'refs/heads/revision3': is at d184fe2329487929a5f0685b6f5e9a032132abd2 but expected 36162bcb5fce9f49c9cdeede957ee32ea62d54a3)
 error: failed to push some refs to 'https://github.com/yazanjer/paper-georoute-eeg.git'
+To https://github.com/yazanjer/paper-georoute-eeg.git
+ ! [remote rejected]   revision3 -> revision3 (cannot lock ref 'refs/heads/revision3': is at 0944fb8b906856cd9c7720fd93c6507663396232 but expected f63e97a08550f9a8c5eaf94a635de9abf0af7abe)
+error: failed to push some refs to 'https://github.com/yazanjer/paper-georoute-eeg.git'
