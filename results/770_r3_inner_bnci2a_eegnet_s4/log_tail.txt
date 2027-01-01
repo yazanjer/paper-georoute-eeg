@@ -17,3 +17,11 @@ Choosing from all possible events
 [fold 5] target 3 (eegnet): source=0.688 t3a=0.740 lame=0.337 tent=0.691
 [fold 5] target 7 (eegnet): source=0.663 t3a=0.688 lame=0.497 tent=0.667
 [fold 6] target 2 (eegnet): source=0.424 t3a=0.455 lame=0.271 tent=0.434
+[fold 6] target 8 (eegnet): source=0.701 t3a=0.663 lame=0.552 tent=0.698
+[fold 7] target 2 (eegnet): source=0.392 t3a=0.406 lame=0.295 tent=0.399
+[fold 7] target 3 (eegnet): source=0.781 t3a=0.847 lame=0.406 tent=0.785
+[fold 8] target 4 (eegnet): source=0.576 t3a=0.601 lame=0.302 tent=0.580
+[fold 8] target 6 (eegnet): source=0.521 t3a=0.444 lame=0.330 tent=0.517
+uploaded /workspace/r2_models_bnci2014_001_eegnet_inner_s4.zip (190120 bytes, md5:6fdf37ea169ec1b93c653d4bba766f78)
+draft 25867434 now has 79 files; NOT published
+uploaded r2_models_bnci2014_001_eegnet_inner_s4.zip
