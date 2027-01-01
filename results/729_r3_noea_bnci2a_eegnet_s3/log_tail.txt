@@ -12,3 +12,7 @@ Choosing from all possible events
 [fold 5] target 6 (eegnet): source=0.441 t3a=0.455 lame=0.257
 [fold 6] target 7 (eegnet): source=0.688 t3a=0.708 lame=0.469
 [fold 7] target 8 (eegnet): source=0.729 t3a=0.733 lame=0.420
+[fold 8] target 9 (eegnet): source=0.510 t3a=0.590 lame=0.399
+uploaded /workspace/r2_models_bnci2014_001_eegnet_noea_s3.zip (189866 bytes, md5:fb792f70e9773018b7943d9331c6d6e5)
+draft 25867434 now has 44 files; NOT published
+uploaded r2_models_bnci2014_001_eegnet_noea_s3.zip
