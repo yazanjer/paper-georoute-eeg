@@ -1,1 +1,1 @@
-{"time": "2027-01-01T17:07:17Z", "pod": "tzdf5vcj7kpc4u", "gpu": "NVIDIA A40, 0 MiB, 46068 MiB, 0 %", "state": "running 774_r3_inner_lee2019_cbramod_s3", "agent_pid": 107}
+{"time": "2027-01-01T17:07:58Z", "pod": "tzdf5vcj7kpc4u", "gpu": "NVIDIA A40, 0 MiB, 46068 MiB, 0 %", "state": "idle", "agent_pid": 107}
