@@ -5,7 +5,10 @@ set -eo pipefail
 # Jobs 600-653 (protocol-order re-run): when r2_pod.sh reaches MAX_HOURS ("_s" call), keep the pod up while this
 # worker still has unfinished jobs, for at most R2_EXTEND_HOURS more hours, so a running job is not cut off.
 if [ "${1:-}" = "_s" ] && [ -n "${GEOROUTE_WORKER:-}" ] && ls jobs/queue/6*_r2strict_*.sh >/dev/null 2>&1; then
-  END=$(( $(date +%s) + ${R2_EXTEND_HOURS:-3}*3600 ))
+  EXT=${R2_EXTEND_HOURS:-3}
+  # revision 3: a per-worker override committed to the repo (runner/extend_hours_<worker>) replaces the pod's value
+  [ -f "runner/extend_hours_${GEOROUTE_WORKER}" ] && EXT=$(tr -dc '0-9' < "runner/extend_hours_${GEOROUTE_WORKER}")
+  END=$(( $(date +%s) + ${EXT:-3}*3600 ))
   while [ "$(date +%s)" -lt "$END" ]; do
     git pull -q --rebase -X theirs 2>/dev/null || true
     left=0

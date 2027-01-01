@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
 # REVISION 3 (IJIES 20268964): architecture-matched control: CBraMod from random initialisation, full fine-tuning recipe
-# worker: hold_L3   (deferred: runs only if the budget allows)
+# worker: L3
 set -e
 cd "$(dirname "$0")/../.."
 source scripts/r3_job_env.sh

@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
 # REVISION 3 (IJIES 20268964): alignment control: source model and stream without Euclidean alignment
-# worker: hold_L2   (deferred: runs only if the budget allows)
+# worker: L2
 set -e
 cd "$(dirname "$0")/../.."
 source scripts/r3_job_env.sh
