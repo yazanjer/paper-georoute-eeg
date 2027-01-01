@@ -50,3 +50,15 @@ Choosing from all possible events
 [fold 4] target 33 (eegnet): source=0.960 t3a=0.960 lame=0.970
 [fold 4] target 34 (eegnet): source=0.690 t3a=0.520 lame=0.520
 [fold 4] target 38 (eegnet): source=0.730 t3a=0.690 lame=0.500
+[fold 5] target 3 (eegnet): source=0.990 t3a=0.990 lame=0.980
+[fold 5] target 11 (eegnet): source=0.650 t3a=0.690 lame=0.500
+[fold 5] target 18 (eegnet): source=0.860 t3a=0.880 lame=0.750
+[fold 5] target 26 (eegnet): source=0.880 t3a=0.890 lame=0.780
+[fold 5] target 31 (eegnet): source=0.930 t3a=0.910 lame=0.760
+[fold 5] target 32 (eegnet): source=0.860 t3a=0.900 lame=0.790
+[fold 5] target 46 (eegnet): source=0.750 t3a=0.790 lame=0.570
+[fold 5] target 48 (eegnet): source=0.660 t3a=0.590 lame=0.530
+[fold 5] target 52 (eegnet): source=0.860 t3a=0.860 lame=0.630
+uploaded /workspace/r2_models_lee2019_mi_eegnet_noea_s4.zip (122794 bytes, md5:21266bd634ffa0cb664c6773e198216b)
+draft 25867434 now has 59 files; NOT published
+uploaded r2_models_lee2019_mi_eegnet_noea_s4.zip
