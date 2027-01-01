@@ -33,3 +33,6 @@ hint: See the 'Note about fast-forwards' in 'git push --help' for details.
 To https://github.com/yazanjer/paper-georoute-eeg.git
  ! [remote rejected]   revision3 -> revision3 (cannot lock ref 'refs/heads/revision3': is at c6992140670052b86a473aae9083cdc75bb3d4da but expected 5385ee6f6b09f313e2a32cebc1d3c91f682ad6e0)
 error: failed to push some refs to 'https://github.com/yazanjer/paper-georoute-eeg.git'
+To https://github.com/yazanjer/paper-georoute-eeg.git
+ ! [remote rejected]   revision3 -> revision3 (cannot lock ref 'refs/heads/revision3': is at 8c6a60b15643d1be065c665143d4175462a0d37c but expected d314ba10ecb4b8cdac58af22fb173381b109523c)
+error: failed to push some refs to 'https://github.com/yazanjer/paper-georoute-eeg.git'
