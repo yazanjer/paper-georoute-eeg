@@ -356,6 +356,11 @@
    "name": "r2_models_lee2019_mi_cbramod_noea_s0.zip",
    "size": 199786548,
    "checksum": "3e074ef9081280faeb01b3ca50bf7c5a"
+  },
+  {
+   "name": "r2_models_lee2019_mi_cbramod_random_s2.zip",
+   "size": 194919082,
+   "checksum": "8aa1ecf6a77b262163089bf9c0298630"
   }
  ]
 }
