@@ -40,3 +40,14 @@ Choosing from all possible events
 [fold 2] target 40 (cbramod): source=0.760 t3a=0.780 lame=0.770
 /workspace/georoute-eeg/scripts/../src/georoute/models.py:16: UserWarning: CBraMod initialised RANDOMLY (no pretrained weights)
   warnings.warn("CBraMod initialised RANDOMLY (no pretrained weights)")
+[fold 3] target 15 (cbramod): source=0.500 t3a=0.500 lame=0.500
+[fold 3] target 23 (cbramod): source=0.500 t3a=0.500 lame=0.500
+[fold 3] target 30 (cbramod): source=0.500 t3a=0.500 lame=0.500
+[fold 3] target 35 (cbramod): source=0.500 t3a=0.500 lame=0.500
+[fold 3] target 36 (cbramod): source=0.500 t3a=0.500 lame=0.500
+[fold 3] target 37 (cbramod): source=0.500 t3a=0.500 lame=0.500
+[fold 3] target 39 (cbramod): source=0.500 t3a=0.500 lame=0.500
+[fold 3] target 51 (cbramod): source=0.500 t3a=0.500 lame=0.500
+[fold 3] target 53 (cbramod): source=0.500 t3a=0.500 lame=0.500
+/workspace/georoute-eeg/scripts/../src/georoute/models.py:16: UserWarning: CBraMod initialised RANDOMLY (no pretrained weights)
+  warnings.warn("CBraMod initialised RANDOMLY (no pretrained weights)")
