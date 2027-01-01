@@ -199,3 +199,40 @@ def timing_summary():
 if __name__ == "__main__" and os.environ.get("R3_EXTRA", "1") == "1":
     p = os.path.join(RES, "..", "paper", "revision3", "matched.json")
     o = json.load(open(p)); o["timing"] = timing_summary(); json.dump(o, open(p, "w"), indent=1)
+
+
+def temporal_blocks(n_blocks=4):
+    """Gain over source within consecutive blocks of the scored session (per-trial predictions, identical models)."""
+    out = {}
+    for (ds, bb), pat in CELLS.items():
+        seen, rows = set(), collections.defaultdict(lambda: collections.defaultdict(list))
+        for f in sorted(glob.glob(os.path.join(RES, pat))):
+            if os.path.basename(f) in seen:
+                continue
+            seen.add(os.path.basename(f)); j = json.load(open(f))
+            y = np.array(j["y_stream"]); sc = np.array(j["stream_meta"]["scored"], bool)
+            idx = np.where(sc)[0]; blocks = np.array_split(idx, n_blocks)
+            src = np.array(j["preds"]["source"]) == y
+            for m, p in j["preds"].items():
+                if m == "source":
+                    continue
+                c = np.array(p) == y
+                for b, ib in enumerate(blocks):
+                    rows[m][(int(j["target"]), b)].append(100 * (c[ib].mean() - src[ib].mean()))
+        cell = {}
+        for m, d in rows.items():
+            subs = sorted({s for s, _ in d})
+            cell[m] = []
+            for b in range(n_blocks):
+                g = np.array([np.mean(d[(s, b)]) for s in subs])
+                cell[m].append({"block": b + 1, "gain": float(g.mean()), "ci": [float(x) for x in boot_mean_ci(g)]})
+        out[f"{ds}|{bb}"] = cell
+        for m in ("t3a", "shot_past", "shot_past@1e-5", "shot_im"):
+            if m in cell:
+                print("blocks", ds, bb, m, [f"{x['gain']:+.1f} [{x['ci'][0]:+.1f},{x['ci'][1]:+.1f}]" for x in cell[m]])
+    return out
+
+
+if __name__ == "__main__" and os.environ.get("R3_EXTRA", "1") == "1":
+    p = os.path.join(RES, "..", "paper", "revision3", "matched.json")
+    o = json.load(open(p)); o["temporal_blocks"] = temporal_blocks(); json.dump(o, open(p, "w"), indent=1)
