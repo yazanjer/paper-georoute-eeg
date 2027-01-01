@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
 # REVISION 3 (IJIES 20268964): nested source-subject validation: pseudo-target streams from held-out source subjects, for method and learning-rate selection
-# worker: B
+# worker: A
 set -e
 cd "$(dirname "$0")/../.."
 source scripts/r3_job_env.sh
