@@ -1,0 +1,16 @@
+model.safetensors: OK
+Choosing from all possible events
+[data] purged 0.0 GB of lee2019_mi raw files; 116.3 GB free
+/usr/local/lib/python3.11/dist-packages/braindecode/models/eegpt.py:497: FutureWarning: Montage name 'standard_1020' is deprecated and will be removed in MNE 1.14. Use 'colin27_1020' instead.
+  montage = mne.channels.make_standard_montage("standard_1020")
+/usr/local/lib/python3.11/dist-packages/braindecode/models/eegpt.py:1452: FutureWarning: Montage name 'standard_1020' is deprecated and will be removed in MNE 1.14. Use 'colin27_1020' instead.
+  montage = make_standard_montage("standard_1020")
+[fold 0] target 6 (eegnet): source=0.920 t3a=0.890 lame=0.920 tent=0.920
+[fold 0] target 9 (eegnet): source=0.730 t3a=0.730 lame=0.660 tent=0.740
+[fold 0] target 14 (eegnet): source=0.640 t3a=0.610 lame=0.500 tent=0.640
+[fold 0] target 20 (eegnet): source=0.910 t3a=0.790 lame=0.710 tent=0.910
+[fold 0] target 22 (eegnet): source=0.810 t3a=0.720 lame=0.650 tent=0.820
+[fold 0] target 24 (eegnet): source=0.590 t3a=0.530 lame=0.500 tent=0.590
+[fold 0] target 28 (eegnet): source=0.950 t3a=0.960 lame=0.950 tent=0.950
+[fold 0] target 37 (eegnet): source=0.890 t3a=0.960 lame=0.850 tent=0.880
+[fold 0] target 46 (eegnet): source=0.740 t3a=0.720 lame=0.600 tent=0.750
