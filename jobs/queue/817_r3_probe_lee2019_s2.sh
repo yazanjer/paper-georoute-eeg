@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
 # REVISION 3 (IJIES 20268964): alternative recipe: linear probing of the frozen pretrained CBraMod
-# worker: L1
+# worker: L4
 set -e
 cd "$(dirname "$0")/../.."
 source scripts/r3_job_env.sh

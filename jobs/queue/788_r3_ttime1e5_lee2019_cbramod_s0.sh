@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
 # REVISION 3 (IJIES 20268964): T-TIME at the third pre-specified learning rate (1e-5, as for the other CBraMod gradient methods) on the archived source models of job 510, B=32 and B=1
-# worker: L1
+# worker: L4
 set -e
 cd "$(dirname "$0")/../.."
 source scripts/r3_job_env.sh
