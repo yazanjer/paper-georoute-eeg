@@ -141,6 +141,11 @@
    "name": "r2_models_bnci2014_001_eegnet_noea_s4.zip",
    "size": 189866,
    "checksum": "2888383e0ff8cc311afeddfb43989a27"
+  },
+  {
+   "name": "r2_models_bnci2014_001_cbramod_probe_s1.zip",
+   "size": 218646807,
+   "checksum": "792582bb45253e3bc9c2d22ba83626a7"
   }
  ]
 }
