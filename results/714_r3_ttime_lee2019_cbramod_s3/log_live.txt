@@ -1,14 +1,3 @@
-[data] lee2019_mi subject 48: X(200, 62, 800)
-This is nemar-py 0.4.0.
-Preparing to download nm000338 from https://data.nemar.org/
-Retrieving 7 of 1961 manifest files (16 concurrent downloads).
-S3:   0%|          | 0.00/1.08G [00:00<?, ?B/s]S3:   0%|          | 1.00M/1.08G [00:01<23:58, 808kB/s]S3:   2%|▏         | 18.0M/1.08G [00:01<01:02, 18.3MB/s]S3:   3%|▎         | 29.0M/1.08G [00:01<00:37, 30.1MB/s]S3:   6%|▌         | 67.0M/1.08G [00:01<00:12, 84.7MB/s]S3:   6%|▌         | 69.0M/1.08G [00:01<00:05, 196MB/s] S3:   6%|▋         | 70.0M/1.08G [00:01<00:05, 196MB/s]S3:  11%|█         | 118M/1.08G [00:01<00:03, 263MB/s] S3:  16%|█▋        | 182M/1.08G [00:01<00:02, 361MB/s]S3:  22%|██▏       | 246M/1.08G [00:01<00:02, 439MB/s]S3:  27%|██▋       | 297M/1.08G [00:02<00:01, 434MB/s]S3:  31%|███       | 345M/1.08G [00:02<00:01, 406MB/s]S3:  31%|███       | 346M/1.08G [00:02<00:02, 390MB/s]S3:  36%|███▌      | 398M/1.08G [00:02<00:01, 426MB/s]S3:  42%|████▏     | 463M/1.08G [00:02<00:01, 492MB/s]S3:  47%|████▋     | 523M/1.08G [00:02<00:01, 529MB/s]S3:  52%|█████▏    | 577M/1.08G [00:02<00:01, 532MB/s]S3:  57%|█████▋    | 630M/1.08G [00:02<00:00, 520MB/s]S3:  62%|██████▏   | 693M/1.08G [00:02<00:00, 557MB/s]S3:  67%|██████▋   | 748M/1.08G [00:02<00:00, 552MB/s]S3:  67%|██████▋   | 749M/1.08G [00:02<00:00, 551MB/s]S3:  72%|███████▏  | 803M/1.08G [00:03<00:00, 545MB/s]S3:  77%|███████▋  | 856M/1.08G [00:03<00:00, 515MB/s]S3:  82%|████████▏ | 906M/1.08G [00:03<00:00, 501MB/s]S3:  86%|████████▌ | 955M/1.08G [00:03<00:00, 503MB/s]S3:  91%|█████████ | 0.98G/1.08G [00:03<00:00, 509MB/s]S3:  91%|█████████ | 0.99G/1.08G [00:03<00:00, 515MB/s]S3:  97%|█████████▋| 1.05G/1.08G [00:03<00:00, 562MB/s]S3: 100%|██████████| 1.08G/1.08G [00:03<00:00, 302MB/s]
-/usr/local/lib/python3.11/dist-packages/moabb/datasets/Lee2019.py:168: FutureWarning: Montage name 'standard_1005' is deprecated and will be removed in MNE 1.14. Use 'colin27_1005' instead.
-  montage = make_standard_montage("standard_1005")
-/usr/local/lib/python3.11/dist-packages/moabb/datasets/Lee2019.py:168: FutureWarning: Montage name 'standard_1005' is deprecated and will be removed in MNE 1.14. Use 'colin27_1005' instead.
-  montage = make_standard_montage("standard_1005")
-Finished downloading nm000338 v1.0.6.
-[data] purged 1.1 GB of lee2019_mi raw files; 116.9 GB free
 [data] lee2019_mi subject 49: X(200, 62, 800)
 This is nemar-py 0.4.0.
 Preparing to download nm000338 from https://data.nemar.org/
@@ -148,3 +137,14 @@ Choosing from all possible events
 [fold 0] target 29 (cbramod): source=0.740
 [fold 0] target 41 (cbramod): source=0.810
 [fold 0] target 42 (cbramod): source=0.790
+[fold 0] target 44 (cbramod): source=0.860
+[fold 0] target 45 (cbramod): source=0.950
+[fold 0] target 47 (cbramod): source=0.900
+[fold 0] target 54 (cbramod): source=0.840
+/workspace/georoute-eeg/scripts/run_tta.py:140: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
+  model.load_state_dict(torch.load(ckpt, map_location=T.DEV))
+[fold 1] target 4 (cbramod): source=0.670
+[fold 1] target 5 (cbramod): source=0.740
+[fold 1] target 6 (cbramod): source=0.790
+[fold 1] target 13 (cbramod): source=0.710
+[fold 1] target 20 (cbramod): source=0.830
