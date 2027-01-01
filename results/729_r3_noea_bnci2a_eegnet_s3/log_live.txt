@@ -1,0 +1,10 @@
+model.safetensors: OK
+Choosing from all possible events
+/usr/local/lib/python3.11/dist-packages/braindecode/models/eegpt.py:497: FutureWarning: Montage name 'standard_1020' is deprecated and will be removed in MNE 1.14. Use 'colin27_1020' instead.
+  montage = mne.channels.make_standard_montage("standard_1020")
+/usr/local/lib/python3.11/dist-packages/braindecode/models/eegpt.py:1452: FutureWarning: Montage name 'standard_1020' is deprecated and will be removed in MNE 1.14. Use 'colin27_1020' instead.
+  montage = make_standard_montage("standard_1020")
+[fold 0] target 1 (eegnet): source=0.681 t3a=0.722 lame=0.524
+[fold 1] target 2 (eegnet): source=0.483 t3a=0.472 lame=0.319
+[fold 2] target 3 (eegnet): source=0.733 t3a=0.812 lame=0.448
+[fold 3] target 4 (eegnet): source=0.535 t3a=0.528 lame=0.312
