@@ -8,3 +8,7 @@ Choosing from all possible events
 [fold 1] target 2 (eegnet): source=0.486 t3a=0.524 lame=0.319
 [fold 2] target 3 (eegnet): source=0.750 t3a=0.812 lame=0.500
 [fold 3] target 4 (eegnet): source=0.545 t3a=0.535 lame=0.340
+[fold 4] target 5 (eegnet): source=0.472 t3a=0.500 lame=0.278
+[fold 5] target 6 (eegnet): source=0.497 t3a=0.431 lame=0.267
+[fold 6] target 7 (eegnet): source=0.649 t3a=0.670 lame=0.382
+[fold 7] target 8 (eegnet): source=0.635 t3a=0.708 lame=0.378
