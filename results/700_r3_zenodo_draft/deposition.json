@@ -158,6 +158,11 @@
    "checksum": "d9942f75881954d6ce82387942cadcdf"
   },
   {
+   "name": "r2_models_bnci2014_001_cbramod_inner_s3.zip",
+   "size": 225972843,
+   "checksum": "1d202320bb9c700b27f5ff705518f83c"
+  },
+  {
    "name": "r2_models_bnci2014_001_eegnet_noea_s4.zip",
    "size": 189866,
    "checksum": "2888383e0ff8cc311afeddfb43989a27"
