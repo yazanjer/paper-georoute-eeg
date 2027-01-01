@@ -50,3 +50,16 @@ Choosing from all possible events
 [fold 4] target 33 (cbramod): source=0.740 t3a=0.790 lame=0.640
 [fold 4] target 34 (cbramod): source=0.570 t3a=0.560 lame=0.510
 [fold 4] target 38 (cbramod): source=0.610 t3a=0.650 lame=0.660
+[fold 5] target 3 (cbramod): source=0.810 t3a=0.780 lame=0.790
+[fold 5] target 11 (cbramod): source=0.590 t3a=0.680 lame=0.550
+[fold 5] target 18 (cbramod): source=0.590 t3a=0.570 lame=0.560
+[fold 5] target 26 (cbramod): source=0.640 t3a=0.640 lame=0.620
+[fold 5] target 31 (cbramod): source=0.570 t3a=0.610 lame=0.560
+[fold 5] target 32 (cbramod): source=0.590 t3a=0.630 lame=0.610
+[fold 5] target 46 (cbramod): source=0.570 t3a=0.610 lame=0.520
+[fold 5] target 48 (cbramod): source=0.610 t3a=0.600 lame=0.620
+[fold 5] target 52 (cbramod): source=0.790 t3a=0.710 lame=0.730
+Zenodo error 500: {"error_id":"62e5c475f35a486e95d0f166d4189192","message":"The server encountered an internal error and was unable to complete your request. Either the server is overloaded or there is an error in the application.","status":500}
+
+Zenodo error 500: {"error_id":"22ed3eeb83dc4184ba52d71729db4739","message":"The server encountered an internal error and was unable to complete your request. Either the server is overloaded or there is an error in the application.","status":500}
+
