@@ -42,3 +42,23 @@ Choosing from all possible events
 [fold 3] target 49 (eegnet): source=0.710 t3a=0.810 lame=0.520 tent=0.710
 [fold 3] target 50 (eegnet): source=0.690 t3a=0.670 lame=0.500 tent=0.690
 [fold 4] target 18 (eegnet): source=0.800 t3a=0.830 lame=0.560 tent=0.810
+[fold 4] target 20 (eegnet): source=0.940 t3a=0.870 lame=0.830 tent=0.930
+[fold 4] target 25 (eegnet): source=0.950 t3a=0.940 lame=0.940 tent=0.950
+[fold 4] target 27 (eegnet): source=0.950 t3a=0.940 lame=0.910 tent=0.950
+[fold 4] target 35 (eegnet): source=0.890 t3a=0.880 lame=0.870 tent=0.890
+[fold 4] target 36 (eegnet): source=0.980 t3a=1.000 lame=0.980 tent=0.980
+[fold 4] target 44 (eegnet): source=0.920 t3a=0.940 lame=0.930 tent=0.920
+[fold 4] target 51 (eegnet): source=0.750 t3a=0.600 lame=0.580 tent=0.750
+[fold 4] target 54 (eegnet): source=0.710 t3a=0.710 lame=0.590 tent=0.710
+[fold 5] target 2 (eegnet): source=0.710 t3a=0.720 lame=0.580 tent=0.710
+[fold 5] target 5 (eegnet): source=0.790 t3a=0.870 lame=0.620 tent=0.790
+[fold 5] target 19 (eegnet): source=0.780 t3a=0.790 lame=0.580 tent=0.780
+[fold 5] target 29 (eegnet): source=0.830 t3a=0.860 lame=0.650 tent=0.830
+[fold 5] target 33 (eegnet): source=0.970 t3a=0.980 lame=0.980 tent=0.970
+[fold 5] target 35 (eegnet): source=0.840 t3a=0.860 lame=0.790 tent=0.840
+[fold 5] target 37 (eegnet): source=0.910 t3a=0.970 lame=0.930 tent=0.910
+[fold 5] target 42 (eegnet): source=0.780 t3a=0.760 lame=0.760 tent=0.780
+[fold 5] target 49 (eegnet): source=0.760 t3a=0.810 lame=0.530 tent=0.760
+uploaded /workspace/r2_models_lee2019_mi_eegnet_inner_s4.zip (122964 bytes, md5:3366808960cf9c33de9e28b0e9174134)
+draft 25867434 now has 43 files; NOT published
+uploaded r2_models_lee2019_mi_eegnet_inner_s4.zip

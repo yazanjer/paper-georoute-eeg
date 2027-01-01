@@ -216,6 +216,11 @@
    "name": "r2_models_lee2019_mi_eegnet_inner_s2.zip",
    "size": 122964,
    "checksum": "55bf9651961dc348cce43f32b2205e77"
+  },
+  {
+   "name": "r2_models_lee2019_mi_eegnet_inner_s4.zip",
+   "size": 122964,
+   "checksum": "3366808960cf9c33de9e28b0e9174134"
   }
  ]
 }
