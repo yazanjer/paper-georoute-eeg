@@ -1,1 +1,1 @@
-{"time": "2027-01-01T20:52:34Z", "pod": "cnhkaewn7b4wbz", "gpu": "NVIDIA A40, 0 MiB, 46068 MiB, 0 %", "state": "running 812u_r3_upload_lee2019_probe_s0", "agent_pid": 108}
+{"time": "2027-01-01T20:53:16Z", "pod": "cnhkaewn7b4wbz", "gpu": "NVIDIA A40, 0 MiB, 46068 MiB, 0 %", "state": "idle", "agent_pid": 108}
