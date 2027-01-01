@@ -41,3 +41,24 @@ Choosing from all possible events
 [fold 3] target 39 (cbramod): source=0.620 t3a=0.630 lame=0.620
 [fold 3] target 51 (cbramod): source=0.600 t3a=0.610 lame=0.560
 [fold 3] target 53 (cbramod): source=0.600 t3a=0.590 lame=0.550
+[fold 4] target 2 (cbramod): source=0.580 t3a=0.690 lame=0.500
+[fold 4] target 8 (cbramod): source=0.610 t3a=0.610 lame=0.540
+[fold 4] target 14 (cbramod): source=0.590 t3a=0.610 lame=0.510
+[fold 4] target 16 (cbramod): source=0.620 t3a=0.650 lame=0.610
+[fold 4] target 17 (cbramod): source=0.630 t3a=0.600 lame=0.590
+[fold 4] target 21 (cbramod): source=0.860 t3a=0.840 lame=0.840
+[fold 4] target 33 (cbramod): source=0.750 t3a=0.860 lame=0.790
+[fold 4] target 34 (cbramod): source=0.560 t3a=0.540 lame=0.500
+[fold 4] target 38 (cbramod): source=0.600 t3a=0.640 lame=0.540
+[fold 5] target 3 (cbramod): source=0.810 t3a=0.780 lame=0.790
+[fold 5] target 11 (cbramod): source=0.590 t3a=0.630 lame=0.510
+[fold 5] target 18 (cbramod): source=0.600 t3a=0.610 lame=0.510
+[fold 5] target 26 (cbramod): source=0.670 t3a=0.680 lame=0.600
+[fold 5] target 31 (cbramod): source=0.590 t3a=0.620 lame=0.550
+[fold 5] target 32 (cbramod): source=0.640 t3a=0.680 lame=0.680
+[fold 5] target 46 (cbramod): source=0.610 t3a=0.600 lame=0.540
+[fold 5] target 48 (cbramod): source=0.610 t3a=0.610 lame=0.690
+[fold 5] target 52 (cbramod): source=0.760 t3a=0.730 lame=0.720
+uploaded /workspace/r2_models_lee2019_mi_cbramod_probe_s3.zip (194904308 bytes, md5:9f38f275d1f37173b4ceff447c7b7cd3)
+draft 25867434 now has 66 files; NOT published
+uploaded r2_models_lee2019_mi_cbramod_probe_s3.zip
