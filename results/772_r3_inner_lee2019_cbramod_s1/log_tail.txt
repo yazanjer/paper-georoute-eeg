@@ -59,3 +59,6 @@ Choosing from all possible events
 [fold 5] target 39 (cbramod): source=0.820 t3a=0.850 lame=0.840 tent=0.800
 [fold 5] target 40 (cbramod): source=0.820 t3a=0.740 lame=0.750 tent=0.820
 [fold 5] target 49 (cbramod): source=0.710 t3a=0.750 lame=0.740 tent=0.710
+uploaded /workspace/r2_models_lee2019_mi_cbramod_inner_s1.zip (199788332 bytes, md5:7c05b9492755947f377f1805a037f945)
+draft 25867434 now has 34 files; NOT published
+uploaded r2_models_lee2019_mi_cbramod_inner_s1.zip
