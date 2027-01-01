@@ -32,7 +32,11 @@ MARGIN = 1.5
 
 def load(pat):
     acc = collections.defaultdict(dict)
+    seen = set()   # as revision_new_stats.py: the first job directory holding a file name wins (retries)
     for f in sorted(glob.glob(os.path.join(RES, pat))):
+        if os.path.basename(f) in seen:
+            continue
+        seen.add(os.path.basename(f))
         j = json.load(open(f))
         for m, v in j["methods"].items():
             acc[m][(int(j["target"]), int(j["seed"]))] = 100 * float(v["acc"])
