@@ -6,3 +6,5 @@ Choosing from all possible events
   montage = make_standard_montage("standard_1020")
 [fold 0] target 6 (cbramod): source=0.413 t3a=0.451 lame=0.319 tent=0.260
 [fold 0] target 9 (cbramod): source=0.688 t3a=0.681 lame=0.656 tent=0.288
+[fold 1] target 5 (cbramod): source=0.479 t3a=0.490 lame=0.420 tent=0.486
+[fold 1] target 8 (cbramod): source=0.719 t3a=0.712 lame=0.646 tent=0.632
