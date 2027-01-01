@@ -1,150 +1,0 @@
-This is nemar-py 0.4.0.
-Preparing to download nm000338 from https://data.nemar.org/
-Retrieving 7 of 1961 manifest files (16 concurrent downloads).
-S3:   0%|          | 0.00/1.16G [00:00<?, ?B/s]S3:   0%|          | 1.00M/1.16G [00:02<48:34, 425kB/s]S3:   1%|          | 8.00M/1.16G [00:02<04:39, 4.41MB/s]S3:   2%|▏         | 24.0M/1.16G [00:02<01:14, 16.2MB/s]S3:   4%|▍         | 52.0M/1.16G [00:02<00:28, 42.1MB/s]S3:   4%|▍         | 53.0M/1.16G [00:02<00:16, 72.5MB/s]S3:   8%|▊         | 95.0M/1.16G [00:02<00:09, 125MB/s] S3:  12%|█▏        | 145M/1.16G [00:02<00:05, 191MB/s] S3:  17%|█▋        | 196M/1.16G [00:03<00:04, 257MB/s]S3:  20%|█▉        | 236M/1.16G [00:03<00:03, 283MB/s]S3:  23%|██▎       | 274M/1.16G [00:03<00:03, 269MB/s]S3:  26%|██▋       | 312M/1.16G [00:03<00:03, 297MB/s]S3:  26%|██▋       | 313M/1.16G [00:03<00:02, 323MB/s]S3:  31%|███       | 367M/1.16G [00:03<00:02, 383MB/s]S3:  35%|███▌      | 417M/1.16G [00:03<00:01, 419MB/s]S3:  39%|███▉      | 462M/1.16G [00:03<00:01, 416MB/s]S3:  43%|████▎     | 505M/1.16G [00:03<00:01, 358MB/s]S3:  46%|████▌     | 543M/1.16G [00:04<00:01, 353MB/s]S3:  49%|████▉     | 583M/1.16G [00:04<00:01, 370MB/s]S3:  49%|████▉     | 584M/1.16G [00:04<00:01, 385MB/s]S3:  54%|█████▎    | 633M/1.16G [00:04<00:01, 417MB/s]S3:  57%|█████▋    | 674M/1.16G [00:04<00:01, 413MB/s]S3:  60%|██████    | 715M/1.16G [00:04<00:01, 352MB/s]S3:  61%|██████    | 716M/1.16G [00:04<00:01, 321MB/s]S3:  63%|██████▎   | 749M/1.16G [00:04<00:01, 313MB/s]S3:  67%|██████▋   | 787M/1.16G [00:04<00:01, 334MB/s]S3:  70%|██████▉   | 828M/1.16G [00:04<00:01, 357MB/s]S3:  74%|███████▎  | 872M/1.16G [00:04<00:00, 385MB/s]S3:  77%|███████▋  | 910M/1.16G [00:05<00:00, 377MB/s]S3:  80%|████████  | 947M/1.16G [00:05<00:00, 314MB/s]S3:  83%|████████▎ | 980M/1.16G [00:05<00:00, 321MB/s]S3:  86%|████████▌ | 0.99G/1.16G [00:05<00:00, 340MB/s]S3:  89%|████████▉ | 1.03G/1.16G [00:05<00:00, 335MB/s]S3:  92%|█████████▏| 1.06G/1.16G [00:05<00:00, 311MB/s]S3:  94%|█████████▍| 1.09G/1.16G [00:05<00:00, 267MB/s]S3:  97%|█████████▋| 1.12G/1.16G [00:06<00:00, 228MB/s]S3:  99%|█████████▊| 1.14G/1.16G [00:06<00:00, 213MB/s]S3: 100%|██████████| 1.16G/1.16G [00:06<00:00, 186MB/s]
-/usr/local/lib/python3.11/dist-packages/moabb/datasets/Lee2019.py:168: FutureWarning: Montage name 'standard_1005' is deprecated and will be removed in MNE 1.14. Use 'colin27_1005' instead.
-  montage = make_standard_montage("standard_1005")
-/usr/local/lib/python3.11/dist-packages/moabb/datasets/Lee2019.py:168: FutureWarning: Montage name 'standard_1005' is deprecated and will be removed in MNE 1.14. Use 'colin27_1005' instead.
-  montage = make_standard_montage("standard_1005")
-Finished downloading nm000338 v1.0.6.
-[data] purged 1.2 GB of lee2019_mi raw files; 116.7 GB free
-[data] lee2019_mi subject 54: X(200, 62, 800)
-/usr/local/lib/python3.11/dist-packages/braindecode/models/eegpt.py:497: FutureWarning: Montage name 'standard_1020' is deprecated and will be removed in MNE 1.14. Use 'colin27_1020' instead.
-  montage = mne.channels.make_standard_montage("standard_1020")
-/usr/local/lib/python3.11/dist-packages/braindecode/models/eegpt.py:1452: FutureWarning: Montage name 'standard_1020' is deprecated and will be removed in MNE 1.14. Use 'colin27_1020' instead.
-  montage = make_standard_montage("standard_1020")
-/workspace/georoute-eeg/scripts/run_tta.py:140: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
-  model.load_state_dict(torch.load(ckpt, map_location=T.DEV))
-[fold 0] target 1 (cbramod): source=0.770
-[fold 0] target 7 (cbramod): source=0.860
-[fold 0] target 29 (cbramod): source=0.750
-[fold 0] target 41 (cbramod): source=0.770
-[fold 0] target 42 (cbramod): source=0.770
-[fold 0] target 44 (cbramod): source=0.900
-[fold 0] target 45 (cbramod): source=0.920
-[fold 0] target 47 (cbramod): source=0.880
-[fold 0] target 54 (cbramod): source=0.830
-/workspace/georoute-eeg/scripts/run_tta.py:140: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
-  model.load_state_dict(torch.load(ckpt, map_location=T.DEV))
-[fold 1] target 4 (cbramod): source=0.740
-[fold 1] target 5 (cbramod): source=0.780
-[fold 1] target 6 (cbramod): source=0.720
-[fold 1] target 13 (cbramod): source=0.690
-[fold 1] target 20 (cbramod): source=0.810
-[fold 1] target 25 (cbramod): source=0.910
-[fold 1] target 43 (cbramod): source=0.860
-[fold 1] target 49 (cbramod): source=0.830
-[fold 1] target 50 (cbramod): source=0.570
-/workspace/georoute-eeg/scripts/run_tta.py:140: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
-  model.load_state_dict(torch.load(ckpt, map_location=T.DEV))
-[fold 2] target 9 (cbramod): source=0.760
-[fold 2] target 10 (cbramod): source=0.720
-[fold 2] target 12 (cbramod): source=0.810
-[fold 2] target 19 (cbramod): source=0.800
-[fold 2] target 22 (cbramod): source=0.650
-[fold 2] target 24 (cbramod): source=0.600
-[fold 2] target 27 (cbramod): source=0.860
-[fold 2] target 28 (cbramod): source=0.880
-[fold 2] target 40 (cbramod): source=0.740
-/workspace/georoute-eeg/scripts/run_tta.py:140: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
-  model.load_state_dict(torch.load(ckpt, map_location=T.DEV))
-[fold 3] target 15 (cbramod): source=0.650
-[fold 3] target 23 (cbramod): source=0.830
-[fold 3] target 30 (cbramod): source=0.860
-[fold 3] target 35 (cbramod): source=0.810
-[fold 3] target 36 (cbramod): source=0.980
-[fold 3] target 37 (cbramod): source=0.860
-[fold 3] target 39 (cbramod): source=0.820
-[fold 3] target 51 (cbramod): source=0.720
-[fold 3] target 53 (cbramod): source=0.730
-/workspace/georoute-eeg/scripts/run_tta.py:140: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
-  model.load_state_dict(torch.load(ckpt, map_location=T.DEV))
-[fold 4] target 2 (cbramod): source=0.770
-[fold 4] target 8 (cbramod): source=0.850
-[fold 4] target 14 (cbramod): source=0.750
-[fold 4] target 16 (cbramod): source=0.840
-[fold 4] target 17 (cbramod): source=0.710
-[fold 4] target 21 (cbramod): source=0.990
-[fold 4] target 33 (cbramod): source=0.930
-[fold 4] target 34 (cbramod): source=0.690
-[fold 4] target 38 (cbramod): source=0.800
-/workspace/georoute-eeg/scripts/run_tta.py:140: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
-  model.load_state_dict(torch.load(ckpt, map_location=T.DEV))
-[fold 5] target 3 (cbramod): source=0.970
-[fold 5] target 11 (cbramod): source=0.670
-[fold 5] target 18 (cbramod): source=0.840
-[fold 5] target 26 (cbramod): source=0.820
-[fold 5] target 31 (cbramod): source=0.870
-[fold 5] target 32 (cbramod): source=0.950
-[fold 5] target 46 (cbramod): source=0.730
-[fold 5] target 48 (cbramod): source=0.580
-[fold 5] target 52 (cbramod): source=0.680
-Choosing from all possible events
-[data] purged 0.0 GB of lee2019_mi raw files; 116.7 GB free
-/usr/local/lib/python3.11/dist-packages/braindecode/models/eegpt.py:497: FutureWarning: Montage name 'standard_1020' is deprecated and will be removed in MNE 1.14. Use 'colin27_1020' instead.
-  montage = mne.channels.make_standard_montage("standard_1020")
-/usr/local/lib/python3.11/dist-packages/braindecode/models/eegpt.py:1452: FutureWarning: Montage name 'standard_1020' is deprecated and will be removed in MNE 1.14. Use 'colin27_1020' instead.
-  montage = make_standard_montage("standard_1020")
-/workspace/georoute-eeg/scripts/run_tta.py:140: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
-  model.load_state_dict(torch.load(ckpt, map_location=T.DEV))
-[fold 0] target 1 (cbramod): source=0.800
-[fold 0] target 7 (cbramod): source=0.860
-[fold 0] target 29 (cbramod): source=0.740
-[fold 0] target 41 (cbramod): source=0.790
-[fold 0] target 42 (cbramod): source=0.780
-[fold 0] target 44 (cbramod): source=0.880
-[fold 0] target 45 (cbramod): source=0.920
-[fold 0] target 47 (cbramod): source=0.880
-[fold 0] target 54 (cbramod): source=0.820
-/workspace/georoute-eeg/scripts/run_tta.py:140: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
-  model.load_state_dict(torch.load(ckpt, map_location=T.DEV))
-[fold 1] target 4 (cbramod): source=0.730
-[fold 1] target 5 (cbramod): source=0.780
-[fold 1] target 6 (cbramod): source=0.720
-[fold 1] target 13 (cbramod): source=0.720
-[fold 1] target 20 (cbramod): source=0.860
-[fold 1] target 25 (cbramod): source=0.930
-[fold 1] target 43 (cbramod): source=0.910
-[fold 1] target 49 (cbramod): source=0.840
-[fold 1] target 50 (cbramod): source=0.660
-/workspace/georoute-eeg/scripts/run_tta.py:140: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
-  model.load_state_dict(torch.load(ckpt, map_location=T.DEV))
-[fold 2] target 9 (cbramod): source=0.760
-[fold 2] target 10 (cbramod): source=0.750
-[fold 2] target 12 (cbramod): source=0.830
-[fold 2] target 19 (cbramod): source=0.800
-[fold 2] target 22 (cbramod): source=0.640
-[fold 2] target 24 (cbramod): source=0.600
-[fold 2] target 27 (cbramod): source=0.890
-[fold 2] target 28 (cbramod): source=0.860
-[fold 2] target 40 (cbramod): source=0.770
-/workspace/georoute-eeg/scripts/run_tta.py:140: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
-  model.load_state_dict(torch.load(ckpt, map_location=T.DEV))
-[fold 3] target 15 (cbramod): source=0.660
-[fold 3] target 23 (cbramod): source=0.830
-[fold 3] target 30 (cbramod): source=0.840
-[fold 3] target 35 (cbramod): source=0.820
-[fold 3] target 36 (cbramod): source=0.970
-[fold 3] target 37 (cbramod): source=0.890
-[fold 3] target 39 (cbramod): source=0.810
-[fold 3] target 51 (cbramod): source=0.760
-[fold 3] target 53 (cbramod): source=0.740
-/workspace/georoute-eeg/scripts/run_tta.py:140: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
-  model.load_state_dict(torch.load(ckpt, map_location=T.DEV))
-[fold 4] target 2 (cbramod): source=0.800
-[fold 4] target 8 (cbramod): source=0.860
-[fold 4] target 14 (cbramod): source=0.760
-[fold 4] target 16 (cbramod): source=0.860
-[fold 4] target 17 (cbramod): source=0.740
-[fold 4] target 21 (cbramod): source=0.990
-[fold 4] target 33 (cbramod): source=0.930
-[fold 4] target 34 (cbramod): source=0.680
-[fold 4] target 38 (cbramod): source=0.820
-/workspace/georoute-eeg/scripts/run_tta.py:140: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
-  model.load_state_dict(torch.load(ckpt, map_location=T.DEV))
-[fold 5] target 3 (cbramod): source=0.970
-[fold 5] target 11 (cbramod): source=0.690
-[fold 5] target 18 (cbramod): source=0.890
-[fold 5] target 26 (cbramod): source=0.820
-[fold 5] target 31 (cbramod): source=0.890
-[fold 5] target 32 (cbramod): source=0.940
