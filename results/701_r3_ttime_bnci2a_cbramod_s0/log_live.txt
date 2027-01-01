@@ -33,3 +33,5 @@ curl: (22) The requested URL returned error: 403
 [fetch] attempt 5 failed
 curl: (22) The requested URL returned error: 403
 [fetch] attempt 6 failed
+curl: (22) The requested URL returned error: 403
+[fetch] attempt 7 failed
