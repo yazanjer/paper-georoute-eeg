@@ -20,3 +20,6 @@ hint: not have locally. This is usually caused by another repository pushing
 hint: to the same ref. You may want to first integrate the remote changes
 hint: (e.g., 'git pull ...') before pushing again.
 hint: See the 'Note about fast-forwards' in 'git push --help' for details.
+To https://github.com/yazanjer/paper-georoute-eeg.git
+ ! [remote rejected]   revision3 -> revision3 (cannot lock ref 'refs/heads/revision3': is at 5977f2fc8a7f107160b2a66c31b55cea7da3ed10 but expected 2883532f9bb04864047b049ab8eda6cdf549f57f)
+error: failed to push some refs to 'https://github.com/yazanjer/paper-georoute-eeg.git'
