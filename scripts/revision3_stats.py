@@ -171,3 +171,31 @@ if __name__ == "__main__" and os.environ.get("R3_EXTRA", "1") == "1":
     o["valsubj_per_seed"] = valsubj_per_seed()
     o["georoute_variants"] = georoute_variants()
     json.dump(o, open(p, "w"), indent=1)
+
+
+def timing_summary():
+    """Hardware, memory and cost per method from the timing jobs 490/491 (B=32, fp32, CUDA-synchronised)."""
+    out = {}
+    for f in sorted(glob.glob(os.path.join(RES, "49[01]_rev_timing_*", "*_timing.json"))):
+        j = json.load(open(f)); t = j["timing"]
+        ds = "bci" if j["dataset"].startswith("bnci") else "lee"
+        cell = out.setdefault(f"{ds}|{j['backbone']}", {"gpu": t["gpu"], "cpu": t["cpu"], "bs": t["bs"],
+                                                          "n_trials": [], "methods": collections.defaultdict(list)})
+        cell["n_trials"].append(t["n_trials"])
+        for m, v in t["methods"].items():
+            cell["methods"][m].append((np.median(v["total_s"]), v["peak_gpu_mem_mb"],
+                                       np.median(v["per_batch_ms"]) if v["per_batch_ms"] else None))
+    for k, c in out.items():
+        c["methods"] = {m: {"total_s_median": float(np.median([x[0] for x in v])),
+                            "peak_gpu_mem_mb": float(max(x[1] for x in v)),
+                            "per_batch_ms_median": (float(np.median([x[2] for x in v])) if v[0][2] is not None else None)}
+                        for m, v in c["methods"].items()}
+        c["n_trials"] = sorted(set(c["n_trials"]))
+        print("timing", k, c["gpu"], {m: (round(v["per_batch_ms_median"] or 0), round(v["total_s_median"], 1), round(v["peak_gpu_mem_mb"]))
+                                       for m, v in c["methods"].items()})
+    return out
+
+
+if __name__ == "__main__" and os.environ.get("R3_EXTRA", "1") == "1":
+    p = os.path.join(RES, "..", "paper", "revision3", "matched.json")
+    o = json.load(open(p)); o["timing"] = timing_summary(); json.dump(o, open(p, "w"), indent=1)

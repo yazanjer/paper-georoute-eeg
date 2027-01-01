@@ -4808,5 +4808,287 @@
     "p_holm": 1.0
    }
   }
+ },
+ "timing": {
+  "bci|cbramod": {
+   "gpu": "NVIDIA RTX A4500",
+   "cpu": "AMD EPYC 7352 24-Core Processor",
+   "bs": 32,
+   "n_trials": [
+    576
+   ],
+   "methods": {
+    "source": {
+     "total_s_median": 0.7730944156646729,
+     "peak_gpu_mem_mb": 76.66064453125,
+     "per_batch_ms_median": 42.94968975914849
+    },
+    "t3a": {
+     "total_s_median": 0.7958590984344482,
+     "peak_gpu_mem_mb": 76.66064453125,
+     "per_batch_ms_median": 44.214394357469345
+    },
+    "lame": {
+     "total_s_median": 0.8025219440460205,
+     "peak_gpu_mem_mb": 76.66064453125,
+     "per_batch_ms_median": 44.58455244700114
+    },
+    "tent": {
+     "total_s_median": 1.697594165802002,
+     "peak_gpu_mem_mb": 437.84765625,
+     "per_batch_ms_median": 94.3107869890001
+    },
+    "tent@1e-4": {
+     "total_s_median": 1.709615707397461,
+     "peak_gpu_mem_mb": 437.84765625,
+     "per_batch_ms_median": 94.97865041097005
+    },
+    "shot_im": {
+     "total_s_median": 16.82069158554077,
+     "peak_gpu_mem_mb": 720.3134765625,
+     "per_batch_ms_median": null
+    },
+    "shot_im@1e-5": {
+     "total_s_median": 16.86305260658264,
+     "peak_gpu_mem_mb": 720.3134765625,
+     "per_batch_ms_median": null
+    },
+    "shot_past": {
+     "total_s_median": 8.996826648712158,
+     "peak_gpu_mem_mb": 720.3125,
+     "per_batch_ms_median": null
+    },
+    "rctta": {
+     "total_s_median": 4.85390830039978,
+     "peak_gpu_mem_mb": 76.66064453125,
+     "per_batch_ms_median": 269.66157224443225
+    },
+    "rctta+t3a": {
+     "total_s_median": 4.879950761795044,
+     "peak_gpu_mem_mb": 76.66064453125,
+     "per_batch_ms_median": 271.1083756552802
+    },
+    "rctta_offline": {
+     "total_s_median": 5.196917772293091,
+     "peak_gpu_mem_mb": 76.66064453125,
+     "per_batch_ms_median": null
+    },
+    "geo_src": {
+     "total_s_median": 3.937493085861206,
+     "peak_gpu_mem_mb": 40.13720703125,
+     "per_batch_ms_median": 218.7496158811781
+    }
+   }
+  },
+  "bci|eegnet": {
+   "gpu": "NVIDIA RTX A4500",
+   "cpu": "AMD EPYC 7352 24-Core Processor",
+   "bs": 32,
+   "n_trials": [
+    576
+   ],
+   "methods": {
+    "source": {
+     "total_s_median": 0.47229528427124023,
+     "peak_gpu_mem_mb": 38.7470703125,
+     "per_batch_ms_median": 26.23862690395779
+    },
+    "t3a": {
+     "total_s_median": 0.4783749580383301,
+     "peak_gpu_mem_mb": 38.7470703125,
+     "per_batch_ms_median": 26.576386557685005
+    },
+    "lame": {
+     "total_s_median": 0.48537397384643555,
+     "peak_gpu_mem_mb": 38.7470703125,
+     "per_batch_ms_median": 26.965220769246418
+    },
+    "tent": {
+     "total_s_median": 0.532006025314331,
+     "peak_gpu_mem_mb": 57.62353515625,
+     "per_batch_ms_median": 29.555890295240616
+    },
+    "tent@1e-4": {
+     "total_s_median": 0.5234951972961426,
+     "peak_gpu_mem_mb": 57.76318359375,
+     "per_batch_ms_median": 29.083066516452366
+    },
+    "shot_im": {
+     "total_s_median": 1.355423927307129,
+     "peak_gpu_mem_mb": 297.55078125,
+     "per_batch_ms_median": null
+    },
+    "shot_im@1e-5": {
+     "total_s_median": 1.384141206741333,
+     "peak_gpu_mem_mb": 297.67626953125,
+     "per_batch_ms_median": null
+    },
+    "shot_past": {
+     "total_s_median": 0.8863816261291504,
+     "peak_gpu_mem_mb": 297.71826171875,
+     "per_batch_ms_median": null
+    },
+    "rctta": {
+     "total_s_median": 4.497764348983765,
+     "peak_gpu_mem_mb": 39.45166015625,
+     "per_batch_ms_median": 249.8757971657647
+    },
+    "rctta+t3a": {
+     "total_s_median": 4.544385671615601,
+     "peak_gpu_mem_mb": 39.1806640625,
+     "per_batch_ms_median": 252.46587064531116
+    },
+    "rctta_offline": {
+     "total_s_median": 4.780385255813599,
+     "peak_gpu_mem_mb": 39.1806640625,
+     "per_batch_ms_median": null
+    },
+    "geo_src": {
+     "total_s_median": 3.9016788005828857,
+     "peak_gpu_mem_mb": 1.0322265625,
+     "per_batch_ms_median": 216.75993336571588
+    }
+   }
+  },
+  "lee|cbramod": {
+   "gpu": "NVIDIA GeForce RTX 4090",
+   "cpu": "AMD Ryzen 9 7950X 16-Core Processor",
+   "bs": 32,
+   "n_trials": [
+    200
+   ],
+   "methods": {
+    "source": {
+     "total_s_median": 0.33415794372558594,
+     "peak_gpu_mem_mb": 163.7412109375,
+     "per_batch_ms_median": 47.73684910365513
+    },
+    "t3a": {
+     "total_s_median": 0.3337860107421875,
+     "peak_gpu_mem_mb": 163.7412109375,
+     "per_batch_ms_median": 47.6837158203125
+    },
+    "lame": {
+     "total_s_median": 0.33075809478759766,
+     "peak_gpu_mem_mb": 163.7412109375,
+     "per_batch_ms_median": 47.25115639822824
+    },
+    "tent": {
+     "total_s_median": 0.42176222801208496,
+     "peak_gpu_mem_mb": 1265.43212890625,
+     "per_batch_ms_median": 60.25174685886928
+    },
+    "tent@1e-4": {
+     "total_s_median": 0.43225622177124023,
+     "peak_gpu_mem_mb": 1265.43212890625,
+     "per_batch_ms_median": 61.75088882446289
+    },
+    "shot_im": {
+     "total_s_median": 2.4063806533813477,
+     "peak_gpu_mem_mb": 2077.12939453125,
+     "per_batch_ms_median": null
+    },
+    "shot_im@1e-5": {
+     "total_s_median": 2.4111080169677734,
+     "peak_gpu_mem_mb": 2077.12939453125,
+     "per_batch_ms_median": null
+    },
+    "shot_past": {
+     "total_s_median": 1.374922752380371,
+     "peak_gpu_mem_mb": 2077.12841796875,
+     "per_batch_ms_median": null
+    },
+    "rctta": {
+     "total_s_median": 2.2662198543548584,
+     "peak_gpu_mem_mb": 163.7412109375,
+     "per_batch_ms_median": 323.74569347926547
+    },
+    "rctta+t3a": {
+     "total_s_median": 2.240551233291626,
+     "peak_gpu_mem_mb": 163.7412109375,
+     "per_batch_ms_median": 320.07874761308943
+    },
+    "rctta_offline": {
+     "total_s_median": 2.587080717086792,
+     "peak_gpu_mem_mb": 163.7412109375,
+     "per_batch_ms_median": null
+    },
+    "geo_src": {
+     "total_s_median": 3.385284662246704,
+     "peak_gpu_mem_mb": 60.8115234375,
+     "per_batch_ms_median": 483.61209460667203
+    }
+   }
+  },
+  "lee|eegnet": {
+   "gpu": "NVIDIA GeForce RTX 4090",
+   "cpu": "AMD Ryzen 9 7950X 16-Core Processor",
+   "bs": 32,
+   "n_trials": [
+    200
+   ],
+   "methods": {
+    "source": {
+     "total_s_median": 0.27035951614379883,
+     "peak_gpu_mem_mb": 105.083984375,
+     "per_batch_ms_median": 38.62278802054269
+    },
+    "t3a": {
+     "total_s_median": 0.26958656311035156,
+     "peak_gpu_mem_mb": 104.82763671875,
+     "per_batch_ms_median": 38.51236615862165
+    },
+    "lame": {
+     "total_s_median": 0.26970505714416504,
+     "peak_gpu_mem_mb": 104.82763671875,
+     "per_batch_ms_median": 38.529293877737864
+    },
+    "tent": {
+     "total_s_median": 0.27634716033935547,
+     "peak_gpu_mem_mb": 154.955078125,
+     "per_batch_ms_median": 39.478165762765066
+    },
+    "tent@1e-4": {
+     "total_s_median": 0.2758965492248535,
+     "peak_gpu_mem_mb": 154.9892578125,
+     "per_batch_ms_median": 39.413792746407644
+    },
+    "shot_im": {
+     "total_s_median": 0.5692312717437744,
+     "peak_gpu_mem_mb": 653.3857421875,
+     "per_batch_ms_median": null
+    },
+    "shot_im@1e-5": {
+     "total_s_median": 0.5685086250305176,
+     "peak_gpu_mem_mb": 654.0556640625,
+     "per_batch_ms_median": null
+    },
+    "shot_past": {
+     "total_s_median": 0.4218294620513916,
+     "peak_gpu_mem_mb": 654.724609375,
+     "per_batch_ms_median": null
+    },
+    "rctta": {
+     "total_s_median": 2.1843130588531494,
+     "peak_gpu_mem_mb": 105.96923828125,
+     "per_batch_ms_median": 312.04472269330705
+    },
+    "rctta+t3a": {
+     "total_s_median": 2.2082812786102295,
+     "peak_gpu_mem_mb": 105.96923828125,
+     "per_batch_ms_median": 315.4687540871756
+    },
+    "rctta_offline": {
+     "total_s_median": 2.534356117248535,
+     "peak_gpu_mem_mb": 105.96923828125,
+     "per_batch_ms_median": null
+    },
+    "geo_src": {
+     "total_s_median": 3.348957061767578,
+     "peak_gpu_mem_mb": 2.4443359375,
+     "per_batch_ms_median": 478.4224373953683
+    }
+   }
+  }
  }
 }
