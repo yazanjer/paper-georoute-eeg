@@ -41,3 +41,12 @@ Choosing from all possible events
 [fold 3] target 39 (eegnet): source=0.830 t3a=0.800 lame=0.780
 [fold 3] target 51 (eegnet): source=0.770 t3a=0.710 lame=0.600
 [fold 3] target 53 (eegnet): source=0.770 t3a=0.740 lame=0.550
+[fold 4] target 2 (eegnet): source=0.760 t3a=0.750 lame=0.620
+[fold 4] target 8 (eegnet): source=0.870 t3a=0.890 lame=0.830
+[fold 4] target 14 (eegnet): source=0.740 t3a=0.650 lame=0.530
+[fold 4] target 16 (eegnet): source=0.880 t3a=0.800 lame=0.760
+[fold 4] target 17 (eegnet): source=0.670 t3a=0.570 lame=0.490
+[fold 4] target 21 (eegnet): source=1.000 t3a=0.980 lame=0.980
+[fold 4] target 33 (eegnet): source=0.960 t3a=0.960 lame=0.970
+[fold 4] target 34 (eegnet): source=0.690 t3a=0.520 lame=0.520
+[fold 4] target 38 (eegnet): source=0.730 t3a=0.690 lame=0.500
