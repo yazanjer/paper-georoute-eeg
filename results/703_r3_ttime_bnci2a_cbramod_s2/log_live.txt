@@ -1,0 +1,18 @@
+model.safetensors: OK
+bnci2014_001_cbramod_s2_loso_f0.pt: FAILED open or read
+bnci2014_001_cbramod_s2_loso_f1.pt: FAILED open or read
+bnci2014_001_cbramod_s2_loso_f2.pt: FAILED open or read
+bnci2014_001_cbramod_s2_loso_f3.pt: FAILED open or read
+bnci2014_001_cbramod_s2_loso_f4.pt: FAILED open or read
+bnci2014_001_cbramod_s2_loso_f5.pt: FAILED open or read
+bnci2014_001_cbramod_s2_loso_f6.pt: FAILED open or read
+bnci2014_001_cbramod_s2_loso_f7.pt: FAILED open or read
+bnci2014_001_cbramod_s2_loso_f8.pt: FAILED open or read
+curl: (22) The requested URL returned error: 403
+[fetch] attempt 1 failed
+curl: (22) The requested URL returned error: 403
+[fetch] attempt 2 failed
+curl: (22) The requested URL returned error: 403
+[fetch] attempt 3 failed
+curl: (22) The requested URL returned error: 403
+[fetch] attempt 4 failed
