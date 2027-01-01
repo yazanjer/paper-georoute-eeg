@@ -36,3 +36,11 @@ error: failed to push some refs to 'https://github.com/yazanjer/paper-georoute-e
 To https://github.com/yazanjer/paper-georoute-eeg.git
  ! [remote rejected]   revision3 -> revision3 (cannot lock ref 'refs/heads/revision3': is at 8c6a60b15643d1be065c665143d4175462a0d37c but expected d314ba10ecb4b8cdac58af22fb173381b109523c)
 error: failed to push some refs to 'https://github.com/yazanjer/paper-georoute-eeg.git'
+To https://github.com/yazanjer/paper-georoute-eeg.git
+ ! [rejected]          revision3 -> revision3 (fetch first)
+error: failed to push some refs to 'https://github.com/yazanjer/paper-georoute-eeg.git'
+hint: Updates were rejected because the remote contains work that you do
+hint: not have locally. This is usually caused by another repository pushing
+hint: to the same ref. You may want to first integrate the remote changes
+hint: (e.g., 'git pull ...') before pushing again.
+hint: See the 'Note about fast-forwards' in 'git push --help' for details.
