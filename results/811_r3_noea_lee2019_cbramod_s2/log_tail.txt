@@ -50,3 +50,15 @@ Choosing from all possible events
 [fold 4] target 33 (cbramod): source=0.850 t3a=0.820 lame=0.820
 [fold 4] target 34 (cbramod): source=0.670 t3a=0.660 lame=0.620
 [fold 4] target 38 (cbramod): source=0.610 t3a=0.750 lame=0.560
+[fold 5] target 3 (cbramod): source=0.880 t3a=0.910 lame=0.900
+[fold 5] target 11 (cbramod): source=0.620 t3a=0.660 lame=0.640
+[fold 5] target 18 (cbramod): source=0.760 t3a=0.740 lame=0.690
+[fold 5] target 26 (cbramod): source=0.860 t3a=0.870 lame=0.850
+[fold 5] target 31 (cbramod): source=0.860 t3a=0.870 lame=0.880
+[fold 5] target 32 (cbramod): source=0.790 t3a=0.790 lame=0.810
+[fold 5] target 46 (cbramod): source=0.620 t3a=0.610 lame=0.640
+[fold 5] target 48 (cbramod): source=0.690 t3a=0.680 lame=0.650
+[fold 5] target 52 (cbramod): source=0.730 t3a=0.700 lame=0.690
+uploaded /workspace/r2_models_lee2019_mi_cbramod_noea_s2.zip (199786548 bytes, md5:9a056ae6fe02f1eb4296ec130ade902f)
+draft 25867434 now has 55 files; NOT published
+uploaded r2_models_lee2019_mi_cbramod_noea_s2.zip
