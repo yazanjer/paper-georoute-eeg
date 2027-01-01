@@ -1,0 +1,7 @@
+model.safetensors: OK
+bnci2014_001_cbramod_inner_s4_loso_f0.pt
+bnci2014_001_cbramod_inner_s4_loso_f1.pt
+bnci2014_001_cbramod_inner_s4_loso_f2.pt
+uploaded /workspace/r2_models_bnci2014_001_cbramod_inner_s4.zip (225972843 bytes, md5:e4076164bbe44a10754624cd4c6caa42)
+draft 25867434 now has 61 files; NOT published
+uploaded r2_models_bnci2014_001_cbramod_inner_s4.zip
