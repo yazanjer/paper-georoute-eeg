@@ -30,3 +30,6 @@ Choosing from all possible events
 [fold 7] target 8 (cbramod): source=0.250 t3a=0.250 lame=0.250
 /workspace/georoute-eeg/scripts/../src/georoute/models.py:16: UserWarning: CBraMod initialised RANDOMLY (no pretrained weights)
   warnings.warn("CBraMod initialised RANDOMLY (no pretrained weights)")
+[fold 8] target 9 (cbramod): source=0.250 t3a=0.250 lame=0.250
+Zenodo error 500: {"error_id":"52a87ef8b9a94863b1793f0c1548e7d7","message":"The server encountered an internal error and was unable to complete your request. Either the server is overloaded or there is an error in the application.","status":500}
+
