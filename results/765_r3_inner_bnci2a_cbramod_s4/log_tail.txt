@@ -21,3 +21,6 @@ Choosing from all possible events
 [fold 7] target 2 (cbramod): source=0.392 t3a=0.413 lame=0.306 tent=0.406
 [fold 7] target 3 (cbramod): source=0.806 t3a=0.865 lame=0.812 tent=0.500
 [fold 8] target 4 (cbramod): source=0.479 t3a=0.552 lame=0.420 tent=0.399
+[fold 8] target 6 (cbramod): source=0.458 t3a=0.497 lame=0.347 tent=0.267
+Zenodo error 500: {"error_id":"774ef87c9c92446dad8427b837625f74","message":"The server encountered an internal error and was unable to complete your request. Either the server is overloaded or there is an error in the application.","status":500}
+
