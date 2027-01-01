@@ -178,6 +178,11 @@
    "checksum": "7c05b9492755947f377f1805a037f945"
   },
   {
+   "name": "r2_models_lee2019_mi_eegnet_inner_s0.zip",
+   "size": 122964,
+   "checksum": "cb18739dd85ec176a173d7b79c702434"
+  },
+  {
    "name": "r2_models_lee2019_mi_cbramod_inner_s2.zip",
    "size": 199788332,
    "checksum": "66991588e07c8b67fb6ecf3fe3188472"
