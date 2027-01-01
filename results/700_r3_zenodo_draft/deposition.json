@@ -261,6 +261,11 @@
    "name": "r2_models_bnci2014_001_cbramod_random_s1.zip",
    "size": 218668967,
    "checksum": "c9fe9c804cb46de40fa63e0b218624b3"
+  },
+  {
+   "name": "r2_models_lee2019_mi_eegnet_inner_s3.zip",
+   "size": 122964,
+   "checksum": "d360cec559e4bee9635a725068497109"
   }
  ]
 }
