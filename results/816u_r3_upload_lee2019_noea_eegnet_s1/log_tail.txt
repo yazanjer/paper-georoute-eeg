@@ -1,0 +1,7 @@
+model.safetensors: OK
+lee2019_mi_eegnet_noea_s1_kfold6_f0.pt
+lee2019_mi_eegnet_noea_s1_kfold6_f1.pt
+lee2019_mi_eegnet_noea_s1_kfold6_f2.pt
+uploaded /workspace/r2_models_lee2019_mi_eegnet_noea_s1.zip (122794 bytes, md5:1be12aa3e041f051db203782bf1136f8)
+draft 25867434 now has 67 files; NOT published
+uploaded r2_models_lee2019_mi_eegnet_noea_s1.zip
