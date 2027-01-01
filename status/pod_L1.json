@@ -1,1 +1,1 @@
-{"time": "2027-01-01T17:36:51Z", "pod": "r93hkjaqe0h86c", "gpu": "NVIDIA RTX 5000 Ada Generation, 4552 MiB, 30712 MiB, 8 %", "state": "running 771_r3_inner_lee2019_cbramod_s0", "agent_pid": 99}
+{"time": "2027-01-01T17:41:54Z", "pod": "r93hkjaqe0h86c", "gpu": "NVIDIA RTX 5000 Ada Generation, 4426 MiB, 30712 MiB, 97 %", "state": "running 771_r3_inner_lee2019_cbramod_s0", "agent_pid": 99}
