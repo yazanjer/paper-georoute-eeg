@@ -9,3 +9,10 @@ Choosing from all possible events
 [fold 2] target 3 (cbramod): source=0.576 t3a=0.556 lame=0.503
 [fold 3] target 4 (cbramod): source=0.431 t3a=0.455 lame=0.337
 [fold 4] target 5 (cbramod): source=0.306 t3a=0.337 lame=0.292
+[fold 5] target 6 (cbramod): source=0.378 t3a=0.382 lame=0.340
+[fold 6] target 7 (cbramod): source=0.392 t3a=0.441 lame=0.292
+[fold 7] target 8 (cbramod): source=0.510 t3a=0.521 lame=0.458
+[fold 8] target 9 (cbramod): source=0.538 t3a=0.531 lame=0.444
+uploaded /workspace/r2_models_bnci2014_001_cbramod_probe_s3.zip (218646807 bytes, md5:ac88b3800d69420b59e966d308f0bf0e)
+draft 25867434 now has 29 files; NOT published
+uploaded r2_models_bnci2014_001_cbramod_probe_s3.zip

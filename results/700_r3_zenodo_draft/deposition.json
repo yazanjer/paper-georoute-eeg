@@ -146,6 +146,11 @@
    "name": "r2_models_bnci2014_001_cbramod_probe_s1.zip",
    "size": 218646807,
    "checksum": "792582bb45253e3bc9c2d22ba83626a7"
+  },
+  {
+   "name": "r2_models_bnci2014_001_cbramod_probe_s3.zip",
+   "size": 218646807,
+   "checksum": "ac88b3800d69420b59e966d308f0bf0e"
   }
  ]
 }
