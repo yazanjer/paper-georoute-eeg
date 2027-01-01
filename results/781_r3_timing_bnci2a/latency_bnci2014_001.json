@@ -1,0 +1,905 @@
+{
+ "dataset": "bnci2014_001",
+ "subjects": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9
+ ],
+ "epoch_s": 4.0,
+ "iti_median_s": 8.031999999999996,
+ "iti_p5_p95_s": [
+  7.624000000000024,
+  8.45599999999996
+ ],
+ "batch_wait_s": {
+  "1": {
+   "mean": 0.0,
+   "worst": 0.0
+  },
+  "8": {
+   "mean": 28.111999999999988,
+   "worst": 56.223999999999975
+  },
+  "32": {
+   "mean": 124.49599999999995,
+   "worst": 248.9919999999999
+  }
+ },
+ "warmup_recording_s_median": 2292.168,
+ "warmup_recording_s_range": [
+  2292.168,
+  2292.168
+ ],
+ "runs": [
+  {
+   "subject": 1,
+   "session": "0train",
+   "run": "0",
+   "n_trials": 48,
+   "duration_s": 382.028,
+   "iti_median_s": 8.031999999999996
+  },
+  {
+   "subject": 1,
+   "session": "0train",
+   "run": "1",
+   "n_trials": 48,
+   "duration_s": 382.028,
+   "iti_median_s": 8.031999999999996
+  },
+  {
+   "subject": 1,
+   "session": "0train",
+   "run": "2",
+   "n_trials": 48,
+   "duration_s": 382.028,
+   "iti_median_s": 8.031999999999996
+  },
+  {
+   "subject": 1,
+   "session": "0train",
+   "run": "3",
+   "n_trials": 48,
+   "duration_s": 382.028,
+   "iti_median_s": 8.031999999999996
+  },
+  {
+   "subject": 1,
+   "session": "0train",
+   "run": "4",
+   "n_trials": 48,
+   "duration_s": 382.028,
+   "iti_median_s": 8.031999999999996
+  },
+  {
+   "subject": 1,
+   "session": "0train",
+   "run": "5",
+   "n_trials": 48,
+   "duration_s": 382.028,
+   "iti_median_s": 8.031999999999996
+  },
+  {
+   "subject": 1,
+   "session": "1test",
+   "run": "0",
+   "n_trials": 48,
+   "duration_s": 382.028,
+   "iti_median_s": 8.031999999999996
+  },
+  {
+   "subject": 1,
+   "session": "1test",
+   "run": "1",
+   "n_trials": 48,
+   "duration_s": 382.028,
+   "iti_median_s": 8.031999999999996
+  },
+  {
+   "subject": 1,
+   "session": "1test",
+   "run": "2",
+   "n_trials": 48,
+   "duration_s": 382.028,
+   "iti_median_s": 8.031999999999996
+  },
+  {
+   "subject": 1,
+   "session": "1test",
+   "run": "3",
+   "n_trials": 48,
+   "duration_s": 382.028,
+   "iti_median_s": 8.031999999999996
+  },
+  {
+   "subject": 1,
+   "session": "1test",
+   "run": "4",
+   "n_trials": 48,
+   "duration_s": 382.028,
+   "iti_median_s": 8.031999999999996
+  },
+  {
+   "subject": 1,
+   "session": "1test",
+   "run": "5",
+   "n_trials": 48,
+   "duration_s": 382.028,
+   "iti_median_s": 8.031999999999996
+  },
+  {
+   "subject": 2,
+   "session": "0train",
+   "run": "0",
+   "n_trials": 48,
+   "duration_s": 382.028,
+   "iti_median_s": 8.031999999999996
+  },
+  {
+   "subject": 2,
+   "session": "0train",
+   "run": "1",
+   "n_trials": 48,
+   "duration_s": 382.028,
+   "iti_median_s": 8.031999999999996
+  },
+  {
+   "subject": 2,
+   "session": "0train",
+   "run": "2",
+   "n_trials": 48,
+   "duration_s": 382.028,
+   "iti_median_s": 8.031999999999996
+  },
+  {
+   "subject": 2,
+   "session": "0train",
+   "run": "3",
+   "n_trials": 48,
+   "duration_s": 382.028,
+   "iti_median_s": 8.031999999999996
+  },
+  {
+   "subject": 2,
+   "session": "0train",
+   "run": "4",
+   "n_trials": 48,
+   "duration_s": 382.028,
+   "iti_median_s": 8.031999999999996
+  },
+  {
+   "subject": 2,
+   "session": "0train",
+   "run": "5",
+   "n_trials": 48,
+   "duration_s": 382.028,
+   "iti_median_s": 8.031999999999996
+  },
+  {
+   "subject": 2,
+   "session": "1test",
+   "run": "0",
+   "n_trials": 48,
+   "duration_s": 382.028,
+   "iti_median_s": 8.031999999999996
+  },
+  {
+   "subject": 2,
+   "session": "1test",
+   "run": "1",
+   "n_trials": 48,
+   "duration_s": 382.028,
+   "iti_median_s": 8.031999999999996
+  },
+  {
+   "subject": 2,
+   "session": "1test",
+   "run": "2",
+   "n_trials": 48,
+   "duration_s": 382.028,
+   "iti_median_s": 8.031999999999996
+  },
+  {
+   "subject": 2,
+   "session": "1test",
+   "run": "3",
+   "n_trials": 48,
+   "duration_s": 382.028,
+   "iti_median_s": 8.031999999999996
+  },
+  {
+   "subject": 2,
+   "session": "1test",
+   "run": "4",
+   "n_trials": 48,
+   "duration_s": 382.028,
+   "iti_median_s": 8.031999999999996
+  },
+  {
+   "subject": 2,
+   "session": "1test",
+   "run": "5",
+   "n_trials": 48,
+   "duration_s": 382.028,
+   "iti_median_s": 8.031999999999996
+  },
+  {
+   "subject": 3,
+   "session": "0train",
+   "run": "0",
+   "n_trials": 48,
+   "duration_s": 382.028,
+   "iti_median_s": 8.031999999999996
+  },
+  {
+   "subject": 3,
+   "session": "0train",
+   "run": "1",
+   "n_trials": 48,
+   "duration_s": 382.028,
+   "iti_median_s": 8.031999999999996
+  },
+  {
+   "subject": 3,
+   "session": "0train",
+   "run": "2",
+   "n_trials": 48,
+   "duration_s": 382.028,
+   "iti_median_s": 8.031999999999996
+  },
+  {
+   "subject": 3,
+   "session": "0train",
+   "run": "3",
+   "n_trials": 48,
+   "duration_s": 382.028,
+   "iti_median_s": 8.031999999999996
+  },
+  {
+   "subject": 3,
+   "session": "0train",
+   "run": "4",
+   "n_trials": 48,
+   "duration_s": 382.028,
+   "iti_median_s": 8.031999999999996
+  },
+  {
+   "subject": 3,
+   "session": "0train",
+   "run": "5",
+   "n_trials": 48,
+   "duration_s": 382.028,
+   "iti_median_s": 8.031999999999996
+  },
+  {
+   "subject": 3,
+   "session": "1test",
+   "run": "0",
+   "n_trials": 48,
+   "duration_s": 382.028,
+   "iti_median_s": 8.031999999999996
+  },
+  {
+   "subject": 3,
+   "session": "1test",
+   "run": "1",
+   "n_trials": 48,
+   "duration_s": 382.028,
+   "iti_median_s": 8.031999999999996
+  },
+  {
+   "subject": 3,
+   "session": "1test",
+   "run": "2",
+   "n_trials": 48,
+   "duration_s": 382.028,
+   "iti_median_s": 8.031999999999996
+  },
+  {
+   "subject": 3,
+   "session": "1test",
+   "run": "3",
+   "n_trials": 48,
+   "duration_s": 382.028,
+   "iti_median_s": 8.031999999999996
+  },
+  {
+   "subject": 3,
+   "session": "1test",
+   "run": "4",
+   "n_trials": 48,
+   "duration_s": 382.028,
+   "iti_median_s": 8.031999999999996
+  },
+  {
+   "subject": 3,
+   "session": "1test",
+   "run": "5",
+   "n_trials": 48,
+   "duration_s": 382.028,
+   "iti_median_s": 8.031999999999996
+  },
+  {
+   "subject": 4,
+   "session": "0train",
+   "run": "0",
+   "n_trials": 48,
+   "duration_s": 382.028,
+   "iti_median_s": 8.031999999999996
+  },
+  {
+   "subject": 4,
+   "session": "0train",
+   "run": "1",
+   "n_trials": 48,
+   "duration_s": 382.028,
+   "iti_median_s": 8.031999999999996
+  },
+  {
+   "subject": 4,
+   "session": "0train",
+   "run": "2",
+   "n_trials": 48,
+   "duration_s": 382.028,
+   "iti_median_s": 8.031999999999996
+  },
+  {
+   "subject": 4,
+   "session": "0train",
+   "run": "3",
+   "n_trials": 48,
+   "duration_s": 382.028,
+   "iti_median_s": 8.031999999999996
+  },
+  {
+   "subject": 4,
+   "session": "0train",
+   "run": "4",
+   "n_trials": 48,
+   "duration_s": 382.028,
+   "iti_median_s": 8.031999999999996
+  },
+  {
+   "subject": 4,
+   "session": "0train",
+   "run": "5",
+   "n_trials": 48,
+   "duration_s": 382.028,
+   "iti_median_s": 8.031999999999996
+  },
+  {
+   "subject": 4,
+   "session": "1test",
+   "run": "0",
+   "n_trials": 48,
+   "duration_s": 382.028,
+   "iti_median_s": 8.031999999999996
+  },
+  {
+   "subject": 4,
+   "session": "1test",
+   "run": "1",
+   "n_trials": 48,
+   "duration_s": 382.028,
+   "iti_median_s": 8.031999999999996
+  },
+  {
+   "subject": 4,
+   "session": "1test",
+   "run": "2",
+   "n_trials": 48,
+   "duration_s": 382.028,
+   "iti_median_s": 8.031999999999996
+  },
+  {
+   "subject": 4,
+   "session": "1test",
+   "run": "3",
+   "n_trials": 48,
+   "duration_s": 382.028,
+   "iti_median_s": 8.031999999999996
+  },
+  {
+   "subject": 4,
+   "session": "1test",
+   "run": "4",
+   "n_trials": 48,
+   "duration_s": 382.028,
+   "iti_median_s": 8.031999999999996
+  },
+  {
+   "subject": 4,
+   "session": "1test",
+   "run": "5",
+   "n_trials": 48,
+   "duration_s": 382.028,
+   "iti_median_s": 8.031999999999996
+  },
+  {
+   "subject": 5,
+   "session": "0train",
+   "run": "0",
+   "n_trials": 48,
+   "duration_s": 382.028,
+   "iti_median_s": 8.031999999999996
+  },
+  {
+   "subject": 5,
+   "session": "0train",
+   "run": "1",
+   "n_trials": 48,
+   "duration_s": 382.028,
+   "iti_median_s": 8.031999999999996
+  },
+  {
+   "subject": 5,
+   "session": "0train",
+   "run": "2",
+   "n_trials": 48,
+   "duration_s": 382.028,
+   "iti_median_s": 8.031999999999996
+  },
+  {
+   "subject": 5,
+   "session": "0train",
+   "run": "3",
+   "n_trials": 48,
+   "duration_s": 382.028,
+   "iti_median_s": 8.031999999999996
+  },
+  {
+   "subject": 5,
+   "session": "0train",
+   "run": "4",
+   "n_trials": 48,
+   "duration_s": 382.028,
+   "iti_median_s": 8.031999999999996
+  },
+  {
+   "subject": 5,
+   "session": "0train",
+   "run": "5",
+   "n_trials": 48,
+   "duration_s": 382.028,
+   "iti_median_s": 8.031999999999996
+  },
+  {
+   "subject": 5,
+   "session": "1test",
+   "run": "0",
+   "n_trials": 48,
+   "duration_s": 382.028,
+   "iti_median_s": 8.031999999999996
+  },
+  {
+   "subject": 5,
+   "session": "1test",
+   "run": "1",
+   "n_trials": 48,
+   "duration_s": 382.028,
+   "iti_median_s": 8.031999999999996
+  },
+  {
+   "subject": 5,
+   "session": "1test",
+   "run": "2",
+   "n_trials": 48,
+   "duration_s": 382.028,
+   "iti_median_s": 8.031999999999996
+  },
+  {
+   "subject": 5,
+   "session": "1test",
+   "run": "3",
+   "n_trials": 48,
+   "duration_s": 382.028,
+   "iti_median_s": 8.031999999999996
+  },
+  {
+   "subject": 5,
+   "session": "1test",
+   "run": "4",
+   "n_trials": 48,
+   "duration_s": 382.028,
+   "iti_median_s": 8.031999999999996
+  },
+  {
+   "subject": 5,
+   "session": "1test",
+   "run": "5",
+   "n_trials": 48,
+   "duration_s": 382.028,
+   "iti_median_s": 8.031999999999996
+  },
+  {
+   "subject": 6,
+   "session": "0train",
+   "run": "0",
+   "n_trials": 48,
+   "duration_s": 382.028,
+   "iti_median_s": 8.031999999999996
+  },
+  {
+   "subject": 6,
+   "session": "0train",
+   "run": "1",
+   "n_trials": 48,
+   "duration_s": 382.028,
+   "iti_median_s": 8.031999999999996
+  },
+  {
+   "subject": 6,
+   "session": "0train",
+   "run": "2",
+   "n_trials": 48,
+   "duration_s": 382.028,
+   "iti_median_s": 8.031999999999996
+  },
+  {
+   "subject": 6,
+   "session": "0train",
+   "run": "3",
+   "n_trials": 48,
+   "duration_s": 382.028,
+   "iti_median_s": 8.031999999999996
+  },
+  {
+   "subject": 6,
+   "session": "0train",
+   "run": "4",
+   "n_trials": 48,
+   "duration_s": 382.028,
+   "iti_median_s": 8.031999999999996
+  },
+  {
+   "subject": 6,
+   "session": "0train",
+   "run": "5",
+   "n_trials": 48,
+   "duration_s": 382.028,
+   "iti_median_s": 8.031999999999996
+  },
+  {
+   "subject": 6,
+   "session": "1test",
+   "run": "0",
+   "n_trials": 48,
+   "duration_s": 382.028,
+   "iti_median_s": 8.031999999999996
+  },
+  {
+   "subject": 6,
+   "session": "1test",
+   "run": "1",
+   "n_trials": 48,
+   "duration_s": 382.028,
+   "iti_median_s": 8.031999999999996
+  },
+  {
+   "subject": 6,
+   "session": "1test",
+   "run": "2",
+   "n_trials": 48,
+   "duration_s": 382.028,
+   "iti_median_s": 8.031999999999996
+  },
+  {
+   "subject": 6,
+   "session": "1test",
+   "run": "3",
+   "n_trials": 48,
+   "duration_s": 382.028,
+   "iti_median_s": 8.031999999999996
+  },
+  {
+   "subject": 6,
+   "session": "1test",
+   "run": "4",
+   "n_trials": 48,
+   "duration_s": 382.028,
+   "iti_median_s": 8.031999999999996
+  },
+  {
+   "subject": 6,
+   "session": "1test",
+   "run": "5",
+   "n_trials": 48,
+   "duration_s": 382.028,
+   "iti_median_s": 8.031999999999996
+  },
+  {
+   "subject": 7,
+   "session": "0train",
+   "run": "0",
+   "n_trials": 48,
+   "duration_s": 382.028,
+   "iti_median_s": 8.031999999999996
+  },
+  {
+   "subject": 7,
+   "session": "0train",
+   "run": "1",
+   "n_trials": 48,
+   "duration_s": 382.028,
+   "iti_median_s": 8.031999999999996
+  },
+  {
+   "subject": 7,
+   "session": "0train",
+   "run": "2",
+   "n_trials": 48,
+   "duration_s": 382.028,
+   "iti_median_s": 8.031999999999996
+  },
+  {
+   "subject": 7,
+   "session": "0train",
+   "run": "3",
+   "n_trials": 48,
+   "duration_s": 382.028,
+   "iti_median_s": 8.031999999999996
+  },
+  {
+   "subject": 7,
+   "session": "0train",
+   "run": "4",
+   "n_trials": 48,
+   "duration_s": 382.028,
+   "iti_median_s": 8.031999999999996
+  },
+  {
+   "subject": 7,
+   "session": "0train",
+   "run": "5",
+   "n_trials": 48,
+   "duration_s": 382.028,
+   "iti_median_s": 8.031999999999996
+  },
+  {
+   "subject": 7,
+   "session": "1test",
+   "run": "0",
+   "n_trials": 48,
+   "duration_s": 382.028,
+   "iti_median_s": 8.031999999999996
+  },
+  {
+   "subject": 7,
+   "session": "1test",
+   "run": "1",
+   "n_trials": 48,
+   "duration_s": 382.028,
+   "iti_median_s": 8.031999999999996
+  },
+  {
+   "subject": 7,
+   "session": "1test",
+   "run": "2",
+   "n_trials": 48,
+   "duration_s": 382.028,
+   "iti_median_s": 8.031999999999996
+  },
+  {
+   "subject": 7,
+   "session": "1test",
+   "run": "3",
+   "n_trials": 48,
+   "duration_s": 382.028,
+   "iti_median_s": 8.031999999999996
+  },
+  {
+   "subject": 7,
+   "session": "1test",
+   "run": "4",
+   "n_trials": 48,
+   "duration_s": 382.028,
+   "iti_median_s": 8.031999999999996
+  },
+  {
+   "subject": 7,
+   "session": "1test",
+   "run": "5",
+   "n_trials": 48,
+   "duration_s": 382.028,
+   "iti_median_s": 8.031999999999996
+  },
+  {
+   "subject": 8,
+   "session": "0train",
+   "run": "0",
+   "n_trials": 48,
+   "duration_s": 382.028,
+   "iti_median_s": 8.031999999999996
+  },
+  {
+   "subject": 8,
+   "session": "0train",
+   "run": "1",
+   "n_trials": 48,
+   "duration_s": 382.028,
+   "iti_median_s": 8.031999999999996
+  },
+  {
+   "subject": 8,
+   "session": "0train",
+   "run": "2",
+   "n_trials": 48,
+   "duration_s": 382.028,
+   "iti_median_s": 8.031999999999996
+  },
+  {
+   "subject": 8,
+   "session": "0train",
+   "run": "3",
+   "n_trials": 48,
+   "duration_s": 382.028,
+   "iti_median_s": 8.031999999999996
+  },
+  {
+   "subject": 8,
+   "session": "0train",
+   "run": "4",
+   "n_trials": 48,
+   "duration_s": 382.028,
+   "iti_median_s": 8.031999999999996
+  },
+  {
+   "subject": 8,
+   "session": "0train",
+   "run": "5",
+   "n_trials": 48,
+   "duration_s": 382.028,
+   "iti_median_s": 8.031999999999996
+  },
+  {
+   "subject": 8,
+   "session": "1test",
+   "run": "0",
+   "n_trials": 48,
+   "duration_s": 382.028,
+   "iti_median_s": 8.031999999999996
+  },
+  {
+   "subject": 8,
+   "session": "1test",
+   "run": "1",
+   "n_trials": 48,
+   "duration_s": 382.028,
+   "iti_median_s": 8.031999999999996
+  },
+  {
+   "subject": 8,
+   "session": "1test",
+   "run": "2",
+   "n_trials": 48,
+   "duration_s": 382.028,
+   "iti_median_s": 8.031999999999996
+  },
+  {
+   "subject": 8,
+   "session": "1test",
+   "run": "3",
+   "n_trials": 48,
+   "duration_s": 382.028,
+   "iti_median_s": 8.031999999999996
+  },
+  {
+   "subject": 8,
+   "session": "1test",
+   "run": "4",
+   "n_trials": 48,
+   "duration_s": 382.028,
+   "iti_median_s": 8.031999999999996
+  },
+  {
+   "subject": 8,
+   "session": "1test",
+   "run": "5",
+   "n_trials": 48,
+   "duration_s": 382.028,
+   "iti_median_s": 8.031999999999996
+  },
+  {
+   "subject": 9,
+   "session": "0train",
+   "run": "0",
+   "n_trials": 48,
+   "duration_s": 382.028,
+   "iti_median_s": 8.031999999999996
+  },
+  {
+   "subject": 9,
+   "session": "0train",
+   "run": "1",
+   "n_trials": 48,
+   "duration_s": 382.028,
+   "iti_median_s": 8.031999999999996
+  },
+  {
+   "subject": 9,
+   "session": "0train",
+   "run": "2",
+   "n_trials": 48,
+   "duration_s": 382.028,
+   "iti_median_s": 8.031999999999996
+  },
+  {
+   "subject": 9,
+   "session": "0train",
+   "run": "3",
+   "n_trials": 48,
+   "duration_s": 382.028,
+   "iti_median_s": 8.031999999999996
+  },
+  {
+   "subject": 9,
+   "session": "0train",
+   "run": "4",
+   "n_trials": 48,
+   "duration_s": 382.028,
+   "iti_median_s": 8.031999999999996
+  },
+  {
+   "subject": 9,
+   "session": "0train",
+   "run": "5",
+   "n_trials": 48,
+   "duration_s": 382.028,
+   "iti_median_s": 8.031999999999996
+  },
+  {
+   "subject": 9,
+   "session": "1test",
+   "run": "0",
+   "n_trials": 48,
+   "duration_s": 382.028,
+   "iti_median_s": 8.031999999999996
+  },
+  {
+   "subject": 9,
+   "session": "1test",
+   "run": "1",
+   "n_trials": 48,
+   "duration_s": 382.028,
+   "iti_median_s": 8.031999999999996
+  },
+  {
+   "subject": 9,
+   "session": "1test",
+   "run": "2",
+   "n_trials": 48,
+   "duration_s": 382.028,
+   "iti_median_s": 8.031999999999996
+  },
+  {
+   "subject": 9,
+   "session": "1test",
+   "run": "3",
+   "n_trials": 48,
+   "duration_s": 382.028,
+   "iti_median_s": 8.031999999999996
+  },
+  {
+   "subject": 9,
+   "session": "1test",
+   "run": "4",
+   "n_trials": 48,
+   "duration_s": 382.028,
+   "iti_median_s": 8.031999999999996
+  },
+  {
+   "subject": 9,
+   "session": "1test",
+   "run": "5",
+   "n_trials": 48,
+   "duration_s": 382.028,
+   "iti_median_s": 8.031999999999996
+  }
+ ]
+}
