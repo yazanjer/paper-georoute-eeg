@@ -1,1 +1,1 @@
-{"time": "2027-01-01T15:48:09Z", "pod": "359nmlmbncmz16", "gpu": "NVIDIA A40, 377 MiB, 46068 MiB, 19 %", "state": "running 719_r3_ttime_lee2019_eegnet_s3", "agent_pid": 107}
+{"time": "2027-01-01T15:50:52Z", "pod": "359nmlmbncmz16", "gpu": "NVIDIA A40, 0 MiB, 46068 MiB, 0 %", "state": "idle", "agent_pid": 107}
