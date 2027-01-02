@@ -1,0 +1,83 @@
+{
+ "dataset": "lee2019_mi",
+ "subjects": [
+  1,
+  2,
+  3
+ ],
+ "epoch_s": 4.0,
+ "iti_median_s": 11.050000000000068,
+ "iti_p5_p95_s": [
+  10.599999999999966,
+  11.516999999999996
+ ],
+ "batch_wait_s": {
+  "1": {
+   "mean": 0.0,
+   "worst": 0.0
+  },
+  "8": {
+   "mean": 38.67500000000024,
+   "worst": 77.35000000000048
+  },
+  "32": {
+   "mean": 171.27500000000106,
+   "worst": 342.5500000000021
+  }
+ },
+ "warmup_recording_s_median": 1141.194,
+ "warmup_recording_s_range": [
+  1115.78,
+  1167.6789999999999
+ ],
+ "runs": [
+  {
+   "subject": 1,
+   "session": "1",
+   "run": "1train",
+   "n_trials": 100,
+   "duration_s": 1141.194,
+   "iti_median_s": 10.967000000000098
+  },
+  {
+   "subject": 1,
+   "session": "2",
+   "run": "1train",
+   "n_trials": 100,
+   "duration_s": 1284.994,
+   "iti_median_s": 11.067000000000007
+  },
+  {
+   "subject": 2,
+   "session": "1",
+   "run": "1train",
+   "n_trials": 100,
+   "duration_s": 1167.6789999999999,
+   "iti_median_s": 11.067000000000007
+  },
+  {
+   "subject": 2,
+   "session": "2",
+   "run": "1train",
+   "n_trials": 100,
+   "duration_s": 1130.88,
+   "iti_median_s": 10.967000000000041
+  },
+  {
+   "subject": 3,
+   "session": "1",
+   "run": "1train",
+   "n_trials": 100,
+   "duration_s": 1115.78,
+   "iti_median_s": 11.131999999999948
+  },
+  {
+   "subject": 3,
+   "session": "2",
+   "run": "1train",
+   "n_trials": 100,
+   "duration_s": 1152.4650000000001,
+   "iti_median_s": 11.13300000000001
+  }
+ ]
+}
