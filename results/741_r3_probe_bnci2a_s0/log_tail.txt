@@ -1,0 +1,18 @@
+model.safetensors: OK
+Choosing from all possible events
+/usr/local/lib/python3.11/dist-packages/braindecode/models/eegpt.py:497: FutureWarning: Montage name 'standard_1020' is deprecated and will be removed in MNE 1.14. Use 'colin27_1020' instead.
+  montage = mne.channels.make_standard_montage("standard_1020")
+/usr/local/lib/python3.11/dist-packages/braindecode/models/eegpt.py:1452: FutureWarning: Montage name 'standard_1020' is deprecated and will be removed in MNE 1.14. Use 'colin27_1020' instead.
+  montage = make_standard_montage("standard_1020")
+[fold 0] target 1 (cbramod): source=0.497 t3a=0.497 lame=0.417
+[fold 1] target 2 (cbramod): source=0.253 t3a=0.257 lame=0.240
+[fold 2] target 3 (cbramod): source=0.622 t3a=0.587 lame=0.490
+[fold 3] target 4 (cbramod): source=0.438 t3a=0.469 lame=0.316
+[fold 4] target 5 (cbramod): source=0.292 t3a=0.344 lame=0.260
+[fold 5] target 6 (cbramod): source=0.389 t3a=0.413 lame=0.326
+[fold 6] target 7 (cbramod): source=0.403 t3a=0.438 lame=0.306
+[fold 7] target 8 (cbramod): source=0.507 t3a=0.503 lame=0.434
+[fold 8] target 9 (cbramod): source=0.566 t3a=0.556 lame=0.493
+uploaded /workspace/r2_models_bnci2014_001_cbramod_probe_s0.zip (218646807 bytes, md5:cb123e71f8e68904fc3a3edd9c1f9c61)
+draft 25867434 now has 45 files; NOT published
+uploaded r2_models_bnci2014_001_cbramod_probe_s0.zip

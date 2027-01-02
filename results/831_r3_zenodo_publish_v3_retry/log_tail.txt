@@ -1,0 +1,19 @@
+metadata update 200 
+{
+ "id": 25867434,
+ "submitted": false,
+ "state": "unsubmitted",
+ "title": "EEG foundation models vs compact decoders under test-time adaptation: code, frozen protocol, per-subject results and trained models of a pre-registered cross-subject motor-imagery benchmark",
+ "version": "3.0.0",
+ "creators": [
+  {
+   "name": "Aljeroudi, Yazan",
+   "affiliation": null
+  }
+ ],
+ "license": "mit-license",
+ "access_right": "open",
+ "n_files": 82,
+ "missing": []
+}
+publish 202 10.5281/zenodo.25867434

@@ -1,0 +1,27 @@
+model.safetensors: OK
+Choosing from all possible events
+/usr/local/lib/python3.11/dist-packages/braindecode/models/eegpt.py:497: FutureWarning: Montage name 'standard_1020' is deprecated and will be removed in MNE 1.14. Use 'colin27_1020' instead.
+  montage = mne.channels.make_standard_montage("standard_1020")
+/usr/local/lib/python3.11/dist-packages/braindecode/models/eegpt.py:1452: FutureWarning: Montage name 'standard_1020' is deprecated and will be removed in MNE 1.14. Use 'colin27_1020' instead.
+  montage = make_standard_montage("standard_1020")
+[fold 0] target 5 (eegnet): source=0.562 t3a=0.535 lame=0.372 tent=0.573
+[fold 0] target 9 (eegnet): source=0.642 t3a=0.691 lame=0.573 tent=0.642
+[fold 1] target 3 (eegnet): source=0.747 t3a=0.816 lame=0.507 tent=0.743
+[fold 1] target 4 (eegnet): source=0.528 t3a=0.517 lame=0.257 tent=0.545
+[fold 2] target 2 (eegnet): source=0.455 t3a=0.556 lame=0.292 tent=0.458
+[fold 2] target 7 (eegnet): source=0.670 t3a=0.691 lame=0.427 tent=0.674
+[fold 3] target 2 (eegnet): source=0.385 t3a=0.438 lame=0.267 tent=0.403
+[fold 3] target 5 (eegnet): source=0.316 t3a=0.351 lame=0.250 tent=0.347
+[fold 4] target 7 (eegnet): source=0.670 t3a=0.740 lame=0.497 tent=0.677
+[fold 4] target 8 (eegnet): source=0.733 t3a=0.753 lame=0.562 tent=0.726
+[fold 5] target 1 (eegnet): source=0.719 t3a=0.767 lame=0.556 tent=0.722
+[fold 5] target 7 (eegnet): source=0.677 t3a=0.767 lame=0.549 tent=0.677
+[fold 6] target 3 (eegnet): source=0.812 t3a=0.819 lame=0.583 tent=0.812
+[fold 6] target 9 (eegnet): source=0.594 t3a=0.632 lame=0.545 tent=0.597
+[fold 7] target 4 (eegnet): source=0.514 t3a=0.552 lame=0.264 tent=0.521
+[fold 7] target 6 (eegnet): source=0.469 t3a=0.462 lame=0.330 tent=0.486
+[fold 8] target 1 (eegnet): source=0.767 t3a=0.764 lame=0.618 tent=0.764
+[fold 8] target 6 (eegnet): source=0.535 t3a=0.455 lame=0.358 tent=0.542
+uploaded /workspace/r2_models_bnci2014_001_eegnet_inner_s2.zip (190120 bytes, md5:d49f51dca864de9f53bc0e75e1c66a42)
+draft 25867434 now has 77 files; NOT published
+uploaded r2_models_bnci2014_001_eegnet_inner_s2.zip

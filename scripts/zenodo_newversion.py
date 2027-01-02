@@ -24,14 +24,16 @@ d = chk(requests.get(f"{API}/deposit/depositions/{did}", headers=H, timeout=60))
 if d.get("submitted"):
     sys.exit("draft already published; refusing to modify")
 meta = d["metadata"]
-meta["version"] = "2.0.0"
+meta["version"] = os.environ.get("R_VERSION", "2.0.0")
 meta["publication_date"] = datetime.date.today().isoformat()
 add = ("<p>Version 2.0.0 (revision 2, full strict re-run): every online analysis was re-run in the frozen protocol order "
        "(prediction before update). This version adds <code>r2_full_rerun_results.zip</code> (per-subject, per-seed and "
        "per-trial result files of jobs 499-656 with their job scripts, logs and environments) and "
        "<code>r2_code_snapshot.zip</code> (the repository at the commit that produced them). The 20 source-model "
        "archives of version 1 are unchanged.</p>")
-if "Version 2.0.0" not in meta.get("description", ""):
+if os.environ.get("R_NOTE"):   # revision 3 and later: the calling job supplies the version note
+    add = os.environ["R_NOTE"]
+if add[:40] not in meta.get("description", ""):
     meta["description"] = meta.get("description", "") + add
 meta.pop("doi", None)
 d = chk(requests.put(f"{API}/deposit/depositions/{did}", json={"metadata": meta}, headers=H, timeout=60))

@@ -1,0 +1,64 @@
+model.safetensors: OK
+Choosing from all possible events
+[data] purged 0.0 GB of lee2019_mi raw files; 116.3 GB free
+/usr/local/lib/python3.11/dist-packages/braindecode/models/eegpt.py:497: FutureWarning: Montage name 'standard_1020' is deprecated and will be removed in MNE 1.14. Use 'colin27_1020' instead.
+  montage = mne.channels.make_standard_montage("standard_1020")
+/usr/local/lib/python3.11/dist-packages/braindecode/models/eegpt.py:1452: FutureWarning: Montage name 'standard_1020' is deprecated and will be removed in MNE 1.14. Use 'colin27_1020' instead.
+  montage = make_standard_montage("standard_1020")
+[fold 0] target 5 (eegnet): source=0.730 t3a=0.810 lame=0.580 tent=0.730
+[fold 0] target 16 (eegnet): source=0.850 t3a=0.800 lame=0.720 tent=0.840
+[fold 0] target 17 (eegnet): source=0.750 t3a=0.690 lame=0.670 tent=0.740
+[fold 0] target 18 (eegnet): source=0.860 t3a=0.890 lame=0.670 tent=0.860
+[fold 0] target 22 (eegnet): source=0.790 t3a=0.710 lame=0.670 tent=0.790
+[fold 0] target 26 (eegnet): source=0.680 t3a=0.780 lame=0.690 tent=0.680
+[fold 0] target 28 (eegnet): source=0.970 t3a=0.950 lame=0.960 tent=0.970
+[fold 0] target 37 (eegnet): source=0.880 t3a=0.960 lame=0.920 tent=0.890
+[fold 0] target 51 (eegnet): source=0.670 t3a=0.630 lame=0.580 tent=0.680
+[fold 1] target 1 (eegnet): source=0.850 t3a=0.860 lame=0.770 tent=0.860
+[fold 1] target 15 (eegnet): source=0.750 t3a=0.710 lame=0.580 tent=0.750
+[fold 1] target 16 (eegnet): source=0.830 t3a=0.760 lame=0.710 tent=0.830
+[fold 1] target 22 (eegnet): source=0.730 t3a=0.730 lame=0.660 tent=0.740
+[fold 1] target 29 (eegnet): source=0.830 t3a=0.820 lame=0.670 tent=0.820
+[fold 1] target 37 (eegnet): source=0.870 t3a=0.960 lame=0.840 tent=0.870
+[fold 1] target 40 (eegnet): source=0.830 t3a=0.740 lame=0.690 tent=0.830
+[fold 1] target 51 (eegnet): source=0.720 t3a=0.670 lame=0.650 tent=0.720
+[fold 1] target 54 (eegnet): source=0.770 t3a=0.720 lame=0.640 tent=0.760
+[fold 2] target 1 (eegnet): source=0.840 t3a=0.870 lame=0.820 tent=0.840
+[fold 2] target 8 (eegnet): source=0.940 t3a=0.900 lame=0.870 tent=0.940
+[fold 2] target 20 (eegnet): source=0.930 t3a=0.860 lame=0.880 tent=0.930
+[fold 2] target 31 (eegnet): source=0.810 t3a=0.860 lame=0.630 tent=0.810
+[fold 2] target 33 (eegnet): source=0.980 t3a=0.990 lame=0.980 tent=0.980
+[fold 2] target 35 (eegnet): source=0.830 t3a=0.870 lame=0.800 tent=0.830
+[fold 2] target 39 (eegnet): source=0.830 t3a=0.850 lame=0.720 tent=0.830
+[fold 2] target 42 (eegnet): source=0.740 t3a=0.770 lame=0.700 tent=0.740
+[fold 2] target 48 (eegnet): source=0.640 t3a=0.620 lame=0.480 tent=0.640
+[fold 3] target 4 (eegnet): source=0.730 t3a=0.790 lame=0.660 tent=0.730
+[fold 3] target 8 (eegnet): source=0.870 t3a=0.870 lame=0.850 tent=0.870
+[fold 3] target 11 (eegnet): source=0.740 t3a=0.730 lame=0.600 tent=0.740
+[fold 3] target 14 (eegnet): source=0.680 t3a=0.680 lame=0.540 tent=0.690
+[fold 3] target 26 (eegnet): source=0.830 t3a=0.830 lame=0.780 tent=0.830
+[fold 3] target 29 (eegnet): source=0.770 t3a=0.770 lame=0.650 tent=0.770
+[fold 3] target 38 (eegnet): source=0.780 t3a=0.710 lame=0.620 tent=0.780
+[fold 3] target 45 (eegnet): source=0.930 t3a=0.910 lame=0.900 tent=0.930
+[fold 3] target 52 (eegnet): source=0.790 t3a=0.830 lame=0.620 tent=0.790
+[fold 4] target 3 (eegnet): source=0.980 t3a=0.980 lame=0.970 tent=0.980
+[fold 4] target 4 (eegnet): source=0.810 t3a=0.790 lame=0.770 tent=0.810
+[fold 4] target 9 (eegnet): source=0.830 t3a=0.810 lame=0.750 tent=0.830
+[fold 4] target 12 (eegnet): source=0.840 t3a=0.790 lame=0.640 tent=0.840
+[fold 4] target 24 (eegnet): source=0.620 t3a=0.620 lame=0.500 tent=0.620
+[fold 4] target 27 (eegnet): source=0.890 t3a=0.890 lame=0.850 tent=0.890
+[fold 4] target 31 (eegnet): source=0.860 t3a=0.900 lame=0.700 tent=0.860
+[fold 4] target 37 (eegnet): source=0.900 t3a=0.930 lame=0.900 tent=0.900
+[fold 4] target 52 (eegnet): source=0.840 t3a=0.850 lame=0.690 tent=0.840
+[fold 5] target 1 (eegnet): source=0.860 t3a=0.830 lame=0.820 tent=0.860
+[fold 5] target 2 (eegnet): source=0.690 t3a=0.630 lame=0.570 tent=0.690
+[fold 5] target 6 (eegnet): source=0.910 t3a=0.880 lame=0.820 tent=0.910
+[fold 5] target 10 (eegnet): source=0.730 t3a=0.740 lame=0.500 tent=0.730
+[fold 5] target 27 (eegnet): source=0.920 t3a=0.920 lame=0.910 tent=0.920
+[fold 5] target 33 (eegnet): source=0.960 t3a=0.970 lame=0.960 tent=0.960
+[fold 5] target 44 (eegnet): source=0.880 t3a=0.900 lame=0.870 tent=0.880
+[fold 5] target 45 (eegnet): source=0.930 t3a=0.900 lame=0.900 tent=0.930
+[fold 5] target 49 (eegnet): source=0.660 t3a=0.720 lame=0.500 tent=0.660
+uploaded /workspace/r2_models_lee2019_mi_eegnet_inner_s0.zip (122964 bytes, md5:cb18739dd85ec176a173d7b79c702434)
+draft 25867434 now has 38 files; NOT published
+uploaded r2_models_lee2019_mi_eegnet_inner_s0.zip

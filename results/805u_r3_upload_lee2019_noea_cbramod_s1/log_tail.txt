@@ -1,0 +1,9 @@
+model.safetensors: OK
+lee2019_mi_cbramod_noea_s1_kfold6_f0.pt
+lee2019_mi_cbramod_noea_s1_kfold6_f1.pt
+lee2019_mi_cbramod_noea_s1_kfold6_f2.pt
+Zenodo error 500: {"error_id":"c177dcb711bb4cb385adcd3d36d137ec","message":"The server encountered an internal error and was unable to complete your request. Either the server is overloaded or there is an error in the application.","status":500}
+
+uploaded /workspace/r2_models_lee2019_mi_cbramod_noea_s1.zip (199786548 bytes, md5:1ddeac9024c88c06aaa56797aebb3141)
+draft 25867434 now has 53 files; NOT published
+uploaded r2_models_lee2019_mi_cbramod_noea_s1.zip

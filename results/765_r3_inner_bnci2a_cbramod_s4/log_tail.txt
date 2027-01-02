@@ -1,0 +1,26 @@
+model.safetensors: OK
+Choosing from all possible events
+/usr/local/lib/python3.11/dist-packages/braindecode/models/eegpt.py:497: FutureWarning: Montage name 'standard_1020' is deprecated and will be removed in MNE 1.14. Use 'colin27_1020' instead.
+  montage = mne.channels.make_standard_montage("standard_1020")
+/usr/local/lib/python3.11/dist-packages/braindecode/models/eegpt.py:1452: FutureWarning: Montage name 'standard_1020' is deprecated and will be removed in MNE 1.14. Use 'colin27_1020' instead.
+  montage = make_standard_montage("standard_1020")
+[fold 0] target 5 (cbramod): source=0.483 t3a=0.507 lame=0.403 tent=0.493
+[fold 0] target 7 (cbramod): source=0.580 t3a=0.656 lame=0.573 tent=0.503
+[fold 1] target 8 (cbramod): source=0.733 t3a=0.760 lame=0.715 tent=0.483
+[fold 1] target 9 (cbramod): source=0.601 t3a=0.691 lame=0.611 tent=0.573
+[fold 2] target 5 (cbramod): source=0.444 t3a=0.483 lame=0.406 tent=0.444
+[fold 2] target 7 (cbramod): source=0.490 t3a=0.615 lame=0.517 tent=0.528
+[fold 3] target 2 (cbramod): source=0.358 t3a=0.351 lame=0.299 tent=0.253
+[fold 3] target 9 (cbramod): source=0.611 t3a=0.691 lame=0.590 tent=0.392
+[fold 4] target 7 (cbramod): source=0.580 t3a=0.691 lame=0.562 tent=0.580
+[fold 4] target 9 (cbramod): source=0.608 t3a=0.580 lame=0.625 tent=0.611
+[fold 5] target 3 (cbramod): source=0.760 t3a=0.837 lame=0.722 tent=0.646
+[fold 5] target 7 (cbramod): source=0.531 t3a=0.660 lame=0.514 tent=0.524
+[fold 6] target 2 (cbramod): source=0.427 t3a=0.448 lame=0.323 tent=0.365
+[fold 6] target 8 (cbramod): source=0.736 t3a=0.736 lame=0.691 tent=0.517
+[fold 7] target 2 (cbramod): source=0.392 t3a=0.413 lame=0.306 tent=0.406
+[fold 7] target 3 (cbramod): source=0.806 t3a=0.865 lame=0.812 tent=0.500
+[fold 8] target 4 (cbramod): source=0.479 t3a=0.552 lame=0.420 tent=0.399
+[fold 8] target 6 (cbramod): source=0.458 t3a=0.497 lame=0.347 tent=0.267
+Zenodo error 500: {"error_id":"774ef87c9c92446dad8427b837625f74","message":"The server encountered an internal error and was unable to complete your request. Either the server is overloaded or there is an error in the application.","status":500}
+
