@@ -1,0 +1,34 @@
+== T-TIME (gain over source, pp) ==
+bci_lora_B32 source 60.29 | ttime 25.03 -35.26 [-43.26,-27.33] (0, 0, 9) n=9 seeds=[0, 1, 2, 3, 4] | ttime@1e-4 36.69 -23.60 [-29.04,-19.02] (0, 0, 9) n=9 seeds=[0, 1, 2, 3, 4] | ttime@1e-5 57.69 -2.60 [-9.01,+4.85] (4, 0, 5) n=9 seeds=[0, 1, 2, 3, 4]
+bci_lora_B1 source 60.49 | ttime 25.02 -35.47 [-43.40,-27.62] (0, 0, 9) n=9 seeds=[0, 1, 2, 3, 4] | ttime@1e-4 38.13 -22.36 [-25.73,-19.12] (0, 0, 9) n=9 seeds=[0, 1, 2, 3, 4] | ttime@1e-5 59.06 -1.44 [-7.06,+5.55] (4, 0, 5) n=9 seeds=[0, 1, 2, 3, 4]
+bci_eegnet_B32 source 63.95 | ttime 59.15 -4.80 [-10.91,+1.07] (3, 1, 5) n=9 seeds=[0, 1, 2, 3, 4] | ttime@1e-4 68.83 +4.88 [+1.85,+7.82] (7, 0, 2) n=9 seeds=[0, 1, 2, 3, 4]
+bci_eegnet_B1 source 64.24 | ttime 59.47 -4.77 [-10.87,+1.26] (4, 0, 5) n=9 seeds=[0, 1, 2, 3, 4] | ttime@1e-4 69.00 +4.77 [+1.84,+7.80] (7, 0, 2) n=9 seeds=[0, 1, 2, 3, 4]
+lee_lora_B32 source 79.42 | ttime 49.93 -29.49 [-32.04,-26.98] (0, 0, 54) n=54 seeds=[0, 1, 2, 3, 4] | ttime@1e-4 68.15 -11.27 [-13.61,-8.86] (6, 0, 48) n=54 seeds=[0, 1, 2, 3, 4] | ttime@1e-5 81.08 +1.66 [-0.00,+3.44] (34, 0, 20) n=54 seeds=[0, 1, 2, 3, 4]
+lee_lora_B1 source 80.41 | ttime 50.02 -30.39 [-32.80,-27.98] (0, 0, 54) n=54 seeds=[0, 1, 2, 3, 4] | ttime@1e-4 68.79 -11.63 [-14.27,-8.96] (6, 0, 48) n=54 seeds=[0, 1, 2, 3, 4] | ttime@1e-5 81.72 +1.31 [-0.39,+3.08] (29, 1, 24) n=54 seeds=[0, 1, 2, 3, 4]
+lee_eegnet_B32 source 82.00 | ttime 79.78 -2.23 [-4.03,-0.43] (22, 1, 31) n=54 seeds=[0, 1, 2, 3, 4] | ttime@1e-4 84.49 +2.48 [+1.73,+3.28] (47, 2, 5) n=54 seeds=[0, 1, 2, 3, 4]
+lee_eegnet_B1 source 82.90 | ttime 80.13 -2.77 [-4.76,-0.80] (22, 0, 32) n=54 seeds=[0, 1, 2, 3, 4] | ttime@1e-4 85.57 +2.67 [+1.91,+3.50] (46, 2, 6) n=54 seeds=[0, 1, 2, 3, 4]
+== Nested label-free selection ==
+bci_lora folds 45 {'t3a': 17, 'shot_past@1e-5': 16, 'shot_im@1e-5': 6, 'ttime@1e-5': 4, 'tent@1e-4': 1, 'source': 1} | selected +3.75 [-0.08,+8.63] (7, 0, 2) n=9 seeds=[0, 1, 2, 3, 4] | oracle t3a +4.18 [+1.42,+7.43] (8, 0, 1) n=9 seeds=[0, 1, 2, 3, 4]
+bci_eegnet folds 45 {'ttime@1e-4': 25, 'shot_im': 17, 'shot_past': 1, 't3a': 1, 'ttime': 1} | selected +4.27 [+1.75,+6.99] (8, 0, 1) n=9 seeds=[0, 1, 2, 3, 4] | oracle ttime@1e-4 +4.88 [+1.90,+7.88] (7, 0, 2) n=9 seeds=[0, 1, 2, 3, 4]
+lee_lora folds 30 {'ttime@1e-5': 12, 'shot_im@1e-5': 11, 'shot_past@1e-5': 4, 't3a': 3} | selected +1.68 [+0.31,+3.18] (32, 1, 21) n=54 seeds=[0, 1, 2, 3, 4] | oracle shot_im@1e-5 +2.42 [+0.83,+4.16] (32, 3, 19) n=54 seeds=[0, 1, 2, 3, 4]
+lee_eegnet folds 30 {'ttime@1e-4': 23, 'shot_im': 4, 'shot_im@1e-5': 2, 'ttime': 1} | selected +2.25 [+1.57,+2.99] (47, 1, 6) n=54 seeds=[0, 1, 2, 3, 4] | oracle ttime@1e-4 +2.48 [+1.73,+3.28] (47, 2, 5) n=54 seeds=[0, 1, 2, 3, 4]
+== Controls (source-only) ==
+bci_lora_noea 43.09 vs standard 60.29 -17.21 [-23.32,-11.22] (0, 0, 9) n=9 seeds=[0, 1, 2, 3, 4]
+bci_lora_probe 43.92 vs standard 60.29 -16.37 [-19.27,-13.46] (0, 0, 9) n=9 seeds=[0, 1, 2, 3, 4]
+bci_lora_random 32.54 vs standard 60.29 -27.75 [-35.60,-20.21] (0, 0, 9) n=9 seeds=[0, 1, 2, 3, 4]
+bci_eegnet_noea 58.80 vs standard 63.95 -5.15 [-7.56,-1.92] (1, 0, 8) n=9 seeds=[0, 1, 2, 3, 4]
+lee_lora_noea 75.31 vs standard 79.42 -4.10 [-5.88,-2.26] (12, 2, 40) n=54 seeds=[0, 1, 2, 3, 4]
+lee_lora_probe 63.64 vs standard 79.42 -15.78 [-17.83,-13.64] (2, 0, 52) n=54 seeds=[0, 1, 2, 3, 4]
+lee_lora_random 53.42 vs standard 79.42 -26.00 [-28.70,-23.37] (0, 0, 54) n=54 seeds=[0, 1, 2, 3, 4]
+lee_eegnet_noea 82.81 vs standard 82.00 +0.80 [-0.51,+2.23] (30, 1, 23) n=54 seeds=[0, 1, 2, 3, 4]
+== Timing: per-trial compute, ms (median) ==
+bci_lora_B32 NVIDIA RTX A4000 source=1.28 t3a=1.30 lame=1.47 tent=2.82 tent@1e-4=2.96 shot_past (offline)=11.18 shot_im (offline)=20.92 rctta=8.11 rctta+t3a=8.34 geo_src=5.61 ttime=63.08 | preproc 0.63 ms/trial, EA 23.39 ms/batch
+bci_lora_B1 NVIDIA RTX A4000 source=16.92 t3a=16.82 lame=16.12 tent=64.02 tent@1e-4=62.98 shot_past (offline)=11.26 shot_im (offline)=20.69 rctta=171.66 rctta+t3a=170.76 geo_src=138.00 ttime=80.18 | preproc 0.66 ms/trial, EA 0.87 ms/batch
+bci_eegnet_B32 NVIDIA RTX A4000 source=0.81 t3a=0.81 lame=0.99 tent=0.88 tent@1e-4=0.88 shot_past (offline)=1.48 shot_im (offline)=2.15 rctta=7.52 rctta+t3a=7.34 geo_src=5.35 ttime=4.41 | preproc 0.62 ms/trial, EA 23.36 ms/batch
+bci_eegnet_B1 NVIDIA RTX A4000 source=2.33 t3a=2.61 lame=2.07 tent=4.83 tent@1e-4=4.62 shot_past (offline)=1.70 shot_im (offline)=2.29 rctta=154.79 rctta+t3a=152.83 geo_src=135.03 ttime=6.48 | preproc 0.61 ms/trial, EA 0.86 ms/batch
+bci_latency ITI 8.03 s; wait B=8 28.1 s, B=32 124.5 s (mean)
+lee_lora_B32 NVIDIA RTX 5000 Ada Generation source=3.64 t3a=3.73 lame=3.91 tent=5.53 tent@1e-4=5.89 shot_past (offline)=15.78 shot_im (offline)=25.36 rctta=45.11 rctta+t3a=45.09 geo_src=41.12 ttime=64.66 | preproc 6.76 ms/trial, EA 109.74 ms/batch
+lee_lora_B1 NVIDIA RTX 5000 Ada Generation source=30.54 t3a=32.21 lame=30.82 tent=102.08 tent@1e-4=102.39 shot_past (offline)=16.17 shot_im (offline)=26.39 rctta=934.84 rctta+t3a=926.09 geo_src=921.93 ttime=125.96 | preproc 6.69 ms/trial, EA 2.98 ms/batch
+lee_eegnet_B32 NVIDIA RTX 5000 Ada Generation source=3.17 t3a=3.31 lame=3.51 tent=3.48 tent@1e-4=3.25 shot_past (offline)=5.50 shot_im (offline)=6.99 rctta=42.92 rctta+t3a=42.61 geo_src=39.71 ttime=8.95 | preproc 6.69 ms/trial, EA 108.35 ms/batch
+lee_eegnet_B1 NVIDIA RTX 5000 Ada Generation source=6.88 t3a=6.86 lame=6.76 tent=10.43 tent@1e-4=10.56 shot_past (offline)=7.19 shot_im (offline)=8.77 rctta=885.46 rctta+t3a=903.07 geo_src=935.01 ttime=19.62 | preproc 6.73 ms/trial, EA 2.93 ms/batch
+lee_latency ITI 11.05 s; wait B=8 38.7 s, B=32 171.3 s (mean)

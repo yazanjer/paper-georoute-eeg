@@ -86,7 +86,7 @@ def nested():
     out = {}
     for (ds, bb), tpat in TABLE34.items():
         inner = collections.defaultdict(lambda: collections.defaultdict(list))   # (seed, fold) -> method -> [acc]
-        for f in glob.glob(os.path.join(RES, "7[67]*", f"{DS[ds]}_*_tta_{BB[bb]}_inner_strict.json")):
+        for f in glob.glob(os.path.join(RES, "7[678]*", f"{DS[ds]}_*_tta_{BB[bb]}_inner_strict.json")):
             j = json.load(open(f))
             fi = int(re.search(r"_f(\d+)_", os.path.basename(f)).group(1))
             for m, v in j["methods"].items():
@@ -180,8 +180,41 @@ def timing():
     return out
 
 
+def timing_summary():
+    """per dataset, backbone and batch size: median over targets and repeats of the per-trial compute (ms) of each
+    method (per-batch time / B), its peak GPU memory, and the preprocessing and EA costs; plus stream latency."""
+    out = {}
+    for ds in DS:
+        for bb in BB:
+            for bs in ("32", "1"):
+                per, mem, pre, ea, gpu = collections.defaultdict(list), collections.defaultdict(list), [], [], None
+                for f in sorted(glob.glob(os.path.join(RES, "78[12]_*", f"{DS[ds]}_*_tta_{BB[bb]}_timing_bs{bs}_strict.json"))):
+                    t = json.load(open(f))["timing"]; gpu = t["gpu"]
+                    for m, v in t["methods"].items():
+                        if v.get("per_batch_ms"):
+                            per[m] += [x / int(bs) for x in v["per_batch_ms"]]
+                        else:   # SHOT adapts offline on the whole target set: total time / number of trials
+                            per[m + " (offline)"] += [1000 * x / t["n_trials"] for x in v["total_s"]]
+                        mem[m].append(v["peak_gpu_mem_mb"])
+                    pre.append(t.get("preproc_per_trial_ms")); ea.append(t.get("ea_per_batch_ms"))
+                if not per:
+                    continue
+                out[f"{ds}_{bb}_B{bs}"] = {"gpu": gpu,
+                    "per_trial_ms": {m: float(np.median(v)) for m, v in per.items()},
+                    "peak_gpu_mem_mb": {m: float(max(v)) for m, v in mem.items()},
+                    "preproc_per_trial_ms": float(np.median([x for x in pre if x is not None])),
+                    "ea_per_batch_ms": float(np.median([x for x in ea if x is not None]))}
+        lat = glob.glob(os.path.join(RES, "78[12]_*", f"latency_{DS[ds]}.json"))
+        if lat:
+            j = json.load(open(lat[0]))
+            out[f"{ds}_latency"] = {k: j[k] for k in ("epoch_s", "iti_median_s", "iti_p5_p95_s", "batch_wait_s",
+                                                      "warmup_recording_s_median", "warmup_recording_s_range")}
+    return out
+
+
 def main():
-    out = {"ttime": ttime_tables(), "nested_selection": nested(), "controls": controls(), "timing_files": sorted(timing())}
+    out = {"ttime": ttime_tables(), "nested_selection": nested(), "controls": controls(), "timing_files": sorted(timing()),
+           "timing": timing_summary()}
     os.makedirs(os.path.join(RES, "..", "paper", "revision3"), exist_ok=True)
     json.dump(out, open(os.path.join(RES, "..", "paper", "revision3", "optionA.json"), "w"), indent=1)
     f = lambda p: "n/a" if p is None else f"{p['diff']:+.2f} [{p['ci'][0]:+.2f},{p['ci'][1]:+.2f}] {p['W/T/L']} n={p['n_subjects']} seeds={p['seeds']}"
@@ -195,6 +228,14 @@ def main():
     print("== Controls (source-only) ==")
     for c, v in out["controls"].items():
         print(c, f"{v['source_mean']:.2f} vs standard {v['standard_source_mean']:.2f}", f(v["source_vs_standard"]))
+    print("== Timing: per-trial compute, ms (median) ==")
+    for c, v in out["timing"].items():
+        if "per_trial_ms" in v:
+            print(c, v["gpu"], " ".join(f"{m}={x:.2f}" for m, x in v["per_trial_ms"].items()),
+                  f"| preproc {v['preproc_per_trial_ms']:.2f} ms/trial, EA {v['ea_per_batch_ms']:.2f} ms/batch")
+        else:
+            print(c, "ITI", round(v["iti_median_s"], 2), "s; wait B=8", round(v["batch_wait_s"]["8"]["mean"], 1),
+                  "s, B=32", round(v["batch_wait_s"]["32"]["mean"], 1), "s (mean)")
 
 
 if __name__ == "__main__":
