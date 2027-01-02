@@ -166,6 +166,12 @@ def controls():
                     if m in acc:
                         cell[m] = {"mean": smean(acc[m]), "vs_own_source": pair(acc[m], acc["source"]),
                                    "vs_standard_same_method": pair(acc[m], std.get(m, {}))}
+                if name == "random":
+                    # architecture- and recipe-matched pretrained-vs-random contrast: the full fine-tuning source
+                    # models (jobs 605-609, 630-634 and their retries) share architecture, recipe, data and seeds
+                    ff, _ = rows(f"6[0-9]*/{DS[ds]}_*_tta_cbramod_fullft_c1_strict.json")
+                    cell["fullft_source_mean"] = smean(ff["source"])
+                    cell["source_vs_fullft"] = pair(acc["source"], ff["source"])
                 out[f"{ds}_{bb}_{name}"] = cell
     return out
 
@@ -217,7 +223,7 @@ def main():
            "timing": timing_summary()}
     os.makedirs(os.path.join(RES, "..", "paper", "revision3"), exist_ok=True)
     json.dump(out, open(os.path.join(RES, "..", "paper", "revision3", "optionA.json"), "w"), indent=1)
-    f = lambda p: "n/a" if p is None else f"{p['diff']:+.2f} [{p['ci'][0]:+.2f},{p['ci'][1]:+.2f}] {p['W/T/L']} n={p['n_subjects']} seeds={p['seeds']}"
+    f = lambda p: "n/a" if p is None else f"{p['diff']:+.2f} [{p['ci'][0]:+.2f},{p['ci'][1]:+.2f}] {p['W/T/L']} p={p['p'] if p['p'] is None else round(p['p'],6)} n={p['n_subjects']} seeds={p['seeds']}"
     print("== T-TIME (gain over source, pp) ==")
     for c, v in out["ttime"].items():
         print(c, f"source {v['source_mean']:.2f}", *[f"| {m} {v[m]['mean']:.2f} {f(v[m]['vs_source'])}" for m in v if m.startswith("ttime")])
@@ -227,7 +233,13 @@ def main():
               "| oracle", v.get("oracle_best_single_method", {}).get("method"), f(v.get("oracle_best_single_method")))
     print("== Controls (source-only) ==")
     for c, v in out["controls"].items():
-        print(c, f"{v['source_mean']:.2f} vs standard {v['standard_source_mean']:.2f}", f(v["source_vs_standard"]))
+        print(c, f"{v['source_mean']:.2f} vs standard {v['standard_source_mean']:.2f}", f(v["source_vs_standard"]),
+              f"p={v['source_vs_standard']['p']:.2g}" if v["source_vs_standard"]["p"] is not None else "")
+        if "source_vs_fullft" in v:
+            print("   vs pretrained full fine-tuning", f"{v['fullft_source_mean']:.2f}", f(v["source_vs_fullft"]))
+        for m in ("t3a", "lame"):
+            if m in v:
+                print(f"   {m} {v[m]['mean']:.2f} vs own source", f(v[m]["vs_own_source"]), "| vs standard same method", f(v[m]["vs_standard_same_method"]))
     print("== Timing: per-trial compute, ms (median) ==")
     for c, v in out["timing"].items():
         if "per_trial_ms" in v:

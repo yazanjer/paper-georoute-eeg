@@ -30,6 +30,19 @@ CBraMod: Hugging Face `braindecode/cbramod-pretrained`, revision `f97752d786867c
 | GitHub `yazanjer/paper-georoute-eeg` (public) | code, job scripts (`jobs/queue`), frozen protocol (`docs/BENCHMARK_PROTOCOL.md`), pilot record (`docs/PRIOR_PILOTS.md`), deviation record (`docs/DEVIATIONS.md`), every result file with per-trial predictions, analysis scripts, supplementary data, causality test (`tests/test_causality.py`), label-permutation check, this map |
 | Zenodo 10.5281/zenodo.22965131 (v1.1.0, open since 2026-10-15) | original benchmark code snapshot; seed-0 source models |
 | Zenodo 10.5281/zenodo.25554316 (v2.0.0) | code snapshot of the protocol-order re-run; source models of jobs 500–519 (all seeds); all result files of jobs 499–658 |
+| Zenodo 10.5281/zenodo.25867434 (v3, draft until published) | source models of the revision-3 jobs 701–822 (T-TIME jobs use the models of jobs 500–519) |
+
+## Revision 3, additional experiments (jobs 700–822)
+
+| Article item | Jobs | Regenerating script | Output |
+|---|---|---|---|
+| Tables 3–4, T-TIME rows (‡); Section 4.1; Table S11 | 701–720 (lr 10⁻³, 10⁻⁴; B=32 and B=1), 783–792 (CBraMod, lr 10⁻⁵) on the source models of jobs 500–519 | `scripts/revision3_optionA.py` | `paper/revision3/optionA.json` → `ttime` |
+| Section 4.5, label-free selection; Table S12 | 761–780 (inner pseudo-target streams, `--inner-val 1`); outer gains from jobs 600–656 and 701–792 | `scripts/revision3_optionA.py` | `nested_selection` |
+| Section 4.5, source-only controls; Table S13 | 721–730, 801–804, 811–816 (no EA); 741–745, 805–806, 817–819 (linear probe); 746–750, 807–808, 820–822 (random init.); full fine-tuning reference jobs 605–609, 630–634, 650–656 | `scripts/revision3_optionA.py` | `controls` |
+| Section 4.7, compute and latency; Table S14 | 781 (BCI IV-2a, RTX A4000), 782 (Lee2019-MI, RTX 5000 Ada) | `scripts/revision3_optionA.py` | `timing` |
+| Supplementary Tables S11–S14 | – | `scripts/revision3_optionA_supp.py` | `supplementary/supplementary_revision3_optionA.pdf` |
+
+Every job folder holds `commit` (code version), `models_sha256.txt` (checkpoint hashes), per-subject result JSON files with per-trial predictions, stream order and scored flags, and `log_tail.txt`. Seeds and folds are in the job script and in each result file.
 
 ## Expected outputs of the checks
 
