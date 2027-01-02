@@ -1,1 +1,1 @@
-{"time": "2027-01-02T09:42:23Z", "pod": "2xytfnqzpv2xqh", "gpu": "NVIDIA A40, 0 MiB, 46068 MiB, 0 %", "state": "running 830_r3_zenodo_publish_v3", "agent_pid": 106}
+{"time": "2027-01-02T09:42:46Z", "pod": "2xytfnqzpv2xqh", "gpu": "NVIDIA A40, 0 MiB, 46068 MiB, 0 %", "state": "idle", "agent_pid": 106}
